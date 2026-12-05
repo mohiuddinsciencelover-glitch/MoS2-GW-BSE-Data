@@ -1,7 +1,7 @@
 # Quasiparticle Band Structure, Excitonic Absorption, and Spin-Orbit Coupling in Monolayer 2H-MoS₂ from First Principles
 
 **Author:** Md. Mohiuddin — Department of Physics, University of Dhaka  
-**Project Report:** [`report/MoS2_GW_BSE_Project_Report.pdf`](report/MoS2_GW_BSE_Project_Report.pdf) *(added upon compilation)*  
+**Project Report:** [`report/MoS2_GW_BSE_Project_Report.pdf`](report/MoS2_GW_BSE_Project_Report.pdf)  
 **Contents:** First-principles input files, output logs/eigenvalues, crystal structures (`.cif`, `.xsf`), and full convergence and production plots (`.png` / `.pdf`) — **no processing or workflow scripts are included**.
 
 ---
@@ -14,7 +14,7 @@
 
 ## Key Quantitative Results Summary
 
-- **Relaxed PBE structure** (`80/320 Ry`, `12×12×1`, `c = 20 Å`): $a = 3.1851\ \text{Å}$, $h_{\text{S}} = 1.5629\ \text{Å}$, Mo–S bond $2.4117\ \text{Å}$.
+- **Relaxed PBE structure** (`80/320 Ry`, `12×12×1`, `c = 20 Å`): $a = 3.1851\ \text{Å}$, $h_{\text{S}} = 1.5629\ \text{Å}$.
 - **PBE no-SOC → SOC**: $E_g^{\text{dir}}(K\!\to\! K) = 1.6757 \to 1.5979\ \text{eV}$; $\Delta_{\text{SO}}^{\text{VB}}(K) = 148.10\ \text{meV}$, $\Delta_{\text{SO}}^{\text{CB}}(K) = 3.00\ \text{meV}$.
 - **Hybrid functionals (no SOC)**: HSE06 ($\alpha=0.25, \omega=0.106\ a_0^{-1}$) gives $2.1460\ \text{eV}$; PBE0 gives $2.7727\ \text{eV}$; exact-exchange scan follows $E_g(K) \approx 1.69 + 1.71\,\alpha\ \text{eV}$.
 - **Scalar-relativistic $G_0W_0$@PBE (2D slab Coulomb truncation + NNS)**: $E_g(K\!\to\! K) = 2.5262\ \text{eV}$ ($+0.8505\ \text{eV}$ gap opening); $\text{VB}(\Gamma)-\text{VB}(K) = -0.1152\ \text{eV}$; $\text{CB}(\Lambda)-\text{CB}(K) = +0.2032\ \text{eV}$; $\text{IP}_{\text{GW}} = 6.9072\ \text{eV}$, $\text{EA}_{\text{GW}} = 4.3810\ \text{eV}$; Keldysh screening length $\rho_0 \approx 40.76\ \text{Å}$.
