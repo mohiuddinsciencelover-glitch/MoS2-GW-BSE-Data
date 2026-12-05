@@ -1,0 +1,61 @@
+
+Number of cores running: 18/96
+
+96-CORE QUEUE → requesting 16 cores (max 96)
+STARTED → 16 cores granted (actual busy cores: 18/96)
+Total waiting time: 00:00:00 (hh:mm:ss)
+[32m================================================[0m
+
+
+     Program POST-PROC v.7.4.1 starts on  2Dec2026 at  5:22:57 
+
+     This program is part of the open-source Quantum ESPRESSO suite
+     for quantum simulation of materials; please cite
+         "P. Giannozzi et al., J. Phys.:Condens. Matter 21 395502 (2009);
+         "P. Giannozzi et al., J. Phys.:Condens. Matter 29 465901 (2017);
+         "P. Giannozzi et al., J. Chem. Phys. 152 154105 (2020);
+          URL http://www.quantum-espresso.org", 
+     in publications or presentations arising from this work. More details at
+     http://www.quantum-espresso.org/quote
+
+     Parallel version (MPI), running on    16 processors
+
+     MPI processes distributed on     1 nodes
+     R & G space division:  proc/nbgrp/npool/nimage =      16
+     159017 MiB available memory on the printing compute node when the environment starts
+
+
+     Reading xml data from directory:
+
+     ./tmp/MoS2.save/
+
+     IMPORTANT: XC functional enforced from input :
+     Exchange-correlation= PBE
+                           (   1   4   3   4   0   0   0)
+     Any further DFT definition will be discarded
+     Please, verify this is what you really want
+
+
+     Parallelization info
+     --------------------
+     sticks:   dense  smooth     PW     G-vecs:    dense   smooth      PW
+     Min          50      50     14                 7156     7156    1116
+     Max          51      51     15                 7173     7173    1131
+     Sum         805     805    235               114623   114623   17977
+
+     Using Slab Decomposition
+
+
+     Calling punch_plot, plot_num =  11
+     Writing data to file  pot.dat
+     Message from routine chdens:
+     namelist plot not found or invalid, exiting
+
+     POST-PROC    :      0.27s CPU      0.29s WALL
+
+
+   This run was terminated on:   5:22:58   2Dec2026            
+
+=------------------------------------------------------------------------------=
+   JOB DONE.
+=------------------------------------------------------------------------------=

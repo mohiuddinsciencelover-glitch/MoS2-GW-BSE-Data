@@ -1,0 +1,17 @@
+# band edges on the 12x12 SCF mesh, eV (Lambda = mesh point (1/6,1/6)); no SOC
+# file                   XC alpha  nq  ecutF    a(A)      Eg    VBM    CBM    K->K    G->K  K->Lam    G->G    M->M VB(G)-VB(K) CB(L)-CB(K)         wall status
+  scf.out               PBE  0.00   -      -  3.1851  1.6571      G      K  1.6758  1.6571  1.9530  2.7525  2.8593      0.0187      0.2772        8.67s OK
+  hyb_a10.out           HSE  0.10   6  160.0  3.1851  1.8598      K      K  1.8598  1.8611  2.1913  3.0625  3.1681     -0.0013      0.3315     2m13.58s OK
+  hyb_a20.out           HSE  0.20   6  160.0  3.1851  2.0408      K      K  2.0408  2.0705  2.4323  3.3859  3.4897     -0.0297      0.3915     2m43.70s OK
+  hyb_a25.out           HSE  0.25   6  160.0  3.1851  2.1296      K      K  2.1296  2.1769  2.5536  3.5526  3.6554     -0.0473      0.4240     3m18.59s OK
+  hyb_a30.out           HSE  0.30   6  160.0  3.1851  2.2171      K      K  2.2171  2.2845  2.6753  3.7229  3.8242     -0.0674      0.4582     4m34.47s OK
+  hyb_a40.out           HSE  0.40   6  160.0  3.1851  2.3865      K      K  2.3865  2.5026  2.9193  4.0741  4.1716     -0.1161      0.5328     4m15.13s OK
+  hyb_a50.out           HSE  0.50   6  160.0  3.1851  2.5474      K      K  2.5474  2.7240  3.1635  4.4396  4.5322     -0.1766      0.6161     4m56.86s OK
+  hyb_a60.out           HSE  0.60   6  160.0  3.1851  2.6982      K      K  2.6982  2.9482  3.4071  4.8196  4.9059     -0.2500      0.7089     6m11.65s OK
+
+wrote summary.dat
+linear fit Eg(K) = 1.6926 + 1.7083 * alpha
+  alpha needed for Eg(K) = 2.51 eV (G$_0$W$_0$@PBE K→K, no SOC [Pela 2024]): 0.478
+  alpha needed for Eg(K) = 2.60 eV (exp. QP gap (free-standing, ZPR-corr.)): 0.531
+  alpha needed for Eg(K) = 1.90 eV (exp. optical gap (A exciton)): 0.121
+wrote gap_vs_alpha.png/.pdf

@@ -1,0 +1,371 @@
+
+Number of cores running: 26/96
+
+96-CORE QUEUE → requesting 64 cores (max 96)
+STARTED → 64 cores granted (actual busy cores: 27/96)
+Total waiting time: 00:00:01 (hh:mm:ss)
+[32m================================================[0m
+
+
+ BerkeleyGW version 4.0
+ BSE/Absorption code, Complex version, run on 04-Dec-2026 at 15:09:48 +0600
+
+                                                                 ..o.          
+                                                                .oxxo.         
+                                                               .oxxxxo...      
+                                                               oxxxxxxo.       
+                                                              .oxxxxxxx.       
+                                                              .ooooooxxo..     
+                                                              .oooooooxo..     
+                                                              .oooooxxo...     
+                                                       .........oxooo......    
+                                                 ............................  
+                                             ................................. 
+                                          .................................... 
+           .          ..oo. ....  .................................oooxxxxxxxo.
+     .............oxxxx@ox@@@x@x.....................o...........ooooooooooxx. 
+    .o.........oox@x.oo........xxx@@............ooxxxxo..........ooooxxxxxoxo  
+    .x........x@xxo...............o@xxo........oxxx@@@xoooooooooooooooxxxo...  
+    .o......ox@@o..................oox@o.....ooxxx@xoooxxxxxxxoooooooooooo.... 
+    o..ooooo@@xoooo....ooo...........x@o.....ooxxxxo   .oxxxxxxxxxxooooooo.... 
+    . .oooo@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@....ooooox.     .oxx@@@@@xxoo........ 
+      .ooooxxxxxxxooooooxooooooooooooooxo...oooooxx.        ..ox@xxxoo.........
+      .ooooooxxxx@xoooooooooooooxxoooooooooooxxxxx.            .oxxooooooooxxo.
+     .oooooxxxxx@@@xxxxxxxxxxxxxxxxxxxxxxxxoxxxxo.                .oxxxxxxxxo. 
+   ....oooxxxxx@@@xo..oxxx@@@@@@xxxxoxxoooooooxx.                  .oxxxoo..   
+  .....ooxxxx@@xo.       ........    .ooooooooxxo                              
+  ..oooxxxx@@@o                       .oooooooxoo.                             
+  ....oxooxxxxx.                       .ooo..oooo.                             
+  .....o.ooxxxxxo.                     .oooooooxo.                             
+ ......ooooxxxxxxo.                     .ooooooxoo..                           
+........ooxxxxxxxo..                     .o....oxoo...                         
+.......ooooxxxxxxxo.                     ........oooo.                         
+.ooooooo..ooxxxxoooo.                    .........ooo...                       
+..oxo...ooooxxxoooo..                    .ooo......oooo...                     
+  .ooooo....o.                            .oxxxoo....ooo....                   
+    .oooooo...                              ...ooooo...ooo..                   
+       ...                                     .oo.......                      
+                                               ....ooo...                      
+                      __              __                                       
+ ______              [  |            [  |                 ._____  _          _ 
+|_   _ \              | |  _          | |                /  ___ \| |        | |
+  | |_) | .---.  _. _.| | / |  .---.  | | .---.  _    _ / /    \_|\ \  /\  / / 
+  |  __'./ /__\\[ /`\_| '' <  / /__\\ | |/ /__\\| \  | | |   _____ \ \/  \/ /  
+ _| |__| | \__. | |   | |`\ \ | \___. | || \___. \ \/ / \ \.___| |  \  /\  /   
+|_______/ \.__./[_]  [__|  \_] \.__./[___]\.__./  \  /   \.____./    \/  \/    
+                                                  / /                          
+                                                 /_/                           
+ --------------------------------------------------------------------------------
+ Please cite the main BerkeleyGW paper when using results from this calculation:
+
+ Jack Deslippe, Georgy Samsonidze, David A. Strubbe, Manish Jain, Marvin L.
+ Cohen, and Steven G. Louie, "BerkeleyGW: A Massively Parallel Computer Package
+ for the Calculation of the Quasiparticle and Optical Properties of Materials
+ and Nanostructures," Comput. Phys. Commun. 183, 1269 (2012)
+
+ Aditionally, PLEASE CITE ALL PAPERS REPORTED AT THE END OF THIS CALCULATION.
+ --------------------------------------------------------------------------------
+
+ Running MPI version (parallel)
+ Running with 64 MPI task(s)
+
+ Compilation flags:
+ - Compiler: GNU
+ - Para. flags: MPI
+ - Math  flags: USESCALAPACK, UNPACKED, USEFFTW3, HDF5
+ - Debug flags: 
+
+ Running with verbosity level 1 (default).
+
+ Solving the full BSE with the structure-preserving algorithm
+ Kernel was calculated only for (v,c)->(v',c') transitions.
+ This may not be a good idea for metals!
+
+ The restricted fi/co WFN transformation dvv',dcc' will be calculated.
+
+ Using the Tamm-Dancoff approximation.
+
+ Using the momentum operator
+
+ Using the Delaunay interpolation method.
+
+ We are doing a calculation with zero exciton momentum
+ Running with semiconductor screening
+
+ We are communicating via MPI
+
+ We are using a truncated Coulomb interaction: cell slab
+ Cutoff for Monte-Carlo average of Coulomb potential: 1.000E-012 Ry
+
+ GPU acceleration is : DISABLED
+
+ Algorithms used:
+
+ Number of k-points in the coarse k-grid: 144
+ A 2-D interpolation algorithm will be employed.
+ Reading header of WFN_fi.h5
+ Using symmetries to expand the fine-grid sampling
+ K-grid: 36 36 1
+ Highest occupied band (fine grid) = 13
+ Valence max    (fine grid) = -.974468 eV
+ Conduction min (fine grid) = .682583 eV
+ Middle energy  (fine grid) = -.145942 eV
+ Fermi  energy  (fine grid) = -.145942 eV
+
+ Number of electrons per unit cell (from ifmax) = 26.000000
+ Number of electrons per unit cell (from occupations) = 26.000000
+ Plasma Frequency = 1.049842 Ry
+
+
+ Scissors parameters:
+ - Valence:    es =   0.0000 eV, e0 =   0.0000 eV, edel =   0.0000
+ - Conduction: es =   0.0000 eV, e0 =   0.0000 eV, edel =   0.0000
+
+ You are doing a class 1 calculation - npes <= nk
+
+ Memory available: 3192.1 MB per PE
+ Memory required for vcoul: 114.4 MB per PE
+ Memory needed to store the effective Ham. and intkernel arrays: 8.3 MB per PE
+ Additional memory needed for evecs and diagonalization: 28.4 MB per PE
+
+ Distribution of kcv blocks among PE ranks:
+   - PEs 0 to 15 : 21 blocks
+   - PEs 16 to 63 : 20 blocks
+
+ Reading HDF5 wavefuntion (WFN_fi.h5)
+ Reading using H5FD_MPIO_COLLECTIVE.
+ Using communication style:  0
+
+
+ Started reading wavefunctions (WFN_fi.h5) with 64 MPI task(s) at 15:09:49.
+ [ 15:09:49 |   0% ] MPI task  1 / 64.
+ [ 15:09:49 |   3% ] MPI task  3 / 64, remaining: 16 s.
+ [ 15:09:49 |   9% ] MPI task  7 / 64, remaining: 3 s.
+ [ 15:09:49 |  19% ] MPI task 13 / 64, remaining: 1 s.
+ [ 15:09:49 |  30% ] MPI task 20 / 64, remaining: 1 s.
+ [ 15:09:49 |  39% ] MPI task 26 / 64, remaining: 0 s.
+ [ 15:09:49 |  50% ] MPI task 33 / 64, remaining: 0 s.
+ [ 15:09:49 |  59% ] MPI task 39 / 64, remaining: 0 s.
+ [ 15:09:49 |  69% ] MPI task 45 / 64, remaining: 0 s.
+ [ 15:09:49 |  80% ] MPI task 52 / 64, remaining: 0 s.
+ [ 15:09:49 |  89% ] MPI task 58 / 64, remaining: 0 s.
+ Finished reading wavefunctions (WFN_fi.h5) at 15:09:49.
+ Elapsed time: 1 s.
+
+
+ Conduction wavefunctions read from file WFN_fi:
+ - Number of k-points in irreducible BZ: 235
+ - Number of k-points in full BZ: 1296
+
+ Lowest-energy independent-particle transitions:
+
+                k-point                 ik     ic     iv     energy (eV)
+   -------------------------------- ------ ------ ------ ---------------
+     0.333333   0.333333   0.000000   1295      1      1        1.675748
+    -0.333333   0.666667   0.000000   1296      1      1        1.675748
+     0.305556  -0.638889   0.000000   1289      1      1        1.735154
+    -0.305556  -0.333333   0.000000   1290      1      1        1.735154
+    -0.638889   0.333333   0.000000   1291      1      1        1.735154
+
+ More job parameters:
+ - Crystal volume (bohr): 1.537E+06
+ - Broadening (eV): .050
+ - Number of valence bands: 1
+ - Number of cond. bands: 4
+ - Number of spins: 1
+ - Number of eigenvalues to be computed: 5184
+
+ Reading header of WFN_fi.h5
+ Highest occupied band (fine grid) = 13
+ Valence max    (fine grid) = -.974468 eV
+ Conduction min (fine grid) = .682583 eV
+ Middle energy  (fine grid) = -.145942 eV
+ Fermi  energy  (fine grid) = -.145942 eV
+
+ Polarization vector :   1.00000  0.00000  0.00000  Length = 1.20540
+
+ Using symmetries to expand the shifted-grid sampling
+
+ Reading HDF5 wavefuntion WFN_fi.h5
+ Reading using H5FD_MPIO_COLLECTIVE.
+ Using communication style:  0
+
+
+ Started reading wavefunctions (WFN_fi.h5) with 64 MPI task(s) at 15:09:50.
+ [ 15:09:50 |   0% ] MPI task  1 / 64.
+ [ 15:09:50 |   3% ] MPI task  3 / 64, remaining: 0 s.
+ [ 15:09:50 |   9% ] MPI task  7 / 64, remaining: 0 s.
+ [ 15:09:50 |  19% ] MPI task 13 / 64, remaining: 0 s.
+ [ 15:09:50 |  30% ] MPI task 20 / 64, remaining: 0 s.
+ [ 15:09:50 |  39% ] MPI task 26 / 64, remaining: 0 s.
+ [ 15:09:50 |  50% ] MPI task 33 / 64, remaining: 0 s.
+ [ 15:09:50 |  59% ] MPI task 39 / 64, remaining: 0 s.
+ [ 15:09:50 |  69% ] MPI task 45 / 64, remaining: 0 s.
+ [ 15:09:50 |  80% ] MPI task 52 / 64, remaining: 0 s.
+ [ 15:09:50 |  89% ] MPI task 58 / 64, remaining: 0 s.
+ Finished reading wavefunctions (WFN_fi.h5) at 15:09:50.
+ Elapsed time: 0 s.
+
+
+ Valence wavefunctions read from file WFN_fi.h5:
+ - Number of k-points in irreducible BZ: 235
+ - Number of k-points in full BZ: 1296
+ Reading header of WFN_co.h5
+
+ Reading quasiparticle energy corrections from eqp_co.dat
+ Highest occupied band (coarse grid) = 13
+ Valence max    (coarse grid) = -1.026791 eV
+ Conduction min (coarse grid) = .580942 eV
+ Middle energy  (coarse grid) = -.222924 eV
+ Fermi  energy  (coarse grid) = -.222924 eV
+
+
+ Reading quasiparticle energy corrections from eqp_co.dat
+ Using symmetries to expand the coarse-grid sampling
+
+ Reading HDF5 wavefuntion (WFN_co.h5)
+ Reading using H5FD_MPIO_COLLECTIVE.
+ Using communication style:  0
+
+
+ Started reading wavefunctions (WFN_co.h5) with 64 MPI task(s) at 15:09:50.
+ [ 15:09:50 |   0% ] MPI task  1 / 64.
+ [ 15:09:50 |   3% ] MPI task  3 / 64, remaining: 0 s.
+ [ 15:09:50 |   9% ] MPI task  7 / 64, remaining: 0 s.
+ [ 15:09:50 |  19% ] MPI task 13 / 64, remaining: 0 s.
+ [ 15:09:50 |  30% ] MPI task 20 / 64, remaining: 0 s.
+ [ 15:09:50 |  39% ] MPI task 26 / 64, remaining: 0 s.
+ [ 15:09:50 |  50% ] MPI task 33 / 64, remaining: 0 s.
+ [ 15:09:50 |  59% ] MPI task 39 / 64, remaining: 0 s.
+ [ 15:09:50 |  69% ] MPI task 45 / 64, remaining: 0 s.
+ [ 15:09:50 |  80% ] MPI task 52 / 64, remaining: 0 s.
+ [ 15:09:50 |  89% ] MPI task 58 / 64, remaining: 0 s.
+ Finished reading wavefunctions (WFN_co.h5) at 15:09:50.
+ Elapsed time: 0 s.
+
+
+ Coarse-grid wavefunctions read from file WFN_co:
+ - Number of k-points in irreducible BZ: 55
+ - Number of k-points in full BZ: 144
+
+ Started wavefunction interpolation with 21 k-point(s) at 15:09:50.
+ [ 15:09:50 |   0% ] k-point  1 / 21.
+ [ 15:09:51 |  10% ] k-point  3 / 21, remaining: 2 s.
+ [ 15:09:51 |  19% ] k-point  5 / 21, remaining: 2 s.
+ [ 15:09:51 |  29% ] k-point  7 / 21, remaining: 2 s.
+ [ 15:09:51 |  38% ] k-point  9 / 21, remaining: 2 s.
+ [ 15:09:52 |  48% ] k-point 11 / 21, remaining: 1 s.
+ [ 15:09:52 |  57% ] k-point 13 / 21, remaining: 1 s.
+ [ 15:09:52 |  67% ] k-point 15 / 21, remaining: 1 s.
+ [ 15:09:52 |  76% ] k-point 17 / 21, remaining: 1 s.
+ [ 15:09:53 |  86% ] k-point 19 / 21, remaining: 0 s.
+ Finished wavefunction interpolation at 15:09:53.
+ Elapsed time: 3 s.
+
+ Max. error in norm of transformation coefficients (1 - \sum_co |d_fi,co|^2):
+  - For valence states: 5.777E-02
+  - For conduction states: 6.290E-02
+ Writing matrix elements into vmtxel
+
+ Plasma Frequency :    14.283829520827091       eV
+
+ Polarization:   1.000000   0.000000   0.000000
+ Sum rule (DFT) :    8.6758531926481849E-002
+ Sum rule (GW)  :   0.11696171948779331     
+
+
+ Reading epsdiag.dat
+ - Dielectric constant: 1.091741
+
+ Assembling spin-singlet kernel.
+ Calculating Coulomb potential v(q) for 1296 q-points.
+ Performing kernel interpolation.
+
+ Started interpolating BSE kernel with 84 block(s) at 15:09:55.
+ [ 15:09:55 |   0% ] block  1 / 84.
+ [ 15:09:55 |   2% ] block  3 / 84, remaining: 1 s.
+ [ 15:09:55 |  10% ] block  9 / 84, remaining: 1 s.
+ [ 15:09:55 |  19% ] block 17 / 84, remaining: 1 s.
+ [ 15:09:56 |  30% ] block 26 / 84, remaining: 2 s.
+ [ 15:09:56 |  39% ] block 34 / 84, remaining: 1 s.
+ [ 15:09:56 |  50% ] block 43 / 84, remaining: 1 s.
+ [ 15:09:56 |  60% ] block 51 / 84, remaining: 1 s.
+ [ 15:09:56 |  69% ] block 59 / 84, remaining: 1 s.
+ [ 15:09:57 |  80% ] block 68 / 84, remaining: 0 s.
+ [ 15:09:57 |  89% ] block 76 / 84, remaining: 0 s.
+ Finished interpolating BSE kernel at 15:09:57.
+ Elapsed time: 3 s.
+
+
+ BLACS processor grid: 8 x 8; BLOCKSIZE = 64
+ Number of idle processors: 0
+
+ Using diagonalization routine: PZHEEVX
+ Beginning ScaLAPACK diagonalization. Size: 5184
+ Done ScaLAPACK diagonalization
+ Sharing eigenvectors
+ Diagonalization done
+
+ Plasma Frequency :    14.283829520827091       eV
+
+ Polarization:   1.000000   0.000000   0.000000
+ Sum rule (BSE) :    8.6282577194001578E-002
+
+********************************************************************************
+*                                                                              *
+* Your calculation employed methods and algorithms published in peer-reviewed  *
+* papers. Please, cite the following references to give proper credit to their *
+*          authors and help support future development of BerkeleyGW.          *
+*                                                                              *
+********************************************************************************
+
+ J. Deslippe, G. Samsonidze, D. A. Strubbe, M. Jain, M. L. Cohen, and S. G.
+ Louie, BerkeleyGW: A Massively Parallel Computer Package for the Calculation
+ of the Quasiparticle and Optical Properties of Materials and Nanostructures,
+ Computer Physics Communications 183, 1269 (2012).
+
+ M. Rohlfing and S. G. Louie, Electron-Hole Excitations and Optical Spectra
+ from First Principles, Phys. Rev. B 62, 4927 (2000).
+
+ S. Ismail-Beigi, Truncation of Periodic Image Interactions for Confined
+ Systems, Phys. Rev. B 73, 233103 (2006).
+
+********************************************************************************
+
+ 
+ Timing information
+ 
+                                CPU time (s)          WALL time (s)       Number
+ Routine                       min        max        min        max     of calls
+ -------------------------  ---------  ---------  ---------  ---------  --------
+ - Input                         0.91       1.15       0.91       1.15         1
+ - Input q                       0.49       0.84       0.49       0.84         1
+ - Intwfn                        3.10       3.24       3.10       3.24         1
+ - Intkernel                     3.19       3.20       3.20       3.20         1
+ - Epsdiag                       0.00       0.00       0.00       0.00         1
+ - Eps Comm                      0.00       0.00       0.00       0.00         1
+ - Absorp0                       0.00       0.32       0.00       0.32         1
+ - Vmtxel                        0.48       0.49       0.48       0.49         1
+ - Trans Mtxel                   0.00       0.00       0.00       0.00         1
+ - Absorp                        0.00       0.15       0.00       0.15         1
+ - Write Eig                     0.02       0.18       0.02       0.18         1
+ - Iw Input_co                   0.47       0.67       0.47       0.67         1
+ - Iw Interp                     0.01       0.01       0.01       0.01        22
+ - Iw Genwf                      0.00       0.00       0.00       0.00       126
+ - Iw Gwnwf_Co                   1.82       2.06       1.82       2.06        63
+ - Iw Mtxel_t                    0.00       0.00       0.00       0.00       126
+ - Iw Write                      0.00       0.02       0.00       0.03         1
+ - Iw Reduce                     0.00       0.00       0.00       0.00         1
+ - Ik Setup                      0.00       0.00       0.00       0.00         1
+ - Ik C-Check                    0.01       0.01       0.01       0.01         1
+ - Ik Input                      1.67       1.84       1.67       1.84       576
+ - Ik Inteps                     0.00       0.00       0.00       0.00         1
+ - Ik Vcoul                      0.67       0.68       0.68       0.68         1
+ - Ik Cache                      0.05       0.07       0.03       0.08    108864
+ - Ik Interp                     0.35       0.53       0.34       0.52    108864
+ - Ik Sum                        0.07       0.09       0.06       0.10    108864
+ - Diagonalize                   4.01       4.01       4.01       4.01         1
+ - TOTAL                        13.07      13.08      13.08      13.08         1
+ 
+ Job Done
+ 

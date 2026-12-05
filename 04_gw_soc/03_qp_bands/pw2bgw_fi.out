@@ -1,0 +1,71 @@
+
+Number of cores running: 17/96
+
+96-CORE QUEUE → requesting 48 cores (max 96)
+STARTED → 48 cores granted (actual busy cores: 17/96)
+Total waiting time: 00:00:00 (hh:mm:ss)
+[32m================================================[0m
+
+
+     Program PW2BGW v.7.4.1 starts on  5Dec2026 at 22:22:15 
+
+     This program is part of the open-source Quantum ESPRESSO suite
+     for quantum simulation of materials; please cite
+         "P. Giannozzi et al., J. Phys.:Condens. Matter 21 395502 (2009);
+         "P. Giannozzi et al., J. Phys.:Condens. Matter 29 465901 (2017);
+         "P. Giannozzi et al., J. Chem. Phys. 152 154105 (2020);
+          URL http://www.quantum-espresso.org", 
+     in publications or presentations arising from this work. More details at
+     http://www.quantum-espresso.org/quote
+
+     Parallel version (MPI), running on    48 processors
+
+     MPI processes distributed on     1 nodes
+     R & G space division:  proc/nbgrp/npool/nimage =      48
+     117034 MiB available memory on the printing compute node when the environment starts
+
+
+     Reading xml data from directory:
+
+     ./tmp/MoS2_soc.save/
+
+     IMPORTANT: XC functional enforced from input :
+     Exchange-correlation= PBE
+                           (   1   4   3   4   0   0   0)
+     Any further DFT definition will be discarded
+     Please, verify this is what you really want
+
+
+     Parallelization info
+     --------------------
+     sticks:   dense  smooth     PW     G-vecs:    dense   smooth      PW
+     Min          16      16      4                 2376     2376     354
+     Max          17      17      5                 2403     2403     393
+     Sum         805     805    235               114623   114623   17977
+
+     Using Slab Decomposition
+
+     Reading collected, re-writing distributed wavefunctions
+
+     NLCC is present
+
+     pw2bgw running with full spinors (non-collinear).
+
+     call write_wfng
+
+     WARNING: kgrid is set to zero in the wavefunction file.
+              The resulting file will only be usable as the fine grid in inteqp.
+
+     done write_wfng
+
+
+     write_wfng   :     10.13s CPU     13.81s WALL (       1 calls)
+
+     PW2BGW       :     19.09s CPU     23.63s WALL
+
+
+   This run was terminated on:  22:22:39   5Dec2026            
+
+=------------------------------------------------------------------------------=
+   JOB DONE.
+=------------------------------------------------------------------------------=

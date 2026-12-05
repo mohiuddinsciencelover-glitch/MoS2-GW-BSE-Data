@@ -1,0 +1,9 @@
+&PROJWFC
+  prefix = 'MoS2'
+  outdir = './tmp'
+  filpdos = 'MoS2'
+  degauss = 0.005
+  DeltaE = 0.01
+  Emin = -20.0
+  Emax = 10.0
+/

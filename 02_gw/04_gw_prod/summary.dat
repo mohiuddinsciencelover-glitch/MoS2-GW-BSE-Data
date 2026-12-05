@@ -1,0 +1,13 @@
+# Production G0W0@PBE (no SOC, PBE-relaxed, 12x12x1+NNS, c=20 A)
+K->K (QP)         = 2.5262 eV  (DFT: 1.6757 eV)
+Gamma->K (QP)     = 2.6414 eV
+K->Lambda (QP)    = 2.7295 eV
+Gamma->Gamma (QP) = 3.5986 eV
+M->M (QP)         = 4.0012 eV
+VB(G)-VB(K) (QP)  = -0.1152 eV
+CB(L)-CB(K) (QP)  = +0.2032 eV
+dVBM_K (GW-DFT)   = -0.9521 eV
+dCBM_K (GW-DFT)   = -0.1016 eV
+IP_GW (vs V_vac)  = 6.9072 eV
+EA_GW (vs V_vac)  = 4.3810 eV
+rho0_est (small-q)= 40.76 A

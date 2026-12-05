@@ -1,0 +1,14 @@
+# band-edge analysis of bands.out (energies relative to VBM unless stated)
+VBM location                                     K
+CBM location                                     K
+Eg (fundamental, eV)                             1.7658
+Eg direct at K (eV)                              1.7658
+Eg direct at Gamma (eV)                          2.9022
+Eg direct at M (eV)                              2.9710
+VB(Gamma) - VB(K) (eV)                           -0.0844
+CB(Lambda) - CB(K) (eV)                          0.1455
+Lambda valley position (fraction K->Gamma)       0.4925
+indirect Gamma->K gap (eV)                       1.8502
+indirect K->Lambda gap (eV)                      1.9113
+VBM absolute (eV, QE reference)                  -0.8837
+valence bandwidth of top VB along path (eV)      0.9955

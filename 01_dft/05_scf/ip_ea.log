@@ -1,0 +1,13 @@
+wrote pp.in
+wrote avg.in
+# PBE-relaxed (a = 3.1851 A, h = 1.5629 A, c = 20.0 A) vacuum alignment
+V_vac(eV) = 4.961948
+VBM(eV)   = -0.974500  (G)
+CBM(eV)   = 0.682600  (K)
+VBM_K(eV) = -0.993200
+CB_K(eV)  = 0.682600
+IP(eV)    = 5.9364
+EA(eV)    = 4.2793
+flat(meV) = 0.006
+
+STEP05 IP_EA FINISHED 2026-12-02 05:22:58

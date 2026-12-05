@@ -1,0 +1,1841 @@
+
+Number of cores running: 25/96
+
+96-CORE QUEUE → requesting 64 cores (max 96)
+STARTED → 64 cores granted (actual busy cores: 28/96)
+Total waiting time: 00:00:00 (hh:mm:ss)
+[32m================================================[0m
+
+
+ BerkeleyGW version 4.0
+ Epsilon code, Complex version, run on 03-Dec-2026 at 05:12:35 +0600
+
+                                                                 ..o.          
+                                                                .oxxo.         
+                                                               .oxxxxo...      
+                                                               oxxxxxxo.       
+                                                              .oxxxxxxx.       
+                                                              .ooooooxxo..     
+                                                              .oooooooxo..     
+                                                              .oooooxxo...     
+                                                       .........oxooo......    
+                                                 ............................  
+                                             ................................. 
+                                          .................................... 
+           .          ..oo. ....  .................................oooxxxxxxxo.
+     .............oxxxx@ox@@@x@x.....................o...........ooooooooooxx. 
+    .o.........oox@x.oo........xxx@@............ooxxxxo..........ooooxxxxxoxo  
+    .x........x@xxo...............o@xxo........oxxx@@@xoooooooooooooooxxxo...  
+    .o......ox@@o..................oox@o.....ooxxx@xoooxxxxxxxoooooooooooo.... 
+    o..ooooo@@xoooo....ooo...........x@o.....ooxxxxo   .oxxxxxxxxxxooooooo.... 
+    . .oooo@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@....ooooox.     .oxx@@@@@xxoo........ 
+      .ooooxxxxxxxooooooxooooooooooooooxo...oooooxx.        ..ox@xxxoo.........
+      .ooooooxxxx@xoooooooooooooxxoooooooooooxxxxx.            .oxxooooooooxxo.
+     .oooooxxxxx@@@xxxxxxxxxxxxxxxxxxxxxxxxoxxxxo.                .oxxxxxxxxo. 
+   ....oooxxxxx@@@xo..oxxx@@@@@@xxxxoxxoooooooxx.                  .oxxxoo..   
+  .....ooxxxx@@xo.       ........    .ooooooooxxo                              
+  ..oooxxxx@@@o                       .oooooooxoo.                             
+  ....oxooxxxxx.                       .ooo..oooo.                             
+  .....o.ooxxxxxo.                     .oooooooxo.                             
+ ......ooooxxxxxxo.                     .ooooooxoo..                           
+........ooxxxxxxxo..                     .o....oxoo...                         
+.......ooooxxxxxxxo.                     ........oooo.                         
+.ooooooo..ooxxxxoooo.                    .........ooo...                       
+..oxo...ooooxxxoooo..                    .ooo......oooo...                     
+  .ooooo....o.                            .oxxxoo....ooo....                   
+    .oooooo...                              ...ooooo...ooo..                   
+       ...                                     .oo.......                      
+                                               ....ooo...                      
+                      __              __                                       
+ ______              [  |            [  |                 ._____  _          _ 
+|_   _ \              | |  _          | |                /  ___ \| |        | |
+  | |_) | .---.  _. _.| | / |  .---.  | | .---.  _    _ / /    \_|\ \  /\  / / 
+  |  __'./ /__\\[ /`\_| '' <  / /__\\ | |/ /__\\| \  | | |   _____ \ \/  \/ /  
+ _| |__| | \__. | |   | |`\ \ | \___. | || \___. \ \/ / \ \.___| |  \  /\  /   
+|_______/ \.__./[_]  [__|  \_] \.__./[___]\.__./  \  /   \.____./    \/  \/    
+                                                  / /                          
+                                                 /_/                           
+ --------------------------------------------------------------------------------
+ Please cite the main BerkeleyGW paper when using results from this calculation:
+
+ Jack Deslippe, Georgy Samsonidze, David A. Strubbe, Manish Jain, Marvin L.
+ Cohen, and Steven G. Louie, "BerkeleyGW: A Massively Parallel Computer Package
+ for the Calculation of the Quasiparticle and Optical Properties of Materials
+ and Nanostructures," Comput. Phys. Commun. 183, 1269 (2012)
+
+ Aditionally, PLEASE CITE ALL PAPERS REPORTED AT THE END OF THIS CALCULATION.
+ --------------------------------------------------------------------------------
+
+ Running MPI version (parallel)
+ Running with 64 MPI task(s)
+
+ Compilation flags:
+ - Compiler: GNU
+ - Para. flags: MPI
+ - Math  flags: USESCALAPACK, UNPACKED, USEFFTW3, HDF5
+ - Debug flags: 
+
+ Running with verbosity level 1 (default).
+
+ We will start a new calculation from scratch.
+
+
+ We`ll perform a uniform sampling of the full BZ.
+
+ Computing the static inverse dielectric matrix
+
+ We are using matrix communication scheme
+
+ We are using non-blocking cyclic communication scheme
+
+ We are communicating via MPI
+
+ We are using a truncated Coulomb interaction: cell slab
+ Reading header of WFN.h5
+ Highest occupied band (unshifted grid) = 13
+ Valence max    (unshifted grid) = -.974468 eV
+ Conduction min (unshifted grid) = .682583 eV
+ Middle energy  (unshifted grid) = -.145942 eV
+ Fermi  energy  (unshifted grid) = -.145942 eV
+
+ Reading header of WFNq.h5
+ Highest occupied band (shifted grid) = 13
+
+ Calculation parameters:
+ - Cutoff of the dielectric matrix (Ry): 15.00
+ - Total number of bands in the calculation: 200
+ - Number of fully occupied valence bands: 13
+ - Number of partially occ. conduction bands: 0
+ - Monkhorst-Pack q-grid for epsilon(q): 12 12 1
+
+ Running with 1 valence pools
+ Number of conduction bands per processor: 3
+ Number of valence bands per processor: 13
+
+ Memory available: 3121.4 MB per PE
+ Memory required for execution: 754.2 MB per PE
+ Memory required for vcoul: .0 MB per PE
+
+ Number of electrons per unit cell (from ifmax) = 26.000000
+ Number of electrons per unit cell (from occupations) = 26.000000
+ Plasma Frequency = 1.049842 Ry
+
+ Reading using H5FD_MPIO_COLLECTIVE.
+ Using communication style:  1
+
+ Reading using H5FD_MPIO_COLLECTIVE.
+ Using communication style:  1
+
+ Initializing eps0mat.h5
+ Initializing epsmat.h5
+ - Screened Coulomb cutoff: 15.000 Ry
+ - Total number of bands: 200
+ - Number of q-points: 31
+
+ Scissors parameters:
+ - Valence:    es =   0.0000 eV, e0 =   0.0000 eV, edel =   0.0000
+ - Conduction: es =   0.0000 eV, e0 =   0.0000 eV, edel =   0.0000
+
+ Q0 and |Q0| =  0.001000  0.000000  0.000000  0.001205
+ Q  and |Q|  =  0.000000  0.083333  0.000000  0.100450
+ Q  and |Q|  =  0.000000  0.166667  0.000000  0.200900
+ Q  and |Q|  =  0.000000  0.250000  0.000000  0.301350
+ Q  and |Q|  =  0.000000  0.333333  0.000000  0.401800
+ Q  and |Q|  =  0.000000  0.416667  0.000000  0.502250
+ Q  and |Q|  =  0.000000  0.500000  0.000000  0.602700
+ Q  and |Q|  =  0.000000  0.583333  0.000000  0.703150
+ Q  and |Q|  =  0.000000  0.666667  0.000000  0.803600
+ Q  and |Q|  =  0.000000  0.750000  0.000000  0.904050
+ Q  and |Q|  =  0.000000  0.833333  0.000000  1.004500
+ Q  and |Q|  =  0.000000  0.916667  0.000000  1.104951
+ Q  and |Q|  =  0.083333  0.083333  0.000000  0.173985
+ Q  and |Q|  =  0.083333  0.166667  0.000000  0.265766
+ Q  and |Q|  =  0.083333  0.250000  0.000000  0.362178
+ Q  and |Q|  =  0.083333  0.333333  0.000000  0.460320
+ Q  and |Q|  =  0.083333  0.416667  0.000000  0.559282
+ Q  and |Q|  =  0.083333  0.500000  0.000000  0.658695
+ Q  and |Q|  =  0.083333  0.583333  0.000000  0.758381
+ Q  and |Q|  =  0.083333  0.666667  0.000000  0.858246
+ Q  and |Q|  =  0.083333  0.750000  0.000000  0.958232
+ Q  and |Q|  =  0.166667  0.166667  0.000000  0.347969
+ Q  and |Q|  =  0.166667  0.250000  0.000000  0.437852
+ Q  and |Q|  =  0.166667  0.333333  0.000000  0.531532
+ Q  and |Q|  =  0.166667  0.416667  0.000000  0.627310
+ Q  and |Q|  =  0.166667  0.500000  0.000000  0.724356
+ Q  and |Q|  =  0.166667  0.583333  0.000000  0.822219
+ Q  and |Q|  =  0.250000  0.250000  0.000000  0.521954
+ Q  and |Q|  =  0.250000  0.333333  0.000000  0.611014
+ Q  and |Q|  =  0.250000  0.416667  0.000000  0.703150
+ Q  and |Q|  =  0.333333  0.333333  0.000000  0.695938
+
+ GPU acceleration is : DISABLED
+
+ Algorithms used:
+ - mtxel         : CPU_ALGO
+ - chi_summation : CPU_ALGO
+
+ You have a slightly shifted q0 vector and a semiconductor.
+ So, reading from WFNq.
+ Reading header of WFNq.h5
+ Highest occupied band (shifted grid) = 13
+ Reading using H5FD_MPIO_COLLECTIVE.
+ Using communication style:  1
+
+ Summary of the WFN files:
+ - Number of k-points in WFN: 55
+ - Number of k-points in WFNq: 156
+ - Number of k-points in the full BZ of WFN: 144
+
+================================================================================
+ 05:12:39   Dealing with q =  0.001000  0.000000  0.000000                1 / 31
+================================================================================
+
+ This is the special q->0 point.
+ Rank of the polarizability matrix (nmtx): 1199
+
+ BLACS processor grid:   8 x   8; BLOCKSIZE =   32
+
+ Number of k-points in the irreducible BZ(q) (nrk): 78
+
+ Started calculation of matrix elements with 1014 transition(s) at 05:12:39.
+ [ 05:12:39 |   0% ] transition    1 / 1014.
+ [ 05:12:39 |   0% ] transition    3 / 1014, remaining: 8 s.
+ [ 05:12:40 |  10% ] transition  102 / 1014, remaining: 8 s.
+ [ 05:12:41 |  20% ] transition  203 / 1014, remaining: 7 s.
+ [ 05:12:42 |  30% ] transition  305 / 1014, remaining: 6 s.
+ [ 05:12:43 |  40% ] transition  406 / 1014, remaining: 6 s.
+ [ 05:12:44 |  50% ] transition  508 / 1014, remaining: 5 s.
+ [ 05:12:45 |  60% ] transition  609 / 1014, remaining: 4 s.
+ [ 05:12:46 |  70% ] transition  710 / 1014, remaining: 3 s.
+ [ 05:12:47 |  80% ] transition  812 / 1014, remaining: 2 s.
+ [ 05:12:48 |  90% ] transition  913 / 1014, remaining: 1 s.
+ Finished calculation of matrix elements at 05:12:49.
+ Elapsed time: 9 s.
+
+
+ Started building polarizability matrix with 64 processor(s) at 05:12:49.
+ [ 05:12:49 |   0% ] processor  1 / 64.
+ [ 05:12:49 |   3% ] processor  3 / 64, remaining: 3 s.
+ [ 05:12:49 |   9% ] processor  7 / 64, remaining: 3 s.
+ [ 05:12:50 |  19% ] processor 13 / 64, remaining: 2 s.
+ [ 05:12:50 |  30% ] processor 20 / 64, remaining: 2 s.
+ [ 05:12:50 |  39% ] processor 26 / 64, remaining: 2 s.
+ [ 05:12:50 |  50% ] processor 33 / 64, remaining: 1 s.
+ [ 05:12:51 |  59% ] processor 39 / 64, remaining: 1 s.
+ [ 05:12:51 |  69% ] processor 45 / 64, remaining: 1 s.
+ [ 05:12:51 |  80% ] processor 52 / 64, remaining: 1 s.
+ [ 05:12:52 |  89% ] processor 58 / 64, remaining: 0 s.
+ Finished building polarizability matrix at 05:12:52.
+ Elapsed time: 3 s.
+
+ q-pt      1: Head of Epsilon         =    1.103818975310110E+000   2.648344779180823E-020
+ q-pt      1: Epsilon(2,2)            =    5.221855859196502E+000  -6.425122063008608E-018
+ q-pt      1: Head of Epsilon Inverse =    9.158006205764923E-001  -3.422013106907373E-019
+ q-pt      1: Epsilon Inverse(2,2)    =    5.202405452523385E-001  -2.608861477543245E-019
+
+ For q0 points, you should check the symmetry (eps(G,G') = eps*(-G,-G')) by
+ using the eps0sym code. Wavefunction convergence, as well as a finite q-shift
+ may cause this property of eps(G,G') to be broken.
+
+ Writing dielectric matrix to file
+ Ok
+
+================================================================================
+ 05:12:52   Dealing with q =  0.000000  0.083333  0.000000                2 / 31
+================================================================================
+
+ This is a regular non-zero q-point.
+ Rank of the polarizability matrix (nmtx): 1185
+
+ BLACS processor grid:   8 x   8; BLOCKSIZE =   32
+
+ Number of k-points in the irreducible BZ(q) (nrk): 78
+
+ Started calculation of matrix elements with 1014 transition(s) at 05:12:52.
+ [ 05:12:52 |   0% ] transition    1 / 1014.
+ [ 05:12:52 |   0% ] transition    3 / 1014, remaining: 8 s.
+ [ 05:12:53 |  10% ] transition  102 / 1014, remaining: 8 s.
+ [ 05:12:54 |  20% ] transition  203 / 1014, remaining: 7 s.
+ [ 05:12:55 |  30% ] transition  305 / 1014, remaining: 6 s.
+ [ 05:12:56 |  40% ] transition  406 / 1014, remaining: 5 s.
+ [ 05:12:57 |  50% ] transition  508 / 1014, remaining: 5 s.
+ [ 05:12:58 |  60% ] transition  609 / 1014, remaining: 4 s.
+ [ 05:12:59 |  70% ] transition  710 / 1014, remaining: 3 s.
+ [ 05:12:59 |  80% ] transition  812 / 1014, remaining: 2 s.
+ [ 05:13:00 |  90% ] transition  913 / 1014, remaining: 1 s.
+ Finished calculation of matrix elements at 05:13:01.
+ Elapsed time: 9 s.
+
+
+ Started building polarizability matrix with 64 processor(s) at 05:13:02.
+ [ 05:13:02 |   0% ] processor  1 / 64.
+ [ 05:13:02 |   3% ] processor  3 / 64, remaining: 3 s.
+ [ 05:13:02 |   9% ] processor  7 / 64, remaining: 2 s.
+ [ 05:13:03 |  19% ] processor 13 / 64, remaining: 2 s.
+ [ 05:13:03 |  30% ] processor 20 / 64, remaining: 2 s.
+ [ 05:13:03 |  39% ] processor 26 / 64, remaining: 2 s.
+ [ 05:13:03 |  50% ] processor 33 / 64, remaining: 1 s.
+ [ 05:13:04 |  59% ] processor 39 / 64, remaining: 1 s.
+ [ 05:13:04 |  69% ] processor 45 / 64, remaining: 1 s.
+ [ 05:13:04 |  80% ] processor 52 / 64, remaining: 1 s.
+ [ 05:13:04 |  89% ] processor 58 / 64, remaining: 0 s.
+ Finished building polarizability matrix at 05:13:05.
+ Elapsed time: 3 s.
+
+ q-pt      2: Head of Epsilon         =    4.657911505474667E+000   2.905631281040807E-017
+ q-pt      2: Epsilon(2,2)            =    3.930882835064731E+000   6.192058933303953E-018
+ q-pt      2: Head of Epsilon Inverse =    4.505499915828396E-001  -4.607859233063394E-018
+ q-pt      2: Epsilon Inverse(2,2)    =    5.986917499075637E-001  -4.499439015814843E-018
+
+ Writing dielectric matrix to file
+ Ok
+
+================================================================================
+ 05:13:05   Dealing with q =  0.000000  0.166667  0.000000                3 / 31
+================================================================================
+
+ This is a regular non-zero q-point.
+ Rank of the polarizability matrix (nmtx): 1167
+
+ BLACS processor grid:   8 x   8; BLOCKSIZE =   32
+
+ Number of k-points in the irreducible BZ(q) (nrk): 78
+
+ Started calculation of matrix elements with 1014 transition(s) at 05:13:05.
+ [ 05:13:05 |   0% ] transition    1 / 1014.
+ [ 05:13:05 |   0% ] transition    3 / 1014, remaining: 8 s.
+ [ 05:13:06 |  10% ] transition  102 / 1014, remaining: 8 s.
+ [ 05:13:07 |  20% ] transition  203 / 1014, remaining: 7 s.
+ [ 05:13:08 |  30% ] transition  305 / 1014, remaining: 6 s.
+ [ 05:13:09 |  40% ] transition  406 / 1014, remaining: 5 s.
+ [ 05:13:10 |  50% ] transition  508 / 1014, remaining: 5 s.
+ [ 05:13:11 |  60% ] transition  609 / 1014, remaining: 4 s.
+ [ 05:13:12 |  70% ] transition  710 / 1014, remaining: 3 s.
+ [ 05:13:13 |  80% ] transition  812 / 1014, remaining: 2 s.
+ [ 05:13:13 |  90% ] transition  913 / 1014, remaining: 1 s.
+ Finished calculation of matrix elements at 05:13:14.
+ Elapsed time: 9 s.
+
+
+ Started building polarizability matrix with 64 processor(s) at 05:13:15.
+ [ 05:13:15 |   0% ] processor  1 / 64.
+ [ 05:13:15 |   3% ] processor  3 / 64, remaining: 3 s.
+ [ 05:13:15 |   9% ] processor  7 / 64, remaining: 2 s.
+ [ 05:13:16 |  19% ] processor 13 / 64, remaining: 2 s.
+ [ 05:13:16 |  30% ] processor 20 / 64, remaining: 2 s.
+ [ 05:13:16 |  39% ] processor 26 / 64, remaining: 2 s.
+ [ 05:13:17 |  50% ] processor 33 / 64, remaining: 1 s.
+ [ 05:13:17 |  59% ] processor 39 / 64, remaining: 1 s.
+ [ 05:13:17 |  69% ] processor 45 / 64, remaining: 1 s.
+ [ 05:13:17 |  80% ] processor 52 / 64, remaining: 1 s.
+ [ 05:13:18 |  89% ] processor 58 / 64, remaining: 0 s.
+ Finished building polarizability matrix at 05:13:18.
+ Elapsed time: 3 s.
+
+ q-pt      3: Head of Epsilon         =    4.517335706513135E+000  -8.366756652203086E-018
+ q-pt      3: Epsilon(2,2)            =    3.754239860142912E+000  -1.086987523679351E-017
+ q-pt      3: Head of Epsilon Inverse =    5.708815498830356E-001   6.505213034913027E-018
+ q-pt      3: Epsilon Inverse(2,2)    =    6.413313342114907E-001   5.475220971051797E-018
+
+ Writing dielectric matrix to file
+ Ok
+
+================================================================================
+ 05:13:18   Dealing with q =  0.000000  0.250000  0.000000                4 / 31
+================================================================================
+
+ This is a regular non-zero q-point.
+ Rank of the polarizability matrix (nmtx): 1158
+
+ BLACS processor grid:   8 x   8; BLOCKSIZE =   32
+
+ Number of k-points in the irreducible BZ(q) (nrk): 78
+
+ Started calculation of matrix elements with 1014 transition(s) at 05:13:18.
+ [ 05:13:18 |   0% ] transition    1 / 1014.
+ [ 05:13:18 |   0% ] transition    3 / 1014, remaining: 8 s.
+ [ 05:13:19 |  10% ] transition  102 / 1014, remaining: 8 s.
+ [ 05:13:20 |  20% ] transition  203 / 1014, remaining: 7 s.
+ [ 05:13:21 |  30% ] transition  305 / 1014, remaining: 6 s.
+ [ 05:13:22 |  40% ] transition  406 / 1014, remaining: 6 s.
+ [ 05:13:23 |  50% ] transition  508 / 1014, remaining: 5 s.
+ [ 05:13:24 |  60% ] transition  609 / 1014, remaining: 4 s.
+ [ 05:13:25 |  70% ] transition  710 / 1014, remaining: 3 s.
+ [ 05:13:26 |  80% ] transition  812 / 1014, remaining: 2 s.
+ [ 05:13:27 |  90% ] transition  913 / 1014, remaining: 1 s.
+ Finished calculation of matrix elements at 05:13:27.
+ Elapsed time: 9 s.
+
+
+ Started building polarizability matrix with 64 processor(s) at 05:13:28.
+ [ 05:13:28 |   0% ] processor  1 / 64.
+ [ 05:13:28 |   3% ] processor  3 / 64, remaining: 3 s.
+ [ 05:13:28 |   9% ] processor  7 / 64, remaining: 3 s.
+ [ 05:13:29 |  19% ] processor 13 / 64, remaining: 2 s.
+ [ 05:13:29 |  30% ] processor 20 / 64, remaining: 2 s.
+ [ 05:13:29 |  39% ] processor 26 / 64, remaining: 2 s.
+ [ 05:13:29 |  50% ] processor 33 / 64, remaining: 1 s.
+ [ 05:13:30 |  59% ] processor 39 / 64, remaining: 1 s.
+ [ 05:13:30 |  69% ] processor 45 / 64, remaining: 1 s.
+ [ 05:13:30 |  80% ] processor 52 / 64, remaining: 1 s.
+ [ 05:13:31 |  89% ] processor 58 / 64, remaining: 0 s.
+ Finished building polarizability matrix at 05:13:31.
+ Elapsed time: 3 s.
+
+ q-pt      4: Head of Epsilon         =    3.802761163133632E+000   6.617734057036996E-021
+ q-pt      4: Epsilon(2,2)            =    3.349036511404146E+000   5.299154697543427E-018
+ q-pt      4: Head of Epsilon Inverse =    6.453198671749198E-001   1.301042606982605E-018
+ q-pt      4: Epsilon Inverse(2,2)    =    6.800356395241143E-001  -1.517883041479706E-018
+
+ Writing dielectric matrix to file
+ Ok
+
+================================================================================
+ 05:13:31   Dealing with q =  0.000000  0.333333  0.000000                5 / 31
+================================================================================
+
+ This is a regular non-zero q-point.
+ Rank of the polarizability matrix (nmtx): 1168
+
+ BLACS processor grid:   8 x   8; BLOCKSIZE =   32
+
+ Number of k-points in the irreducible BZ(q) (nrk): 78
+
+ Started calculation of matrix elements with 1014 transition(s) at 05:13:31.
+ [ 05:13:31 |   0% ] transition    1 / 1014.
+ [ 05:13:31 |   0% ] transition    3 / 1014, remaining: 8 s.
+ [ 05:13:32 |  10% ] transition  102 / 1014, remaining: 9 s.
+ [ 05:13:33 |  20% ] transition  203 / 1014, remaining: 8 s.
+ [ 05:13:34 |  30% ] transition  305 / 1014, remaining: 7 s.
+ [ 05:13:35 |  40% ] transition  406 / 1014, remaining: 6 s.
+ [ 05:13:36 |  50% ] transition  508 / 1014, remaining: 5 s.
+ [ 05:13:37 |  60% ] transition  609 / 1014, remaining: 4 s.
+ [ 05:13:38 |  70% ] transition  710 / 1014, remaining: 3 s.
+ [ 05:13:39 |  80% ] transition  812 / 1014, remaining: 2 s.
+ [ 05:13:40 |  90% ] transition  913 / 1014, remaining: 1 s.
+ Finished calculation of matrix elements at 05:13:41.
+ Elapsed time: 10 s.
+
+
+ Started building polarizability matrix with 64 processor(s) at 05:13:42.
+ [ 05:13:42 |   0% ] processor  1 / 64.
+ [ 05:13:42 |   3% ] processor  3 / 64, remaining: 3 s.
+ [ 05:13:42 |   9% ] processor  7 / 64, remaining: 3 s.
+ [ 05:13:42 |  19% ] processor 13 / 64, remaining: 2 s.
+ [ 05:13:43 |  30% ] processor 20 / 64, remaining: 2 s.
+ [ 05:13:43 |  39% ] processor 26 / 64, remaining: 2 s.
+ [ 05:13:43 |  50% ] processor 33 / 64, remaining: 1 s.
+ [ 05:13:44 |  59% ] processor 39 / 64, remaining: 1 s.
+ [ 05:13:44 |  69% ] processor 45 / 64, remaining: 1 s.
+ [ 05:13:44 |  80% ] processor 52 / 64, remaining: 1 s.
+ [ 05:13:45 |  89% ] processor 58 / 64, remaining: 0 s.
+ Finished building polarizability matrix at 05:13:45.
+ Elapsed time: 3 s.
+
+ q-pt      5: Head of Epsilon         =    3.117649276551364E+000   1.794384188136728E-018
+ q-pt      5: Epsilon(2,2)            =    2.860944691612195E+000  -1.242737558321022E-018
+ q-pt      5: Head of Epsilon Inverse =    6.947483439719557E-001  -2.168404344971009E-018
+ q-pt      5: Epsilon Inverse(2,2)    =    7.140647934000207E-001  -2.818925648462312E-018
+
+ Writing dielectric matrix to file
+ Ok
+
+================================================================================
+ 05:13:45   Dealing with q =  0.000000  0.416667  0.000000                6 / 31
+================================================================================
+
+ This is a regular non-zero q-point.
+ Rank of the polarizability matrix (nmtx): 1152
+
+ BLACS processor grid:   8 x   8; BLOCKSIZE =   32
+
+ Number of k-points in the irreducible BZ(q) (nrk): 78
+
+ Started calculation of matrix elements with 1014 transition(s) at 05:13:45.
+ [ 05:13:45 |   0% ] transition    1 / 1014.
+ [ 05:13:45 |   0% ] transition    3 / 1014, remaining: 8 s.
+ [ 05:13:46 |  10% ] transition  102 / 1014, remaining: 9 s.
+ [ 05:13:47 |  20% ] transition  203 / 1014, remaining: 8 s.
+ [ 05:13:48 |  30% ] transition  305 / 1014, remaining: 7 s.
+ [ 05:13:49 |  40% ] transition  406 / 1014, remaining: 6 s.
+ [ 05:13:50 |  50% ] transition  508 / 1014, remaining: 5 s.
+ [ 05:13:51 |  60% ] transition  609 / 1014, remaining: 4 s.
+ [ 05:13:52 |  70% ] transition  710 / 1014, remaining: 3 s.
+ [ 05:13:53 |  80% ] transition  812 / 1014, remaining: 2 s.
+ [ 05:13:54 |  90% ] transition  913 / 1014, remaining: 1 s.
+ Finished calculation of matrix elements at 05:13:55.
+ Elapsed time: 10 s.
+
+
+ Started building polarizability matrix with 64 processor(s) at 05:13:56.
+ [ 05:13:56 |   0% ] processor  1 / 64.
+ [ 05:13:56 |   3% ] processor  3 / 64, remaining: 3 s.
+ [ 05:13:56 |   9% ] processor  7 / 64, remaining: 3 s.
+ [ 05:13:56 |  19% ] processor 13 / 64, remaining: 2 s.
+ [ 05:13:56 |  30% ] processor 20 / 64, remaining: 2 s.
+ [ 05:13:57 |  39% ] processor 26 / 64, remaining: 2 s.
+ [ 05:13:57 |  50% ] processor 33 / 64, remaining: 1 s.
+ [ 05:13:57 |  59% ] processor 39 / 64, remaining: 1 s.
+ [ 05:13:58 |  69% ] processor 45 / 64, remaining: 1 s.
+ [ 05:13:58 |  80% ] processor 52 / 64, remaining: 1 s.
+ [ 05:13:58 |  89% ] processor 58 / 64, remaining: 0 s.
+ Finished building polarizability matrix at 05:13:59.
+ Elapsed time: 3 s.
+
+ q-pt      6: Head of Epsilon         =    2.570818924455177E+000  -2.535523640062766E-019
+ q-pt      6: Epsilon(2,2)            =    2.424138772125533E+000  -3.500520788225880E-018
+ q-pt      6: Head of Epsilon Inverse =    7.320212848091177E-001  -8.673617379884035E-019
+ q-pt      6: Epsilon Inverse(2,2)    =    7.437984447321471E-001   4.336808689942018E-019
+
+ Writing dielectric matrix to file
+ Ok
+
+================================================================================
+ 05:13:59   Dealing with q =  0.000000  0.500000  0.000000                7 / 31
+================================================================================
+
+ This is a regular non-zero q-point.
+ Rank of the polarizability matrix (nmtx): 1174
+
+ BLACS processor grid:   8 x   8; BLOCKSIZE =   32
+
+ Number of k-points in the irreducible BZ(q) (nrk): 78
+
+ Started calculation of matrix elements with 1014 transition(s) at 05:13:59.
+ [ 05:13:59 |   0% ] transition    1 / 1014.
+ [ 05:13:59 |   0% ] transition    3 / 1014, remaining: 9 s.
+ [ 05:14:00 |  10% ] transition  102 / 1014, remaining: 9 s.
+ [ 05:14:01 |  20% ] transition  203 / 1014, remaining: 8 s.
+ [ 05:14:02 |  30% ] transition  305 / 1014, remaining: 7 s.
+ [ 05:14:03 |  40% ] transition  406 / 1014, remaining: 6 s.
+ [ 05:14:04 |  50% ] transition  508 / 1014, remaining: 5 s.
+ [ 05:14:05 |  60% ] transition  609 / 1014, remaining: 4 s.
+ [ 05:14:06 |  70% ] transition  710 / 1014, remaining: 3 s.
+ [ 05:14:07 |  80% ] transition  812 / 1014, remaining: 2 s.
+ [ 05:14:08 |  90% ] transition  913 / 1014, remaining: 1 s.
+ Finished calculation of matrix elements at 05:14:09.
+ Elapsed time: 10 s.
+
+
+ Started building polarizability matrix with 64 processor(s) at 05:14:09.
+ [ 05:14:09 |   0% ] processor  1 / 64.
+ [ 05:14:09 |   3% ] processor  3 / 64, remaining: 3 s.
+ [ 05:14:09 |   9% ] processor  7 / 64, remaining: 3 s.
+ [ 05:14:10 |  19% ] processor 13 / 64, remaining: 2 s.
+ [ 05:14:10 |  30% ] processor 20 / 64, remaining: 2 s.
+ [ 05:14:10 |  39% ] processor 26 / 64, remaining: 2 s.
+ [ 05:14:10 |  50% ] processor 33 / 64, remaining: 1 s.
+ [ 05:14:11 |  59% ] processor 39 / 64, remaining: 1 s.
+ [ 05:14:11 |  69% ] processor 45 / 64, remaining: 1 s.
+ [ 05:14:11 |  80% ] processor 52 / 64, remaining: 1 s.
+ [ 05:14:12 |  89% ] processor 58 / 64, remaining: 0 s.
+ Finished building polarizability matrix at 05:14:12.
+ Elapsed time: 3 s.
+
+ q-pt      7: Head of Epsilon         =    2.163513688450180E+000   1.956398116434899E-019
+ q-pt      7: Epsilon(2,2)            =    2.163513688456008E+000  -1.158080098183384E-018
+ q-pt      7: Head of Epsilon Inverse =    7.625042938759641E-001   1.734723475976807E-018
+ q-pt      7: Epsilon Inverse(2,2)    =    7.625042938761957E-001   2.602085213965211E-018
+
+ Writing dielectric matrix to file
+ Ok
+
+================================================================================
+ 05:14:12   Dealing with q =  0.000000  0.583333  0.000000                8 / 31
+================================================================================
+
+ This is a regular non-zero q-point.
+ Rank of the polarizability matrix (nmtx): 1152
+
+ BLACS processor grid:   8 x   8; BLOCKSIZE =   32
+
+ Number of k-points in the irreducible BZ(q) (nrk): 78
+
+ Started calculation of matrix elements with 1014 transition(s) at 05:14:12.
+ [ 05:14:12 |   0% ] transition    1 / 1014.
+ [ 05:14:12 |   0% ] transition    3 / 1014, remaining: 8 s.
+ [ 05:14:13 |  10% ] transition  102 / 1014, remaining: 9 s.
+ [ 05:14:14 |  20% ] transition  203 / 1014, remaining: 8 s.
+ [ 05:14:15 |  30% ] transition  305 / 1014, remaining: 7 s.
+ [ 05:14:16 |  40% ] transition  406 / 1014, remaining: 6 s.
+ [ 05:14:17 |  50% ] transition  508 / 1014, remaining: 5 s.
+ [ 05:14:18 |  60% ] transition  609 / 1014, remaining: 4 s.
+ [ 05:14:19 |  70% ] transition  710 / 1014, remaining: 3 s.
+ [ 05:14:20 |  80% ] transition  812 / 1014, remaining: 2 s.
+ [ 05:14:21 |  90% ] transition  913 / 1014, remaining: 1 s.
+ Finished calculation of matrix elements at 05:14:22.
+ Elapsed time: 10 s.
+
+
+ Started building polarizability matrix with 64 processor(s) at 05:14:23.
+ [ 05:14:23 |   0% ] processor  1 / 64.
+ [ 05:14:23 |   3% ] processor  3 / 64, remaining: 3 s.
+ [ 05:14:23 |   9% ] processor  7 / 64, remaining: 3 s.
+ [ 05:14:23 |  19% ] processor 13 / 64, remaining: 2 s.
+ [ 05:14:23 |  30% ] processor 20 / 64, remaining: 2 s.
+ [ 05:14:24 |  39% ] processor 26 / 64, remaining: 2 s.
+ [ 05:14:24 |  50% ] processor 33 / 64, remaining: 1 s.
+ [ 05:14:24 |  59% ] processor 39 / 64, remaining: 1 s.
+ [ 05:14:25 |  69% ] processor 45 / 64, remaining: 1 s.
+ [ 05:14:25 |  80% ] processor 52 / 64, remaining: 1 s.
+ [ 05:14:25 |  89% ] processor 58 / 64, remaining: 0 s.
+ Finished building polarizability matrix at 05:14:26.
+ Elapsed time: 3 s.
+
+ q-pt      8: Head of Epsilon         =    2.570818924460121E+000  -2.760536950343938E-018
+ q-pt      8: Epsilon(2,2)            =    2.424138772123852E+000   3.611819531768070E-018
+ q-pt      8: Head of Epsilon Inverse =    7.320212848085146E-001   6.505213034913027E-018
+ q-pt      8: Epsilon Inverse(2,2)    =    7.437984447319976E-001  -1.951563910473908E-018
+
+ Writing dielectric matrix to file
+ Ok
+
+================================================================================
+ 05:14:26   Dealing with q =  0.000000  0.666667  0.000000                9 / 31
+================================================================================
+
+ This is a regular non-zero q-point.
+ Rank of the polarizability matrix (nmtx): 1168
+
+ BLACS processor grid:   8 x   8; BLOCKSIZE =   32
+
+ Number of k-points in the irreducible BZ(q) (nrk): 78
+
+ Started calculation of matrix elements with 1014 transition(s) at 05:14:26.
+ [ 05:14:26 |   0% ] transition    1 / 1014.
+ [ 05:14:26 |   0% ] transition    3 / 1014, remaining: 9 s.
+ [ 05:14:27 |  10% ] transition  102 / 1014, remaining: 9 s.
+ [ 05:14:28 |  20% ] transition  203 / 1014, remaining: 8 s.
+ [ 05:14:29 |  30% ] transition  305 / 1014, remaining: 7 s.
+ [ 05:14:30 |  40% ] transition  406 / 1014, remaining: 6 s.
+ [ 05:14:31 |  50% ] transition  508 / 1014, remaining: 5 s.
+ [ 05:14:32 |  60% ] transition  609 / 1014, remaining: 4 s.
+ [ 05:14:33 |  70% ] transition  710 / 1014, remaining: 3 s.
+ [ 05:14:34 |  80% ] transition  812 / 1014, remaining: 2 s.
+ [ 05:14:35 |  90% ] transition  913 / 1014, remaining: 1 s.
+ Finished calculation of matrix elements at 05:14:36.
+ Elapsed time: 10 s.
+
+
+ Started building polarizability matrix with 64 processor(s) at 05:14:36.
+ [ 05:14:36 |   0% ] processor  1 / 64.
+ [ 05:14:36 |   3% ] processor  3 / 64, remaining: 3 s.
+ [ 05:14:36 |   9% ] processor  7 / 64, remaining: 3 s.
+ [ 05:14:37 |  19% ] processor 13 / 64, remaining: 2 s.
+ [ 05:14:37 |  30% ] processor 20 / 64, remaining: 2 s.
+ [ 05:14:37 |  39% ] processor 26 / 64, remaining: 2 s.
+ [ 05:14:38 |  50% ] processor 33 / 64, remaining: 1 s.
+ [ 05:14:38 |  59% ] processor 39 / 64, remaining: 1 s.
+ [ 05:14:38 |  69% ] processor 45 / 64, remaining: 1 s.
+ [ 05:14:39 |  80% ] processor 52 / 64, remaining: 1 s.
+ [ 05:14:39 |  89% ] processor 58 / 64, remaining: 0 s.
+ Finished building polarizability matrix at 05:14:39.
+ Elapsed time: 3 s.
+
+ q-pt      9: Head of Epsilon         =    3.117649276553330E+000  -3.021837028917197E-018
+ q-pt      9: Epsilon(2,2)            =    2.860944691608331E+000  -3.896677177503197E-018
+ q-pt      9: Head of Epsilon Inverse =    6.947483439712612E-001   9.974659986866641E-018
+ q-pt      9: Epsilon Inverse(2,2)    =    7.140647933997821E-001   6.288372600415926E-018
+
+ Writing dielectric matrix to file
+ Ok
+
+================================================================================
+ 05:14:39   Dealing with q =  0.000000  0.750000  0.000000               10 / 31
+================================================================================
+
+ This is a regular non-zero q-point.
+ Rank of the polarizability matrix (nmtx): 1158
+
+ BLACS processor grid:   8 x   8; BLOCKSIZE =   32
+
+ Number of k-points in the irreducible BZ(q) (nrk): 78
+
+ Started calculation of matrix elements with 1014 transition(s) at 05:14:39.
+ [ 05:14:39 |   0% ] transition    1 / 1014.
+ [ 05:14:39 |   0% ] transition    3 / 1014, remaining: 8 s.
+ [ 05:14:40 |  10% ] transition  102 / 1014, remaining: 8 s.
+ [ 05:14:41 |  20% ] transition  203 / 1014, remaining: 7 s.
+ [ 05:14:42 |  30% ] transition  305 / 1014, remaining: 7 s.
+ [ 05:14:43 |  40% ] transition  406 / 1014, remaining: 6 s.
+ [ 05:14:44 |  50% ] transition  508 / 1014, remaining: 5 s.
+ [ 05:14:45 |  60% ] transition  609 / 1014, remaining: 4 s.
+ [ 05:14:46 |  70% ] transition  710 / 1014, remaining: 3 s.
+ [ 05:14:47 |  80% ] transition  812 / 1014, remaining: 2 s.
+ [ 05:14:48 |  90% ] transition  913 / 1014, remaining: 1 s.
+ Finished calculation of matrix elements at 05:14:49.
+ Elapsed time: 10 s.
+
+
+ Started building polarizability matrix with 64 processor(s) at 05:14:49.
+ [ 05:14:49 |   0% ] processor  1 / 64.
+ [ 05:14:49 |   3% ] processor  3 / 64, remaining: 3 s.
+ [ 05:14:50 |   9% ] processor  7 / 64, remaining: 3 s.
+ [ 05:14:50 |  19% ] processor 13 / 64, remaining: 2 s.
+ [ 05:14:50 |  30% ] processor 20 / 64, remaining: 2 s.
+ [ 05:14:50 |  39% ] processor 26 / 64, remaining: 2 s.
+ [ 05:14:51 |  50% ] processor 33 / 64, remaining: 1 s.
+ [ 05:14:51 |  59% ] processor 39 / 64, remaining: 1 s.
+ [ 05:14:51 |  69% ] processor 45 / 64, remaining: 1 s.
+ [ 05:14:52 |  80% ] processor 52 / 64, remaining: 1 s.
+ [ 05:14:52 |  89% ] processor 58 / 64, remaining: 0 s.
+ Finished building polarizability matrix at 05:14:52.
+ Elapsed time: 3 s.
+
+ q-pt     10: Head of Epsilon         =    3.802761163103038E+000   6.050124020278874E-018
+ q-pt     10: Epsilon(2,2)            =    3.349036511381126E+000  -3.502406457989674E-019
+ q-pt     10: Head of Epsilon Inverse =    6.453198671747515E-001  -4.770489558936220E-018
+ q-pt     10: Epsilon Inverse(2,2)    =    6.800356395240168E-001  -7.589415207398531E-019
+
+ Writing dielectric matrix to file
+ Ok
+
+================================================================================
+ 05:14:52   Dealing with q =  0.000000  0.833333  0.000000               11 / 31
+================================================================================
+
+ This is a regular non-zero q-point.
+ Rank of the polarizability matrix (nmtx): 1167
+
+ BLACS processor grid:   8 x   8; BLOCKSIZE =   32
+
+ Number of k-points in the irreducible BZ(q) (nrk): 78
+
+ Started calculation of matrix elements with 1014 transition(s) at 05:14:52.
+ [ 05:14:52 |   0% ] transition    1 / 1014.
+ [ 05:14:53 |   0% ] transition    3 / 1014, remaining: 8 s.
+ [ 05:14:53 |  10% ] transition  102 / 1014, remaining: 8 s.
+ [ 05:14:54 |  20% ] transition  203 / 1014, remaining: 7 s.
+ [ 05:14:55 |  30% ] transition  305 / 1014, remaining: 6 s.
+ [ 05:14:56 |  40% ] transition  406 / 1014, remaining: 6 s.
+ [ 05:14:57 |  50% ] transition  508 / 1014, remaining: 5 s.
+ [ 05:14:58 |  60% ] transition  609 / 1014, remaining: 4 s.
+ [ 05:14:59 |  70% ] transition  710 / 1014, remaining: 3 s.
+ [ 05:15:01 |  80% ] transition  812 / 1014, remaining: 2 s.
+ [ 05:15:02 |  90% ] transition  913 / 1014, remaining: 1 s.
+ Finished calculation of matrix elements at 05:15:03.
+ Elapsed time: 10 s.
+
+
+ Started building polarizability matrix with 64 processor(s) at 05:15:03.
+ [ 05:15:03 |   0% ] processor  1 / 64.
+ [ 05:15:03 |   3% ] processor  3 / 64, remaining: 3 s.
+ [ 05:15:03 |   9% ] processor  7 / 64, remaining: 3 s.
+ [ 05:15:03 |  19% ] processor 13 / 64, remaining: 2 s.
+ [ 05:15:03 |  30% ] processor 20 / 64, remaining: 2 s.
+ [ 05:15:04 |  39% ] processor 26 / 64, remaining: 2 s.
+ [ 05:15:04 |  50% ] processor 33 / 64, remaining: 1 s.
+ [ 05:15:04 |  59% ] processor 39 / 64, remaining: 1 s.
+ [ 05:15:05 |  69% ] processor 45 / 64, remaining: 1 s.
+ [ 05:15:05 |  80% ] processor 52 / 64, remaining: 1 s.
+ [ 05:15:05 |  89% ] processor 58 / 64, remaining: 0 s.
+ Finished building polarizability matrix at 05:15:05.
+ Elapsed time: 3 s.
+
+ q-pt     11: Head of Epsilon         =    4.517335706455207E+000   7.585275392202571E-018
+ q-pt     11: Epsilon(2,2)            =    3.754239860114449E+000   1.648131964708685E-019
+ q-pt     11: Head of Epsilon Inverse =    5.708815498836469E-001  -3.252606517456513E-019
+ q-pt     11: Epsilon Inverse(2,2)    =    6.413313342116398E-001  -8.673617379884035E-019
+
+ Writing dielectric matrix to file
+ Ok
+
+================================================================================
+ 05:15:06   Dealing with q =  0.000000  0.916667  0.000000               12 / 31
+================================================================================
+
+ This is a regular non-zero q-point.
+ Rank of the polarizability matrix (nmtx): 1185
+
+ BLACS processor grid:   8 x   8; BLOCKSIZE =   32
+
+ Number of k-points in the irreducible BZ(q) (nrk): 78
+
+ Started calculation of matrix elements with 1014 transition(s) at 05:15:06.
+ [ 05:15:06 |   0% ] transition    1 / 1014.
+ [ 05:15:06 |   0% ] transition    3 / 1014, remaining: 8 s.
+ [ 05:15:07 |  10% ] transition  102 / 1014, remaining: 8 s.
+ [ 05:15:08 |  20% ] transition  203 / 1014, remaining: 7 s.
+ [ 05:15:08 |  30% ] transition  305 / 1014, remaining: 7 s.
+ [ 05:15:09 |  40% ] transition  406 / 1014, remaining: 6 s.
+ [ 05:15:10 |  50% ] transition  508 / 1014, remaining: 5 s.
+ [ 05:15:11 |  60% ] transition  609 / 1014, remaining: 4 s.
+ [ 05:15:12 |  70% ] transition  710 / 1014, remaining: 3 s.
+ [ 05:15:13 |  80% ] transition  812 / 1014, remaining: 2 s.
+ [ 05:15:14 |  90% ] transition  913 / 1014, remaining: 1 s.
+ Finished calculation of matrix elements at 05:15:15.
+ Elapsed time: 10 s.
+
+
+ Started building polarizability matrix with 64 processor(s) at 05:15:16.
+ [ 05:15:16 |   0% ] processor  1 / 64.
+ [ 05:15:16 |   3% ] processor  3 / 64, remaining: 3 s.
+ [ 05:15:16 |   9% ] processor  7 / 64, remaining: 2 s.
+ [ 05:15:16 |  19% ] processor 13 / 64, remaining: 2 s.
+ [ 05:15:17 |  30% ] processor 20 / 64, remaining: 2 s.
+ [ 05:15:17 |  39% ] processor 26 / 64, remaining: 2 s.
+ [ 05:15:17 |  50% ] processor 33 / 64, remaining: 1 s.
+ [ 05:15:17 |  59% ] processor 39 / 64, remaining: 1 s.
+ [ 05:15:18 |  69% ] processor 45 / 64, remaining: 1 s.
+ [ 05:15:18 |  80% ] processor 52 / 64, remaining: 1 s.
+ [ 05:15:18 |  89% ] processor 58 / 64, remaining: 0 s.
+ Finished building polarizability matrix at 05:15:19.
+ Elapsed time: 3 s.
+
+ q-pt     12: Head of Epsilon         =    4.657911505412441E+000  -1.239595513980239E-017
+ q-pt     12: Epsilon(2,2)            =    3.930882835046578E+000  -3.466178435000251E-018
+ q-pt     12: Head of Epsilon Inverse =    4.505499915842844E-001   3.008661028647275E-018
+ q-pt     12: Epsilon Inverse(2,2)    =    5.986917499078670E-001   2.574980159653073E-018
+
+ Writing dielectric matrix to file
+ Ok
+
+================================================================================
+ 05:15:19   Dealing with q =  0.083333  0.083333  0.000000               13 / 31
+================================================================================
+
+ This is a regular non-zero q-point.
+ Rank of the polarizability matrix (nmtx): 1179
+
+ BLACS processor grid:   8 x   8; BLOCKSIZE =   32
+
+ Number of k-points in the irreducible BZ(q) (nrk): 144
+
+ Started calculation of matrix elements with 1872 transition(s) at 05:15:19.
+ [ 05:15:19 |   0% ] transition    1 / 1872.
+ [ 05:15:19 |   0% ] transition    3 / 1872, remaining: 15 s.
+ [ 05:15:21 |  10% ] transition  188 / 1872, remaining: 15 s.
+ [ 05:15:22 |  20% ] transition  375 / 1872, remaining: 14 s.
+ [ 05:15:24 |  30% ] transition  562 / 1872, remaining: 12 s.
+ [ 05:15:26 |  40% ] transition  749 / 1872, remaining: 11 s.
+ [ 05:15:28 |  50% ] transition  936 / 1872, remaining: 9 s.
+ [ 05:15:30 |  60% ] transition 1124 / 1872, remaining: 7 s.
+ [ 05:15:32 |  70% ] transition 1311 / 1872, remaining: 5 s.
+ [ 05:15:34 |  80% ] transition 1498 / 1872, remaining: 4 s.
+ [ 05:15:35 |  90% ] transition 1685 / 1872, remaining: 2 s.
+ [ 05:15:37 | 100% ] transition 1872 / 1872, remaining: 0 s.
+ Finished calculation of matrix elements at 05:15:37.
+ Elapsed time: 18 s.
+
+
+ Started building polarizability matrix with 64 processor(s) at 05:15:37.
+ [ 05:15:37 |   0% ] processor  1 / 64.
+ [ 05:15:37 |   3% ] processor  3 / 64, remaining: 3 s.
+ [ 05:15:38 |   9% ] processor  7 / 64, remaining: 3 s.
+ [ 05:15:38 |  19% ] processor 13 / 64, remaining: 2 s.
+ [ 05:15:38 |  30% ] processor 20 / 64, remaining: 2 s.
+ [ 05:15:38 |  39% ] processor 26 / 64, remaining: 2 s.
+ [ 05:15:39 |  50% ] processor 33 / 64, remaining: 2 s.
+ [ 05:15:39 |  59% ] processor 39 / 64, remaining: 1 s.
+ [ 05:15:39 |  69% ] processor 45 / 64, remaining: 1 s.
+ [ 05:15:40 |  80% ] processor 52 / 64, remaining: 1 s.
+ [ 05:15:40 |  89% ] processor 58 / 64, remaining: 0 s.
+ Finished building polarizability matrix at 05:15:40.
+ Elapsed time: 3 s.
+
+ q-pt     13: Head of Epsilon         =    4.665627844584426E+000  -2.895208159170101E-019
+ q-pt     13: Epsilon(2,2)            =    3.822908000055918E+000   5.768553585094760E-019
+ q-pt     13: Head of Epsilon Inverse =    5.437418471416944E-001   5.963111948670274E-019
+ q-pt     13: Epsilon Inverse(2,2)    =    6.302706493022741E-001   1.544988095791844E-018
+
+ Writing dielectric matrix to file
+ Ok
+
+================================================================================
+ 05:15:40   Dealing with q =  0.083333  0.166667  0.000000               14 / 31
+================================================================================
+
+ This is a regular non-zero q-point.
+ Rank of the polarizability matrix (nmtx): 1161
+
+ BLACS processor grid:   8 x   8; BLOCKSIZE =   32
+
+ Number of k-points in the irreducible BZ(q) (nrk): 144
+
+ Started calculation of matrix elements with 1872 transition(s) at 05:15:41.
+ [ 05:15:41 |   0% ] transition    1 / 1872.
+ [ 05:15:41 |   0% ] transition    3 / 1872, remaining: 13 s.
+ [ 05:15:43 |  10% ] transition  188 / 1872, remaining: 17 s.
+ [ 05:15:44 |  20% ] transition  375 / 1872, remaining: 15 s.
+ [ 05:15:46 |  30% ] transition  562 / 1872, remaining: 13 s.
+ [ 05:15:48 |  40% ] transition  749 / 1872, remaining: 11 s.
+ [ 05:15:50 |  50% ] transition  936 / 1872, remaining: 9 s.
+ [ 05:15:52 |  60% ] transition 1124 / 1872, remaining: 7 s.
+ [ 05:15:53 |  70% ] transition 1311 / 1872, remaining: 5 s.
+ [ 05:15:55 |  80% ] transition 1498 / 1872, remaining: 4 s.
+ [ 05:15:57 |  90% ] transition 1685 / 1872, remaining: 2 s.
+ [ 05:15:59 | 100% ] transition 1872 / 1872, remaining: 0 s.
+ Finished calculation of matrix elements at 05:15:59.
+ Elapsed time: 18 s.
+
+
+ Started building polarizability matrix with 64 processor(s) at 05:15:59.
+ [ 05:15:59 |   0% ] processor  1 / 64.
+ [ 05:15:59 |   3% ] processor  3 / 64, remaining: 3 s.
+ [ 05:15:59 |   9% ] processor  7 / 64, remaining: 3 s.
+ [ 05:15:59 |  19% ] processor 13 / 64, remaining: 2 s.
+ [ 05:16:00 |  30% ] processor 20 / 64, remaining: 2 s.
+ [ 05:16:00 |  39% ] processor 26 / 64, remaining: 2 s.
+ [ 05:16:00 |  50% ] processor 33 / 64, remaining: 1 s.
+ [ 05:16:01 |  59% ] processor 39 / 64, remaining: 1 s.
+ [ 05:16:01 |  69% ] processor 45 / 64, remaining: 1 s.
+ [ 05:16:01 |  80% ] processor 52 / 64, remaining: 1 s.
+ [ 05:16:02 |  89% ] processor 58 / 64, remaining: 0 s.
+ Finished building polarizability matrix at 05:16:02.
+ Elapsed time: 3 s.
+
+ q-pt     14: Head of Epsilon         =    4.071503619291056E+000   4.321578535607846E-018
+ q-pt     14: Epsilon(2,2)            =    3.516682233035755E+000   1.177223042531875E-017
+ q-pt     14: Head of Epsilon Inverse =    6.226516319928337E-001  -3.035766082959412E-018
+ q-pt     14: Epsilon Inverse(2,2)    =    6.667564890307298E-001  -5.204170427930421E-018
+
+ Writing dielectric matrix to file
+ Ok
+
+================================================================================
+ 05:16:02   Dealing with q =  0.083333  0.250000  0.000000               15 / 31
+================================================================================
+
+ This is a regular non-zero q-point.
+ Rank of the polarizability matrix (nmtx): 1154
+
+ BLACS processor grid:   8 x   8; BLOCKSIZE =   32
+
+ Number of k-points in the irreducible BZ(q) (nrk): 144
+
+ Started calculation of matrix elements with 1872 transition(s) at 05:16:02.
+ [ 05:16:02 |   0% ] transition    1 / 1872.
+ [ 05:16:02 |   0% ] transition    3 / 1872, remaining: 15 s.
+ [ 05:16:04 |  10% ] transition  188 / 1872, remaining: 15 s.
+ [ 05:16:06 |  20% ] transition  375 / 1872, remaining: 14 s.
+ [ 05:16:07 |  30% ] transition  562 / 1872, remaining: 12 s.
+ [ 05:16:09 |  40% ] transition  749 / 1872, remaining: 10 s.
+ [ 05:16:11 |  50% ] transition  936 / 1872, remaining: 9 s.
+ [ 05:16:13 |  60% ] transition 1124 / 1872, remaining: 7 s.
+ [ 05:16:14 |  70% ] transition 1311 / 1872, remaining: 5 s.
+ [ 05:16:16 |  80% ] transition 1498 / 1872, remaining: 3 s.
+ [ 05:16:18 |  90% ] transition 1685 / 1872, remaining: 2 s.
+ [ 05:16:19 | 100% ] transition 1872 / 1872, remaining: 0 s.
+ Finished calculation of matrix elements at 05:16:19.
+ Elapsed time: 17 s.
+
+
+ Started building polarizability matrix with 64 processor(s) at 05:16:21.
+ [ 05:16:21 |   0% ] processor  1 / 64.
+ [ 05:16:21 |   3% ] processor  3 / 64, remaining: 3 s.
+ [ 05:16:21 |   9% ] processor  7 / 64, remaining: 3 s.
+ [ 05:16:21 |  19% ] processor 13 / 64, remaining: 2 s.
+ [ 05:16:22 |  30% ] processor 20 / 64, remaining: 2 s.
+ [ 05:16:22 |  39% ] processor 26 / 64, remaining: 2 s.
+ [ 05:16:22 |  50% ] processor 33 / 64, remaining: 2 s.
+ [ 05:16:23 |  59% ] processor 39 / 64, remaining: 1 s.
+ [ 05:16:23 |  69% ] processor 45 / 64, remaining: 1 s.
+ [ 05:16:23 |  80% ] processor 52 / 64, remaining: 1 s.
+ [ 05:16:24 |  89% ] processor 58 / 64, remaining: 0 s.
+ Finished building polarizability matrix at 05:16:24.
+ Elapsed time: 3 s.
+
+ q-pt     15: Head of Epsilon         =    3.382567582185363E+000  -2.609542990704094E-018
+ q-pt     15: Epsilon(2,2)            =    3.059022534858924E+000  -6.058838823547526E-018
+ q-pt     15: Head of Epsilon Inverse =    6.769014626931882E-001   6.505213034913027E-019
+ q-pt     15: Epsilon Inverse(2,2)    =    7.010416017894403E-001   3.686287386450715E-018
+
+ Writing dielectric matrix to file
+ Ok
+
+================================================================================
+ 05:16:24   Dealing with q =  0.083333  0.333333  0.000000               16 / 31
+================================================================================
+
+ This is a regular non-zero q-point.
+ Rank of the polarizability matrix (nmtx): 1161
+
+ BLACS processor grid:   8 x   8; BLOCKSIZE =   32
+
+ Number of k-points in the irreducible BZ(q) (nrk): 144
+
+ Started calculation of matrix elements with 1872 transition(s) at 05:16:24.
+ [ 05:16:24 |   0% ] transition    1 / 1872.
+ [ 05:16:24 |   0% ] transition    3 / 1872, remaining: 15 s.
+ [ 05:16:26 |  10% ] transition  188 / 1872, remaining: 16 s.
+ [ 05:16:28 |  20% ] transition  375 / 1872, remaining: 14 s.
+ [ 05:16:30 |  30% ] transition  562 / 1872, remaining: 13 s.
+ [ 05:16:32 |  40% ] transition  749 / 1872, remaining: 11 s.
+ [ 05:16:33 |  50% ] transition  936 / 1872, remaining: 9 s.
+ [ 05:16:35 |  60% ] transition 1124 / 1872, remaining: 7 s.
+ [ 05:16:37 |  70% ] transition 1311 / 1872, remaining: 5 s.
+ [ 05:16:39 |  80% ] transition 1498 / 1872, remaining: 4 s.
+ [ 05:16:41 |  90% ] transition 1685 / 1872, remaining: 2 s.
+ [ 05:16:42 | 100% ] transition 1872 / 1872, remaining: 0 s.
+ Finished calculation of matrix elements at 05:16:42.
+ Elapsed time: 18 s.
+
+
+ Started building polarizability matrix with 64 processor(s) at 05:16:44.
+ [ 05:16:44 |   0% ] processor  1 / 64.
+ [ 05:16:44 |   3% ] processor  3 / 64, remaining: 3 s.
+ [ 05:16:44 |   9% ] processor  7 / 64, remaining: 3 s.
+ [ 05:16:44 |  19% ] processor 13 / 64, remaining: 2 s.
+ [ 05:16:44 |  30% ] processor 20 / 64, remaining: 2 s.
+ [ 05:16:45 |  39% ] processor 26 / 64, remaining: 2 s.
+ [ 05:16:45 |  50% ] processor 33 / 64, remaining: 1 s.
+ [ 05:16:45 |  59% ] processor 39 / 64, remaining: 1 s.
+ [ 05:16:46 |  69% ] processor 45 / 64, remaining: 1 s.
+ [ 05:16:46 |  80% ] processor 52 / 64, remaining: 1 s.
+ [ 05:16:46 |  89% ] processor 58 / 64, remaining: 0 s.
+ Finished building polarizability matrix at 05:16:47.
+ Elapsed time: 3 s.
+
+ q-pt     16: Head of Epsilon         =    2.790728508068314E+000  -6.178145522822259E-019
+ q-pt     16: Epsilon(2,2)            =    2.604061735166733E+000   1.850763001699688E-018
+ q-pt     16: Head of Epsilon Inverse =    7.171333666259976E-001  -8.673617379884035E-019
+ q-pt     16: Epsilon Inverse(2,2)    =    7.316272018909057E-001   7.589415207398531E-019
+
+ Writing dielectric matrix to file
+ Ok
+
+================================================================================
+ 05:16:47   Dealing with q =  0.083333  0.416667  0.000000               17 / 31
+================================================================================
+
+ This is a regular non-zero q-point.
+ Rank of the polarizability matrix (nmtx): 1165
+
+ BLACS processor grid:   8 x   8; BLOCKSIZE =   32
+
+ Number of k-points in the irreducible BZ(q) (nrk): 144
+
+ Started calculation of matrix elements with 1872 transition(s) at 05:16:47.
+ [ 05:16:47 |   0% ] transition    1 / 1872.
+ [ 05:16:47 |   0% ] transition    3 / 1872, remaining: 15 s.
+ [ 05:16:49 |  10% ] transition  188 / 1872, remaining: 16 s.
+ [ 05:16:51 |  20% ] transition  375 / 1872, remaining: 14 s.
+ [ 05:16:52 |  30% ] transition  562 / 1872, remaining: 13 s.
+ [ 05:16:54 |  40% ] transition  749 / 1872, remaining: 11 s.
+ [ 05:16:56 |  50% ] transition  936 / 1872, remaining: 9 s.
+ [ 05:16:58 |  60% ] transition 1124 / 1872, remaining: 7 s.
+ [ 05:17:00 |  70% ] transition 1311 / 1872, remaining: 5 s.
+ [ 05:17:02 |  80% ] transition 1498 / 1872, remaining: 4 s.
+ [ 05:17:03 |  90% ] transition 1685 / 1872, remaining: 2 s.
+ [ 05:17:05 | 100% ] transition 1872 / 1872, remaining: 0 s.
+ Finished calculation of matrix elements at 05:17:05.
+ Elapsed time: 18 s.
+
+
+ Started building polarizability matrix with 64 processor(s) at 05:17:06.
+ [ 05:17:06 |   0% ] processor  1 / 64.
+ [ 05:17:06 |   3% ] processor  3 / 64, remaining: 3 s.
+ [ 05:17:07 |   9% ] processor  7 / 64, remaining: 3 s.
+ [ 05:17:07 |  19% ] processor 13 / 64, remaining: 2 s.
+ [ 05:17:07 |  30% ] processor 20 / 64, remaining: 2 s.
+ [ 05:17:07 |  39% ] processor 26 / 64, remaining: 2 s.
+ [ 05:17:08 |  50% ] processor 33 / 64, remaining: 1 s.
+ [ 05:17:08 |  59% ] processor 39 / 64, remaining: 1 s.
+ [ 05:17:08 |  69% ] processor 45 / 64, remaining: 1 s.
+ [ 05:17:09 |  80% ] processor 52 / 64, remaining: 1 s.
+ [ 05:17:09 |  89% ] processor 58 / 64, remaining: 0 s.
+ Finished building polarizability matrix at 05:17:09.
+ Elapsed time: 3 s.
+
+ q-pt     17: Head of Epsilon         =    2.332574615621836E+000  -1.384578279051039E-018
+ q-pt     17: Epsilon(2,2)            =    2.223744125954284E+000   3.321869516815169E-019
+ q-pt     17: Head of Epsilon Inverse =    7.495833364648307E-001  -1.734723475976807E-018
+ q-pt     17: Epsilon Inverse(2,2)    =    7.588144206254629E-001  -2.168404344971009E-019
+
+ Writing dielectric matrix to file
+ Ok
+
+================================================================================
+ 05:17:10   Dealing with q =  0.083333  0.500000  0.000000               18 / 31
+================================================================================
+
+ This is a regular non-zero q-point.
+ Rank of the polarizability matrix (nmtx): 1165
+
+ BLACS processor grid:   8 x   8; BLOCKSIZE =   32
+
+ Number of k-points in the irreducible BZ(q) (nrk): 144
+
+ Started calculation of matrix elements with 1872 transition(s) at 05:17:10.
+ [ 05:17:10 |   0% ] transition    1 / 1872.
+ [ 05:17:10 |   0% ] transition    3 / 1872, remaining: 15 s.
+ [ 05:17:12 |  10% ] transition  188 / 1872, remaining: 16 s.
+ [ 05:17:13 |  20% ] transition  375 / 1872, remaining: 14 s.
+ [ 05:17:15 |  30% ] transition  562 / 1872, remaining: 13 s.
+ [ 05:17:17 |  40% ] transition  749 / 1872, remaining: 11 s.
+ [ 05:17:19 |  50% ] transition  936 / 1872, remaining: 9 s.
+ [ 05:17:21 |  60% ] transition 1124 / 1872, remaining: 7 s.
+ [ 05:17:23 |  70% ] transition 1311 / 1872, remaining: 6 s.
+ [ 05:17:25 |  80% ] transition 1498 / 1872, remaining: 4 s.
+ [ 05:17:26 |  90% ] transition 1685 / 1872, remaining: 2 s.
+ [ 05:17:28 | 100% ] transition 1872 / 1872, remaining: 0 s.
+ Finished calculation of matrix elements at 05:17:28.
+ Elapsed time: 19 s.
+
+
+ Started building polarizability matrix with 64 processor(s) at 05:17:29.
+ [ 05:17:29 |   0% ] processor  1 / 64.
+ [ 05:17:29 |   3% ] processor  3 / 64, remaining: 3 s.
+ [ 05:17:29 |   9% ] processor  7 / 64, remaining: 3 s.
+ [ 05:17:30 |  19% ] processor 13 / 64, remaining: 2 s.
+ [ 05:17:30 |  30% ] processor 20 / 64, remaining: 2 s.
+ [ 05:17:30 |  39% ] processor 26 / 64, remaining: 2 s.
+ [ 05:17:31 |  50% ] processor 33 / 64, remaining: 2 s.
+ [ 05:17:31 |  59% ] processor 39 / 64, remaining: 1 s.
+ [ 05:17:31 |  69% ] processor 45 / 64, remaining: 1 s.
+ [ 05:17:32 |  80% ] processor 52 / 64, remaining: 1 s.
+ [ 05:17:32 |  89% ] processor 58 / 64, remaining: 0 s.
+ Finished building polarizability matrix at 05:17:32.
+ Elapsed time: 3 s.
+
+ q-pt     18: Head of Epsilon         =    2.332574615621632E+000  -1.437481327384698E-018
+ q-pt     18: Epsilon(2,2)            =    2.223744125949660E+000   2.492804643426905E-018
+ q-pt     18: Head of Epsilon Inverse =    7.495833364645563E-001   4.336808689942018E-019
+ q-pt     18: Epsilon Inverse(2,2)    =    7.588144206254858E-001   1.084202172485504E-019
+
+ Writing dielectric matrix to file
+ Ok
+
+================================================================================
+ 05:17:32   Dealing with q =  0.083333  0.583333  0.000000               19 / 31
+================================================================================
+
+ This is a regular non-zero q-point.
+ Rank of the polarizability matrix (nmtx): 1161
+
+ BLACS processor grid:   8 x   8; BLOCKSIZE =   32
+
+ Number of k-points in the irreducible BZ(q) (nrk): 144
+
+ Started calculation of matrix elements with 1872 transition(s) at 05:17:33.
+ [ 05:17:33 |   0% ] transition    1 / 1872.
+ [ 05:17:33 |   0% ] transition    3 / 1872, remaining: 15 s.
+ [ 05:17:34 |  10% ] transition  188 / 1872, remaining: 16 s.
+ [ 05:17:36 |  20% ] transition  375 / 1872, remaining: 14 s.
+ [ 05:17:38 |  30% ] transition  562 / 1872, remaining: 13 s.
+ [ 05:17:40 |  40% ] transition  749 / 1872, remaining: 11 s.
+ [ 05:17:42 |  50% ] transition  936 / 1872, remaining: 9 s.
+ [ 05:17:44 |  60% ] transition 1124 / 1872, remaining: 7 s.
+ [ 05:17:45 |  70% ] transition 1311 / 1872, remaining: 6 s.
+ [ 05:17:47 |  80% ] transition 1498 / 1872, remaining: 4 s.
+ [ 05:17:49 |  90% ] transition 1685 / 1872, remaining: 2 s.
+ [ 05:17:51 | 100% ] transition 1872 / 1872, remaining: 0 s.
+ Finished calculation of matrix elements at 05:17:51.
+ Elapsed time: 18 s.
+
+
+ Started building polarizability matrix with 64 processor(s) at 05:17:52.
+ [ 05:17:52 |   0% ] processor  1 / 64.
+ [ 05:17:52 |   3% ] processor  3 / 64, remaining: 3 s.
+ [ 05:17:52 |   9% ] processor  7 / 64, remaining: 3 s.
+ [ 05:17:53 |  19% ] processor 13 / 64, remaining: 3 s.
+ [ 05:17:53 |  30% ] processor 20 / 64, remaining: 2 s.
+ [ 05:17:53 |  39% ] processor 26 / 64, remaining: 2 s.
+ [ 05:17:54 |  50% ] processor 33 / 64, remaining: 2 s.
+ [ 05:17:54 |  59% ] processor 39 / 64, remaining: 1 s.
+ [ 05:17:54 |  69% ] processor 45 / 64, remaining: 1 s.
+ [ 05:17:55 |  80% ] processor 52 / 64, remaining: 1 s.
+ [ 05:17:55 |  89% ] processor 58 / 64, remaining: 0 s.
+ Finished building polarizability matrix at 05:17:55.
+ Elapsed time: 3 s.
+
+ q-pt     19: Head of Epsilon         =    2.790728498873113E+000   7.151242453040896E-019
+ q-pt     19: Epsilon(2,2)            =    2.604061727864308E+000  -4.439248350623961E-019
+ q-pt     19: Head of Epsilon Inverse =    7.171333671228832E-001  -8.673617379884035E-019
+ q-pt     19: Epsilon Inverse(2,2)    =    7.316272022904613E-001   1.084202172485504E-018
+
+ Writing dielectric matrix to file
+ Ok
+
+================================================================================
+ 05:17:55   Dealing with q =  0.083333  0.666667  0.000000               20 / 31
+================================================================================
+
+ This is a regular non-zero q-point.
+ Rank of the polarizability matrix (nmtx): 1154
+
+ BLACS processor grid:   8 x   8; BLOCKSIZE =   32
+
+ Number of k-points in the irreducible BZ(q) (nrk): 144
+
+ Started calculation of matrix elements with 1872 transition(s) at 05:17:56.
+ [ 05:17:56 |   0% ] transition    1 / 1872.
+ [ 05:17:56 |   0% ] transition    3 / 1872, remaining: 15 s.
+ [ 05:17:57 |  10% ] transition  188 / 1872, remaining: 16 s.
+ [ 05:17:59 |  20% ] transition  375 / 1872, remaining: 14 s.
+ [ 05:18:01 |  30% ] transition  562 / 1872, remaining: 13 s.
+ [ 05:18:03 |  40% ] transition  749 / 1872, remaining: 11 s.
+ [ 05:18:05 |  50% ] transition  936 / 1872, remaining: 9 s.
+ [ 05:18:07 |  60% ] transition 1124 / 1872, remaining: 7 s.
+ [ 05:18:08 |  70% ] transition 1311 / 1872, remaining: 5 s.
+ [ 05:18:10 |  80% ] transition 1498 / 1872, remaining: 4 s.
+ [ 05:18:12 |  90% ] transition 1685 / 1872, remaining: 2 s.
+ [ 05:18:14 | 100% ] transition 1872 / 1872, remaining: 0 s.
+ Finished calculation of matrix elements at 05:18:14.
+ Elapsed time: 18 s.
+
+
+ Started building polarizability matrix with 64 processor(s) at 05:18:15.
+ [ 05:18:15 |   0% ] processor  1 / 64.
+ [ 05:18:15 |   3% ] processor  3 / 64, remaining: 3 s.
+ [ 05:18:15 |   9% ] processor  7 / 64, remaining: 3 s.
+ [ 05:18:16 |  19% ] processor 13 / 64, remaining: 2 s.
+ [ 05:18:16 |  30% ] processor 20 / 64, remaining: 2 s.
+ [ 05:18:16 |  39% ] processor 26 / 64, remaining: 2 s.
+ [ 05:18:17 |  50% ] processor 33 / 64, remaining: 2 s.
+ [ 05:18:17 |  59% ] processor 39 / 64, remaining: 1 s.
+ [ 05:18:17 |  69% ] processor 45 / 64, remaining: 1 s.
+ [ 05:18:18 |  80% ] processor 52 / 64, remaining: 1 s.
+ [ 05:18:18 |  89% ] processor 58 / 64, remaining: 0 s.
+ Finished building polarizability matrix at 05:18:18.
+ Elapsed time: 3 s.
+
+ q-pt     20: Head of Epsilon         =    3.382567582180933E+000   3.045703117700080E-018
+ q-pt     20: Epsilon(2,2)            =    3.059022534851713E+000  -3.361918559713862E-018
+ q-pt     20: Head of Epsilon Inverse =    6.769014626927083E-001  -2.385244779468110E-018
+ q-pt     20: Epsilon Inverse(2,2)    =    7.010416017892471E-001   2.276824562219559E-018
+
+ Writing dielectric matrix to file
+ Ok
+
+================================================================================
+ 05:18:18   Dealing with q =  0.083333  0.750000  0.000000               21 / 31
+================================================================================
+
+ This is a regular non-zero q-point.
+ Rank of the polarizability matrix (nmtx): 1161
+
+ BLACS processor grid:   8 x   8; BLOCKSIZE =   32
+
+ Number of k-points in the irreducible BZ(q) (nrk): 144
+
+ Started calculation of matrix elements with 1872 transition(s) at 05:18:19.
+ [ 05:18:19 |   0% ] transition    1 / 1872.
+ [ 05:18:19 |   0% ] transition    3 / 1872, remaining: 15 s.
+ [ 05:18:20 |  10% ] transition  188 / 1872, remaining: 15 s.
+ [ 05:18:22 |  20% ] transition  375 / 1872, remaining: 13 s.
+ [ 05:18:24 |  30% ] transition  562 / 1872, remaining: 12 s.
+ [ 05:18:25 |  40% ] transition  749 / 1872, remaining: 10 s.
+ [ 05:18:27 |  50% ] transition  936 / 1872, remaining: 8 s.
+ [ 05:18:29 |  60% ] transition 1124 / 1872, remaining: 7 s.
+ [ 05:18:30 |  70% ] transition 1311 / 1872, remaining: 5 s.
+ [ 05:18:32 |  80% ] transition 1498 / 1872, remaining: 3 s.
+ [ 05:18:34 |  90% ] transition 1685 / 1872, remaining: 2 s.
+ [ 05:18:35 | 100% ] transition 1872 / 1872, remaining: 0 s.
+ Finished calculation of matrix elements at 05:18:35.
+ Elapsed time: 17 s.
+
+
+ Started building polarizability matrix with 64 processor(s) at 05:18:37.
+ [ 05:18:37 |   0% ] processor  1 / 64.
+ [ 05:18:37 |   3% ] processor  3 / 64, remaining: 3 s.
+ [ 05:18:37 |   9% ] processor  7 / 64, remaining: 3 s.
+ [ 05:18:37 |  19% ] processor 13 / 64, remaining: 2 s.
+ [ 05:18:38 |  30% ] processor 20 / 64, remaining: 2 s.
+ [ 05:18:38 |  39% ] processor 26 / 64, remaining: 2 s.
+ [ 05:18:38 |  50% ] processor 33 / 64, remaining: 2 s.
+ [ 05:18:38 |  59% ] processor 39 / 64, remaining: 1 s.
+ [ 05:18:39 |  69% ] processor 45 / 64, remaining: 1 s.
+ [ 05:18:39 |  80% ] processor 52 / 64, remaining: 1 s.
+ [ 05:18:39 |  89% ] processor 58 / 64, remaining: 0 s.
+ Finished building polarizability matrix at 05:18:40.
+ Elapsed time: 3 s.
+
+ q-pt     21: Head of Epsilon         =    4.071503619259973E+000  -6.075092992149071E-018
+ q-pt     21: Epsilon(2,2)            =    3.516682233014020E+000   6.795819838767953E-019
+ q-pt     21: Head of Epsilon Inverse =    6.226516319929790E-001   2.602085213965211E-018
+ q-pt     21: Epsilon Inverse(2,2)    =    6.667564890308191E-001   4.065758146820642E-019
+
+ Writing dielectric matrix to file
+ Ok
+
+================================================================================
+ 05:18:40   Dealing with q =  0.166667  0.166667  0.000000               22 / 31
+================================================================================
+
+ This is a regular non-zero q-point.
+ Rank of the polarizability matrix (nmtx): 1164
+
+ BLACS processor grid:   8 x   8; BLOCKSIZE =   32
+
+ Number of k-points in the irreducible BZ(q) (nrk): 144
+
+ Started calculation of matrix elements with 1872 transition(s) at 05:18:40.
+ [ 05:18:40 |   0% ] transition    1 / 1872.
+ [ 05:18:40 |   0% ] transition    3 / 1872, remaining: 13 s.
+ [ 05:18:42 |  10% ] transition  188 / 1872, remaining: 15 s.
+ [ 05:18:43 |  20% ] transition  375 / 1872, remaining: 13 s.
+ [ 05:18:45 |  30% ] transition  562 / 1872, remaining: 12 s.
+ [ 05:18:47 |  40% ] transition  749 / 1872, remaining: 10 s.
+ [ 05:18:49 |  50% ] transition  936 / 1872, remaining: 8 s.
+ [ 05:18:50 |  60% ] transition 1124 / 1872, remaining: 7 s.
+ [ 05:18:52 |  70% ] transition 1311 / 1872, remaining: 5 s.
+ [ 05:18:54 |  80% ] transition 1498 / 1872, remaining: 3 s.
+ [ 05:18:55 |  90% ] transition 1685 / 1872, remaining: 2 s.
+ [ 05:18:57 | 100% ] transition 1872 / 1872, remaining: 0 s.
+ Finished calculation of matrix elements at 05:18:57.
+ Elapsed time: 17 s.
+
+
+ Started building polarizability matrix with 64 processor(s) at 05:18:58.
+ [ 05:18:58 |   0% ] processor  1 / 64.
+ [ 05:18:58 |   3% ] processor  3 / 64, remaining: 3 s.
+ [ 05:18:58 |   9% ] processor  7 / 64, remaining: 3 s.
+ [ 05:18:59 |  19% ] processor 13 / 64, remaining: 2 s.
+ [ 05:18:59 |  30% ] processor 20 / 64, remaining: 2 s.
+ [ 05:18:59 |  39% ] processor 26 / 64, remaining: 2 s.
+ [ 05:18:59 |  50% ] processor 33 / 64, remaining: 2 s.
+ [ 05:19:00 |  59% ] processor 39 / 64, remaining: 1 s.
+ [ 05:19:00 |  69% ] processor 45 / 64, remaining: 1 s.
+ [ 05:19:00 |  80% ] processor 52 / 64, remaining: 1 s.
+ [ 05:19:01 |  89% ] processor 58 / 64, remaining: 0 s.
+ Finished building polarizability matrix at 05:19:01.
+ Elapsed time: 3 s.
+
+ q-pt     22: Head of Epsilon         =    3.488890193383431E+000  -1.673993802737606E-018
+ q-pt     22: Epsilon(2,2)            =    3.135782518177273E+000   1.488684143392373E-018
+ q-pt     22: Head of Epsilon Inverse =    6.697796454921966E-001   1.921660451920601E-018
+ q-pt     22: Epsilon Inverse(2,2)    =    6.961087550602760E-001   1.345099001388087E-018
+
+ Writing dielectric matrix to file
+ Ok
+
+================================================================================
+ 05:19:01   Dealing with q =  0.166667  0.250000  0.000000               23 / 31
+================================================================================
+
+ This is a regular non-zero q-point.
+ Rank of the polarizability matrix (nmtx): 1158
+
+ BLACS processor grid:   8 x   8; BLOCKSIZE =   32
+
+ Number of k-points in the irreducible BZ(q) (nrk): 144
+
+ Started calculation of matrix elements with 1872 transition(s) at 05:19:01.
+ [ 05:19:01 |   0% ] transition    1 / 1872.
+ [ 05:19:01 |   0% ] transition    3 / 1872, remaining: 15 s.
+ [ 05:19:03 |  10% ] transition  188 / 1872, remaining: 15 s.
+ [ 05:19:05 |  20% ] transition  375 / 1872, remaining: 13 s.
+ [ 05:19:06 |  30% ] transition  562 / 1872, remaining: 12 s.
+ [ 05:19:08 |  40% ] transition  749 / 1872, remaining: 10 s.
+ [ 05:19:10 |  50% ] transition  936 / 1872, remaining: 9 s.
+ [ 05:19:12 |  60% ] transition 1124 / 1872, remaining: 7 s.
+ [ 05:19:13 |  70% ] transition 1311 / 1872, remaining: 5 s.
+ [ 05:19:15 |  80% ] transition 1498 / 1872, remaining: 3 s.
+ [ 05:19:17 |  90% ] transition 1685 / 1872, remaining: 2 s.
+ [ 05:19:19 | 100% ] transition 1872 / 1872, remaining: 0 s.
+ Finished calculation of matrix elements at 05:19:19.
+ Elapsed time: 17 s.
+
+
+ Started building polarizability matrix with 64 processor(s) at 05:19:19.
+ [ 05:19:19 |   0% ] processor  1 / 64.
+ [ 05:19:19 |   3% ] processor  3 / 64, remaining: 3 s.
+ [ 05:19:20 |   9% ] processor  7 / 64, remaining: 3 s.
+ [ 05:19:20 |  19% ] processor 13 / 64, remaining: 2 s.
+ [ 05:19:20 |  30% ] processor 20 / 64, remaining: 2 s.
+ [ 05:19:20 |  39% ] processor 26 / 64, remaining: 2 s.
+ [ 05:19:21 |  50% ] processor 33 / 64, remaining: 1 s.
+ [ 05:19:21 |  59% ] processor 39 / 64, remaining: 1 s.
+ [ 05:19:21 |  69% ] processor 45 / 64, remaining: 1 s.
+ [ 05:19:22 |  80% ] processor 52 / 64, remaining: 1 s.
+ [ 05:19:22 |  89% ] processor 58 / 64, remaining: 0 s.
+ Finished building polarizability matrix at 05:19:22.
+ Elapsed time: 3 s.
+
+ q-pt     23: Head of Epsilon         =    2.930961379964033E+000   2.888230020118013E-018
+ q-pt     23: Epsilon(2,2)            =    2.716192096113752E+000  -8.288081345116010E-019
+ q-pt     23: Head of Epsilon Inverse =    7.082072996694777E-001   3.794707603699266E-019
+ q-pt     23: Epsilon Inverse(2,2)    =    7.246087991912213E-001  -2.168404344971009E-019
+
+ Writing dielectric matrix to file
+ Ok
+
+================================================================================
+ 05:19:23   Dealing with q =  0.166667  0.333333  0.000000               24 / 31
+================================================================================
+
+ This is a regular non-zero q-point.
+ Rank of the polarizability matrix (nmtx): 1164
+
+ BLACS processor grid:   8 x   8; BLOCKSIZE =   32
+
+ Number of k-points in the irreducible BZ(q) (nrk): 144
+
+ Started calculation of matrix elements with 1872 transition(s) at 05:19:23.
+ [ 05:19:23 |   0% ] transition    1 / 1872.
+ [ 05:19:23 |   0% ] transition    3 / 1872, remaining: 15 s.
+ [ 05:19:25 |  10% ] transition  188 / 1872, remaining: 16 s.
+ [ 05:19:26 |  20% ] transition  375 / 1872, remaining: 14 s.
+ [ 05:19:28 |  30% ] transition  562 / 1872, remaining: 13 s.
+ [ 05:19:30 |  40% ] transition  749 / 1872, remaining: 11 s.
+ [ 05:19:32 |  50% ] transition  936 / 1872, remaining: 9 s.
+ [ 05:19:34 |  60% ] transition 1124 / 1872, remaining: 7 s.
+ [ 05:19:35 |  70% ] transition 1311 / 1872, remaining: 5 s.
+ [ 05:19:37 |  80% ] transition 1498 / 1872, remaining: 4 s.
+ [ 05:19:39 |  90% ] transition 1685 / 1872, remaining: 2 s.
+ [ 05:19:41 | 100% ] transition 1872 / 1872, remaining: 0 s.
+ Finished calculation of matrix elements at 05:19:41.
+ Elapsed time: 18 s.
+
+
+ Started building polarizability matrix with 64 processor(s) at 05:19:42.
+ [ 05:19:42 |   0% ] processor  1 / 64.
+ [ 05:19:42 |   3% ] processor  3 / 64, remaining: 3 s.
+ [ 05:19:42 |   9% ] processor  7 / 64, remaining: 3 s.
+ [ 05:19:42 |  19% ] processor 13 / 64, remaining: 2 s.
+ [ 05:19:43 |  30% ] processor 20 / 64, remaining: 2 s.
+ [ 05:19:43 |  39% ] processor 26 / 64, remaining: 2 s.
+ [ 05:19:43 |  50% ] processor 33 / 64, remaining: 2 s.
+ [ 05:19:44 |  59% ] processor 39 / 64, remaining: 1 s.
+ [ 05:19:44 |  69% ] processor 45 / 64, remaining: 1 s.
+ [ 05:19:44 |  80% ] processor 52 / 64, remaining: 1 s.
+ [ 05:19:45 |  89% ] processor 58 / 64, remaining: 0 s.
+ Finished building polarizability matrix at 05:19:45.
+ Elapsed time: 3 s.
+
+ q-pt     24: Head of Epsilon         =    2.466626521488891E+000   1.356031842737286E-018
+ q-pt     24: Epsilon(2,2)            =    2.337391702411700E+000   1.827254170261557E-018
+ q-pt     24: Head of Epsilon Inverse =    7.403050400182407E-001  -1.897353801849633E-018
+ q-pt     24: Epsilon Inverse(2,2)    =    7.509875274731299E-001  -1.057097118173367E-018
+
+ Writing dielectric matrix to file
+ Ok
+
+================================================================================
+ 05:19:45   Dealing with q =  0.166667  0.416667  0.000000               25 / 31
+================================================================================
+
+ This is a regular non-zero q-point.
+ Rank of the polarizability matrix (nmtx): 1170
+
+ BLACS processor grid:   8 x   8; BLOCKSIZE =   32
+
+ Number of k-points in the irreducible BZ(q) (nrk): 144
+
+ Started calculation of matrix elements with 1872 transition(s) at 05:19:45.
+ [ 05:19:45 |   0% ] transition    1 / 1872.
+ [ 05:19:45 |   0% ] transition    3 / 1872, remaining: 15 s.
+ [ 05:19:47 |  10% ] transition  188 / 1872, remaining: 16 s.
+ [ 05:19:49 |  20% ] transition  375 / 1872, remaining: 14 s.
+ [ 05:19:51 |  30% ] transition  562 / 1872, remaining: 12 s.
+ [ 05:19:52 |  40% ] transition  749 / 1872, remaining: 11 s.
+ [ 05:19:54 |  50% ] transition  936 / 1872, remaining: 9 s.
+ [ 05:19:56 |  60% ] transition 1124 / 1872, remaining: 7 s.
+ [ 05:19:58 |  70% ] transition 1311 / 1872, remaining: 5 s.
+ [ 05:20:00 |  80% ] transition 1498 / 1872, remaining: 4 s.
+ [ 05:20:01 |  90% ] transition 1685 / 1872, remaining: 2 s.
+ [ 05:20:03 | 100% ] transition 1872 / 1872, remaining: 0 s.
+ Finished calculation of matrix elements at 05:20:03.
+ Elapsed time: 18 s.
+
+
+ Started building polarizability matrix with 64 processor(s) at 05:20:04.
+ [ 05:20:04 |   0% ] processor  1 / 64.
+ [ 05:20:04 |   3% ] processor  3 / 64, remaining: 3 s.
+ [ 05:20:05 |   9% ] processor  7 / 64, remaining: 3 s.
+ [ 05:20:05 |  19% ] processor 13 / 64, remaining: 2 s.
+ [ 05:20:05 |  30% ] processor 20 / 64, remaining: 2 s.
+ [ 05:20:05 |  39% ] processor 26 / 64, remaining: 2 s.
+ [ 05:20:06 |  50% ] processor 33 / 64, remaining: 2 s.
+ [ 05:20:06 |  59% ] processor 39 / 64, remaining: 1 s.
+ [ 05:20:06 |  69% ] processor 45 / 64, remaining: 1 s.
+ [ 05:20:07 |  80% ] processor 52 / 64, remaining: 1 s.
+ [ 05:20:07 |  89% ] processor 58 / 64, remaining: 0 s.
+ Finished building polarizability matrix at 05:20:07.
+ Elapsed time: 3 s.
+
+ q-pt     25: Head of Epsilon         =    2.107598221896529E+000   8.338159469017417E-020
+ q-pt     25: Epsilon(2,2)            =    2.107598217808976E+000  -3.289404430896192E-018
+ q-pt     25: Head of Epsilon Inverse =    7.679842526711280E-001  -1.951563910473908E-018
+ q-pt     25: Epsilon Inverse(2,2)    =    7.679842529979759E-001   1.761828530288945E-018
+
+ Writing dielectric matrix to file
+ Ok
+
+================================================================================
+ 05:20:07   Dealing with q =  0.166667  0.500000  0.000000               26 / 31
+================================================================================
+
+ This is a regular non-zero q-point.
+ Rank of the polarizability matrix (nmtx): 1164
+
+ BLACS processor grid:   8 x   8; BLOCKSIZE =   32
+
+ Number of k-points in the irreducible BZ(q) (nrk): 144
+
+ Started calculation of matrix elements with 1872 transition(s) at 05:20:08.
+ [ 05:20:08 |   0% ] transition    1 / 1872.
+ [ 05:20:08 |   0% ] transition    3 / 1872, remaining: 15 s.
+ [ 05:20:09 |  10% ] transition  188 / 1872, remaining: 16 s.
+ [ 05:20:11 |  20% ] transition  375 / 1872, remaining: 14 s.
+ [ 05:20:13 |  30% ] transition  562 / 1872, remaining: 12 s.
+ [ 05:20:15 |  40% ] transition  749 / 1872, remaining: 11 s.
+ [ 05:20:17 |  50% ] transition  936 / 1872, remaining: 9 s.
+ [ 05:20:18 |  60% ] transition 1124 / 1872, remaining: 7 s.
+ [ 05:20:20 |  70% ] transition 1311 / 1872, remaining: 5 s.
+ [ 05:20:22 |  80% ] transition 1498 / 1872, remaining: 4 s.
+ [ 05:20:24 |  90% ] transition 1685 / 1872, remaining: 2 s.
+ [ 05:20:25 | 100% ] transition 1872 / 1872, remaining: 0 s.
+ Finished calculation of matrix elements at 05:20:25.
+ Elapsed time: 18 s.
+
+
+ Started building polarizability matrix with 64 processor(s) at 05:20:27.
+ [ 05:20:27 |   0% ] processor  1 / 64.
+ [ 05:20:27 |   3% ] processor  3 / 64, remaining: 3 s.
+ [ 05:20:27 |   9% ] processor  7 / 64, remaining: 3 s.
+ [ 05:20:27 |  19% ] processor 13 / 64, remaining: 2 s.
+ [ 05:20:28 |  30% ] processor 20 / 64, remaining: 2 s.
+ [ 05:20:28 |  39% ] processor 26 / 64, remaining: 2 s.
+ [ 05:20:28 |  50% ] processor 33 / 64, remaining: 2 s.
+ [ 05:20:29 |  59% ] processor 39 / 64, remaining: 1 s.
+ [ 05:20:29 |  69% ] processor 45 / 64, remaining: 1 s.
+ [ 05:20:29 |  80% ] processor 52 / 64, remaining: 1 s.
+ [ 05:20:30 |  89% ] processor 58 / 64, remaining: 0 s.
+ Finished building polarizability matrix at 05:20:30.
+ Elapsed time: 3 s.
+
+ q-pt     26: Head of Epsilon         =    2.466626521492764E+000   3.956338600314070E-018
+ q-pt     26: Epsilon(2,2)            =    2.337391702411514E+000   2.268524395463443E-018
+ q-pt     26: Head of Epsilon Inverse =    7.403050400179607E-001  -4.174178364069192E-018
+ q-pt     26: Epsilon Inverse(2,2)    =    7.509875274730645E-001   1.057097118173367E-018
+
+ Writing dielectric matrix to file
+ Ok
+
+================================================================================
+ 05:20:30   Dealing with q =  0.166667  0.583333  0.000000               27 / 31
+================================================================================
+
+ This is a regular non-zero q-point.
+ Rank of the polarizability matrix (nmtx): 1158
+
+ BLACS processor grid:   8 x   8; BLOCKSIZE =   32
+
+ Number of k-points in the irreducible BZ(q) (nrk): 144
+
+ Started calculation of matrix elements with 1872 transition(s) at 05:20:30.
+ [ 05:20:30 |   0% ] transition    1 / 1872.
+ [ 05:20:30 |   0% ] transition    3 / 1872, remaining: 15 s.
+ [ 05:20:32 |  10% ] transition  188 / 1872, remaining: 16 s.
+ [ 05:20:34 |  20% ] transition  375 / 1872, remaining: 14 s.
+ [ 05:20:36 |  30% ] transition  562 / 1872, remaining: 12 s.
+ [ 05:20:37 |  40% ] transition  749 / 1872, remaining: 11 s.
+ [ 05:20:39 |  50% ] transition  936 / 1872, remaining: 9 s.
+ [ 05:20:41 |  60% ] transition 1124 / 1872, remaining: 7 s.
+ [ 05:20:43 |  70% ] transition 1311 / 1872, remaining: 5 s.
+ [ 05:20:45 |  80% ] transition 1498 / 1872, remaining: 4 s.
+ [ 05:20:46 |  90% ] transition 1685 / 1872, remaining: 2 s.
+ [ 05:20:48 | 100% ] transition 1872 / 1872, remaining: 0 s.
+ Finished calculation of matrix elements at 05:20:48.
+ Elapsed time: 18 s.
+
+
+ Started building polarizability matrix with 64 processor(s) at 05:20:49.
+ [ 05:20:49 |   0% ] processor  1 / 64.
+ [ 05:20:49 |   3% ] processor  3 / 64, remaining: 3 s.
+ [ 05:20:50 |   9% ] processor  7 / 64, remaining: 3 s.
+ [ 05:20:50 |  19% ] processor 13 / 64, remaining: 2 s.
+ [ 05:20:50 |  30% ] processor 20 / 64, remaining: 2 s.
+ [ 05:20:50 |  39% ] processor 26 / 64, remaining: 2 s.
+ [ 05:20:51 |  50% ] processor 33 / 64, remaining: 2 s.
+ [ 05:20:51 |  59% ] processor 39 / 64, remaining: 1 s.
+ [ 05:20:51 |  69% ] processor 45 / 64, remaining: 1 s.
+ [ 05:20:52 |  80% ] processor 52 / 64, remaining: 1 s.
+ [ 05:20:52 |  89% ] processor 58 / 64, remaining: 0 s.
+ Finished building polarizability matrix at 05:20:52.
+ Elapsed time: 3 s.
+
+ q-pt     27: Head of Epsilon         =    2.930961379966322E+000   2.828208008823058E-018
+ q-pt     27: Epsilon(2,2)            =    2.716192096111940E+000  -8.517725437175345E-019
+ q-pt     27: Head of Epsilon Inverse =    7.082072996691428E-001  -3.089976191583688E-018
+ q-pt     27: Epsilon Inverse(2,2)    =    7.246087991911054E-001   8.131516293641283E-019
+
+ Writing dielectric matrix to file
+ Ok
+
+================================================================================
+ 05:20:53   Dealing with q =  0.250000  0.250000  0.000000               28 / 31
+================================================================================
+
+ This is a regular non-zero q-point.
+ Rank of the polarizability matrix (nmtx): 1158
+
+ BLACS processor grid:   8 x   8; BLOCKSIZE =   32
+
+ Number of k-points in the irreducible BZ(q) (nrk): 144
+
+ Started calculation of matrix elements with 1872 transition(s) at 05:20:53.
+ [ 05:20:53 |   0% ] transition    1 / 1872.
+ [ 05:20:53 |   0% ] transition    3 / 1872, remaining: 15 s.
+ [ 05:20:54 |  10% ] transition  188 / 1872, remaining: 15 s.
+ [ 05:20:56 |  20% ] transition  375 / 1872, remaining: 13 s.
+ [ 05:20:58 |  30% ] transition  562 / 1872, remaining: 12 s.
+ [ 05:20:59 |  40% ] transition  749 / 1872, remaining: 10 s.
+ [ 05:21:01 |  50% ] transition  936 / 1872, remaining: 8 s.
+ [ 05:21:03 |  60% ] transition 1124 / 1872, remaining: 7 s.
+ [ 05:21:04 |  70% ] transition 1311 / 1872, remaining: 5 s.
+ [ 05:21:06 |  80% ] transition 1498 / 1872, remaining: 3 s.
+ [ 05:21:08 |  90% ] transition 1685 / 1872, remaining: 2 s.
+ [ 05:21:09 | 100% ] transition 1872 / 1872, remaining: 0 s.
+ Finished calculation of matrix elements at 05:21:09.
+ Elapsed time: 17 s.
+
+
+ Started building polarizability matrix with 64 processor(s) at 05:21:10.
+ [ 05:21:10 |   0% ] processor  1 / 64.
+ [ 05:21:10 |   3% ] processor  3 / 64, remaining: 3 s.
+ [ 05:21:11 |   9% ] processor  7 / 64, remaining: 3 s.
+ [ 05:21:11 |  19% ] processor 13 / 64, remaining: 2 s.
+ [ 05:21:11 |  30% ] processor 20 / 64, remaining: 2 s.
+ [ 05:21:11 |  39% ] processor 26 / 64, remaining: 2 s.
+ [ 05:21:12 |  50% ] processor 33 / 64, remaining: 2 s.
+ [ 05:21:12 |  59% ] processor 39 / 64, remaining: 1 s.
+ [ 05:21:12 |  69% ] processor 45 / 64, remaining: 1 s.
+ [ 05:21:13 |  80% ] processor 52 / 64, remaining: 1 s.
+ [ 05:21:13 |  89% ] processor 58 / 64, remaining: 0 s.
+ Finished building polarizability matrix at 05:21:13.
+ Elapsed time: 3 s.
+
+ q-pt     28: Head of Epsilon         =    2.518897656532163E+000   9.688359986632998E-019
+ q-pt     28: Epsilon(2,2)            =    2.381279583255837E+000   8.823846189857027E-019
+ q-pt     28: Head of Epsilon Inverse =    7.368912824034364E-001   1.328147661294743E-018
+ q-pt     28: Epsilon Inverse(2,2)    =    7.481583251196972E-001  -7.589415207398531E-019
+
+ Writing dielectric matrix to file
+ Ok
+
+================================================================================
+ 05:21:14   Dealing with q =  0.250000  0.333333  0.000000               29 / 31
+================================================================================
+
+ This is a regular non-zero q-point.
+ Rank of the polarizability matrix (nmtx): 1167
+
+ BLACS processor grid:   8 x   8; BLOCKSIZE =   32
+
+ Number of k-points in the irreducible BZ(q) (nrk): 144
+
+ Started calculation of matrix elements with 1872 transition(s) at 05:21:14.
+ [ 05:21:14 |   0% ] transition    1 / 1872.
+ [ 05:21:14 |   0% ] transition    3 / 1872, remaining: 15 s.
+ [ 05:21:15 |  10% ] transition  188 / 1872, remaining: 16 s.
+ [ 05:21:17 |  20% ] transition  375 / 1872, remaining: 14 s.
+ [ 05:21:19 |  30% ] transition  562 / 1872, remaining: 12 s.
+ [ 05:21:21 |  40% ] transition  749 / 1872, remaining: 11 s.
+ [ 05:21:23 |  50% ] transition  936 / 1872, remaining: 9 s.
+ [ 05:21:24 |  60% ] transition 1124 / 1872, remaining: 7 s.
+ [ 05:21:26 |  70% ] transition 1311 / 1872, remaining: 5 s.
+ [ 05:21:28 |  80% ] transition 1498 / 1872, remaining: 4 s.
+ [ 05:21:30 |  90% ] transition 1685 / 1872, remaining: 2 s.
+ [ 05:21:32 | 100% ] transition 1872 / 1872, remaining: 0 s.
+ Finished calculation of matrix elements at 05:21:32.
+ Elapsed time: 18 s.
+
+
+ Started building polarizability matrix with 64 processor(s) at 05:21:33.
+ [ 05:21:33 |   0% ] processor  1 / 64.
+ [ 05:21:33 |   3% ] processor  3 / 64, remaining: 3 s.
+ [ 05:21:33 |   9% ] processor  7 / 64, remaining: 3 s.
+ [ 05:21:33 |  19% ] processor 13 / 64, remaining: 2 s.
+ [ 05:21:33 |  30% ] processor 20 / 64, remaining: 2 s.
+ [ 05:21:34 |  39% ] processor 26 / 64, remaining: 2 s.
+ [ 05:21:34 |  50% ] processor 33 / 64, remaining: 2 s.
+ [ 05:21:34 |  59% ] processor 39 / 64, remaining: 1 s.
+ [ 05:21:35 |  69% ] processor 45 / 64, remaining: 1 s.
+ [ 05:21:35 |  80% ] processor 52 / 64, remaining: 1 s.
+ [ 05:21:35 |  89% ] processor 58 / 64, remaining: 0 s.
+ Finished building polarizability matrix at 05:21:36.
+ Elapsed time: 3 s.
+
+ q-pt     29: Head of Epsilon         =    2.176262015185009E+000  -3.127922217167662E-019
+ q-pt     29: Epsilon(2,2)            =    2.089503850979223E+000  -2.298875824657794E-019
+ q-pt     29: Head of Epsilon Inverse =    7.629287537345308E-001   1.084202172485504E-018
+ q-pt     29: Epsilon Inverse(2,2)    =    7.707574295496227E-001   1.023215800283195E-018
+
+ Writing dielectric matrix to file
+ Ok
+
+================================================================================
+ 05:21:36   Dealing with q =  0.250000  0.416667  0.000000               30 / 31
+================================================================================
+
+ This is a regular non-zero q-point.
+ Rank of the polarizability matrix (nmtx): 1167
+
+ BLACS processor grid:   8 x   8; BLOCKSIZE =   32
+
+ Number of k-points in the irreducible BZ(q) (nrk): 144
+
+ Started calculation of matrix elements with 1872 transition(s) at 05:21:36.
+ [ 05:21:36 |   0% ] transition    1 / 1872.
+ [ 05:21:36 |   0% ] transition    3 / 1872, remaining: 15 s.
+ [ 05:21:38 |  10% ] transition  188 / 1872, remaining: 16 s.
+ [ 05:21:40 |  20% ] transition  375 / 1872, remaining: 14 s.
+ [ 05:21:41 |  30% ] transition  562 / 1872, remaining: 13 s.
+ [ 05:21:43 |  40% ] transition  749 / 1872, remaining: 11 s.
+ [ 05:21:45 |  50% ] transition  936 / 1872, remaining: 9 s.
+ [ 05:21:47 |  60% ] transition 1124 / 1872, remaining: 7 s.
+ [ 05:21:49 |  70% ] transition 1311 / 1872, remaining: 5 s.
+ [ 05:21:50 |  80% ] transition 1498 / 1872, remaining: 4 s.
+ [ 05:21:52 |  90% ] transition 1685 / 1872, remaining: 2 s.
+ [ 05:21:54 | 100% ] transition 1872 / 1872, remaining: 0 s.
+ Finished calculation of matrix elements at 05:21:54.
+ Elapsed time: 18 s.
+
+
+ Started building polarizability matrix with 64 processor(s) at 05:21:55.
+ [ 05:21:55 |   0% ] processor  1 / 64.
+ [ 05:21:55 |   3% ] processor  3 / 64, remaining: 3 s.
+ [ 05:21:55 |   9% ] processor  7 / 64, remaining: 3 s.
+ [ 05:21:55 |  19% ] processor 13 / 64, remaining: 3 s.
+ [ 05:21:56 |  30% ] processor 20 / 64, remaining: 2 s.
+ [ 05:21:56 |  39% ] processor 26 / 64, remaining: 2 s.
+ [ 05:21:56 |  50% ] processor 33 / 64, remaining: 2 s.
+ [ 05:21:57 |  59% ] processor 39 / 64, remaining: 1 s.
+ [ 05:21:57 |  69% ] processor 45 / 64, remaining: 1 s.
+ [ 05:21:57 |  80% ] processor 52 / 64, remaining: 1 s.
+ [ 05:21:58 |  89% ] processor 58 / 64, remaining: 0 s.
+ Finished building polarizability matrix at 05:21:58.
+ Elapsed time: 3 s.
+
+ q-pt     30: Head of Epsilon         =    2.176262015187454E+000  -5.917606824857572E-019
+ q-pt     30: Epsilon(2,2)            =    2.089503850979170E+000   1.016331854452386E-018
+ q-pt     30: Head of Epsilon Inverse =    7.629287537344434E-001  -8.673617379884035E-019
+ q-pt     30: Epsilon Inverse(2,2)    =    7.707574295496500E-001  -1.158741071843883E-018
+
+ Writing dielectric matrix to file
+ Ok
+
+================================================================================
+ 05:21:58   Dealing with q =  0.333333  0.333333  0.000000               31 / 31
+================================================================================
+
+ This is a regular non-zero q-point.
+ Rank of the polarizability matrix (nmtx): 1146
+
+ BLACS processor grid:   8 x   8; BLOCKSIZE =   32
+
+ Number of k-points in the irreducible BZ(q) (nrk): 50
+
+ Started calculation of matrix elements with 650 transition(s) at 05:21:58.
+ [ 05:21:58 |   0% ] transition   1 / 650.
+ [ 05:21:58 |   0% ] transition   3 / 650, remaining: 5 s.
+ [ 05:21:59 |  10% ] transition  65 / 650, remaining: 5 s.
+ [ 05:21:59 |  20% ] transition 130 / 650, remaining: 5 s.
+ [ 05:22:00 |  30% ] transition 195 / 650, remaining: 4 s.
+ [ 05:22:00 |  40% ] transition 260 / 650, remaining: 3 s.
+ [ 05:22:01 |  50% ] transition 325 / 650, remaining: 3 s.
+ [ 05:22:02 |  60% ] transition 390 / 650, remaining: 2 s.
+ [ 05:22:02 |  70% ] transition 455 / 650, remaining: 2 s.
+ [ 05:22:03 |  80% ] transition 520 / 650, remaining: 1 s.
+ [ 05:22:03 |  90% ] transition 585 / 650, remaining: 1 s.
+ [ 05:22:04 | 100% ] transition 650 / 650, remaining: 0 s.
+ Finished calculation of matrix elements at 05:22:04.
+ Elapsed time: 6 s.
+
+
+ Started building polarizability matrix with 64 processor(s) at 05:22:04.
+ [ 05:22:04 |   0% ] processor  1 / 64.
+ [ 05:22:04 |   3% ] processor  3 / 64, remaining: 3 s.
+ [ 05:22:05 |   9% ] processor  7 / 64, remaining: 2 s.
+ [ 05:22:05 |  19% ] processor 13 / 64, remaining: 2 s.
+ [ 05:22:05 |  30% ] processor 20 / 64, remaining: 2 s.
+ [ 05:22:05 |  39% ] processor 26 / 64, remaining: 2 s.
+ [ 05:22:06 |  50% ] processor 33 / 64, remaining: 1 s.
+ [ 05:22:06 |  59% ] processor 39 / 64, remaining: 1 s.
+ [ 05:22:06 |  69% ] processor 45 / 64, remaining: 1 s.
+ [ 05:22:07 |  80% ] processor 52 / 64, remaining: 1 s.
+ [ 05:22:07 |  89% ] processor 58 / 64, remaining: 0 s.
+ Finished building polarizability matrix at 05:22:07.
+ Elapsed time: 3 s.
+
+ q-pt     31: Head of Epsilon         =    1.931231327223248E+000   2.153047416255896E-019
+ q-pt     31: Epsilon(2,2)            =    1.931231324434431E+000  -6.409144842171767E-019
+ q-pt     31: Head of Epsilon Inverse =    7.845731292593804E-001  -1.626303258728257E-019
+ q-pt     31: Epsilon Inverse(2,2)    =    7.845731295191612E-001   1.260385025514399E-018
+
+ Writing dielectric matrix to file
+ Ok
+
+
+********************************************************************************
+*                                                                              *
+* Your calculation employed methods and algorithms published in peer-reviewed  *
+* papers. Please, cite the following references to give proper credit to their *
+*          authors and help support future development of BerkeleyGW.          *
+*                                                                              *
+********************************************************************************
+
+ J. Deslippe, G. Samsonidze, D. A. Strubbe, M. Jain, M. L. Cohen, and S. G.
+ Louie, BerkeleyGW: A Massively Parallel Computer Package for the Calculation
+ of the Quasiparticle and Optical Properties of Materials and Nanostructures,
+ Computer Physics Communications 183, 1269 (2012).
+
+ M. S. Hybertsen and S. G. Louie, Electron Correlation in Semiconductors and
+ Insulators: Band Gaps and Quasiparticle Energies, Phys. Rev. B 34, 5390
+ (1986).
+
+ S. Ismail-Beigi, Truncation of Periodic Image Interactions for Confined
+ Systems, Phys. Rev. B 73, 233103 (2006).
+
+ M. Del Ben, F. H. da Jornada, A. Canning, N. Wichmann, K. Raman, R. Sasanka,
+ C. Yang, S. G. Louie, and J. Deslippe, Large-Scale GW Calculations on Pre-
+ Exascale HPC Systems, Computer Physics Communications 235, 187 (2019).
+
+********************************************************************************
+
+ 
+ Timing information
+ 
+                                CPU time (s)          WALL time (s)       Number
+ Routine                       min        max        min        max     of calls
+ -------------------------  ---------  ---------  ---------  ---------  --------
+ - Eps (I/O) Comm                0.18       0.26       0.20       0.27        31
+ - Eps (I/O) IO                  0.96       0.96       0.96       0.96        31
+ - FFT Zero                      1.88       8.19       1.89       8.31    186056
+ - FFT Put                      18.60      87.85      18.54      88.01    186056
+ - FFT Plan                      0.64       4.35       0.69       4.46    325598
+ - FFT Exec                     37.24     266.08      37.26     266.39    325598
+ - FFT Mltply                    0.00      14.06       0.00      14.29    139542
+ - FFT Conjg                     1.71       1.98       1.65       1.99     46514
+ - FFT Get                       0.00       4.49       0.00       4.49    139542
+ - I/O TOTAL                     5.28       5.31       5.32       5.32        38
+ - INPUT                         1.67       1.68       1.67       1.68         1
+ - INPUT_Q                       2.69       2.70       2.70       2.70         1
+ - FULLBZ                        0.00       0.00       0.00       0.00         1
+ - GVEC                          0.21       0.23       0.21       0.23        31
+ - SUBGRP                        0.00       0.00       0.00       0.00        31
+ - IRRBZ                         0.01       0.02       0.01       0.01        31
+ - GENWF                        63.71      67.27      63.70      67.23     46514
+ - MTXEL                        60.58     386.86      60.57     386.87     46514
+ - RQSTAR                        0.00       0.01       0.00       0.01      3578
+ - GMAP                          1.24       1.47       1.23       1.49      3578
+ - EPSINV (TOTAL)                4.51      11.47       4.52      11.49        31
+ - CHI SUM (COMM)                0.62      90.57       0.63      90.60      3968
+ - CHI SUM (TOTAL)              96.79     434.74      96.80     434.74        31
+ - GENWF (VAL)                  35.71      38.48      35.65      38.44     46514
+ - GENWF (COND)                 27.76      28.81      27.78      28.81      3578
+ - EPSINV (VCOUL)                1.76       8.73       1.75       8.73        31
+ - JOB SETUP                     0.00       0.00       0.00       0.00         1
+ - Q LOOP SETUP                  0.22       0.23       0.22       0.23        31
+ - INIT CUTOFF                   0.00       0.00       0.00       0.00        31
+ - INIT SCALAPACK                0.02       0.04       0.02       0.04        31
+ - INIT ARRAYS                   0.01       4.32       0.01       4.32        31
+ - CONVERGE TESTS                0.00       0.00       0.00       0.00        31
+ - MTXEL (DENOM)                 0.00       0.11       0.00       0.11    139542
+ - MTXEL (FFT)                  60.52     386.79      60.52     386.81     46514
+ - GENWF (Ekin)                  1.29       1.35       1.26       1.45      7156
+ - GENWF (Sort)                 51.01      51.68      50.98      51.71      7156
+ - CHI SUM (zGEMM)               0.03      60.61       0.02      60.60      1984
+ - CHI SUM (PREP)                0.54      31.55       0.51      31.57      1984
+ - CHI SUM (ARRAY ALLOC)         0.03       0.08       0.03       0.07      1984
+ - EPSINV (I/O)                  1.20       1.24       1.23       1.25        31
+ - EPSINV (INVERT)               1.48       1.49       1.48       1.49        31
+ - CHI SUM (BAR)                10.21     343.44      10.21     343.44        31
+ - FFT MLTPLY                    0.00       0.61       0.00       0.65    139542
+ - TOTAL                       573.26     573.32     573.35     573.36         1
+ 
+ Job Done
+ 

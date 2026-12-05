@@ -1,0 +1,117 @@
+
+Number of cores running: 90/96
+
+96-CORE QUEUE → requesting 8 cores (max 96)
+
+ Not enough free cores: 91/96 busy → 5 free (need 8). Waiting… 00:00:00 Not enough free cores: 90/96 busy → 6 free (need 8). Waiting… 00:00:11 Not enough free cores: 90/96 busy → 6 free (need 8). Waiting… 00:00:21 Not enough free cores: 92/96 busy → 4 free (need 8). Waiting… 00:00:31 Not enough free cores: 90/96 busy → 6 free (need 8). Waiting… 00:00:41 Not enough free cores: 91/96 busy → 5 free (need 8). Waiting… 00:00:51
+ Not enough free cores: 89/96 busy → 7 free (need 8). Waiting… 00:01:02 Not enough free cores: 89/96 busy → 7 free (need 8). Waiting… 00:01:12 Not enough free cores: 89/96 busy → 7 free (need 8). Waiting… 00:01:22 Not enough free cores: 89/96 busy → 7 free (need 8). Waiting… 00:01:32 Not enough free cores: 90/96 busy → 6 free (need 8). Waiting… 00:01:43 Not enough free cores: 92/96 busy → 4 free (need 8). Waiting… 00:01:53
+ Not enough free cores: 90/96 busy → 6 free (need 8). Waiting… 00:02:03 Not enough free cores: 91/96 busy → 5 free (need 8). Waiting… 00:02:13 Not enough free cores: 92/96 busy → 4 free (need 8). Waiting… 00:02:24 Not enough free cores: 91/96 busy → 5 free (need 8). Waiting… 00:02:34 Not enough free cores: 91/96 busy → 5 free (need 8). Waiting… 00:02:44 Not enough free cores: 94/96 busy → 2 free (need 8). Waiting… 00:02:54
+ Not enough free cores: 90/96 busy → 6 free (need 8). Waiting… 00:03:05 Not enough free cores: 90/96 busy → 6 free (need 8). Waiting… 00:03:15 Not enough free cores: 91/96 busy → 5 free (need 8). Waiting… 00:03:25 Not enough free cores: 90/96 busy → 6 free (need 8). Waiting… 00:03:35 Not enough free cores: 89/96 busy → 7 free (need 8). Waiting… 00:03:45 Not enough free cores: 90/96 busy → 6 free (need 8). Waiting… 00:03:56
+ Not enough free cores: 96/96 busy → 0 free (need 8). Waiting… 00:04:06 Not enough free cores: 90/96 busy → 6 free (need 8). Waiting… 00:04:16 Not enough free cores: 90/96 busy → 6 free (need 8). Waiting… 00:04:26 Not enough free cores: 90/96 busy → 6 free (need 8). Waiting… 00:04:37 Not enough free cores: 89/96 busy → 7 free (need 8). Waiting… 00:04:47 Not enough free cores: 89/96 busy → 7 free (need 8). Waiting… 00:04:57
+ Not enough free cores: 90/96 busy → 6 free (need 8). Waiting… 00:05:07 Not enough free cores: 92/96 busy → 4 free (need 8). Waiting… 00:05:18 Not enough free cores: 89/96 busy → 7 free (need 8). Waiting… 00:05:28 Not enough free cores: 89/96 busy → 7 free (need 8). Waiting… 00:05:38 Not enough free cores: 90/96 busy → 6 free (need 8). Waiting… 00:05:48 Not enough free cores: 89/96 busy → 7 free (need 8). Waiting… 00:05:59
+ Not enough free cores: 89/96 busy → 7 free (need 8). Waiting… 00:06:09 Not enough free cores: 91/96 busy → 5 free (need 8). Waiting… 00:06:19 Not enough free cores: 93/96 busy → 3 free (need 8). Waiting… 00:06:29 Not enough free cores: 91/96 busy → 5 free (need 8). Waiting… 00:06:39 Not enough free cores: 91/96 busy → 5 free (need 8). Waiting… 00:06:50 Not enough free cores: 89/96 busy → 7 free (need 8). Waiting… 00:07:00
+ Not enough free cores: 90/96 busy → 6 free (need 8). Waiting… 00:07:10 Not enough free cores: 90/96 busy → 6 free (need 8). Waiting… 00:07:20 Not enough free cores: 91/96 busy → 5 free (need 8). Waiting… 00:07:31 Not enough free cores: 90/96 busy → 6 free (need 8). Waiting… 00:07:41 Not enough free cores: 92/96 busy → 4 free (need 8). Waiting… 00:07:51 Not enough free cores: 90/96 busy → 6 free (need 8). Waiting… 00:08:01
+ Not enough free cores: 91/96 busy → 5 free (need 8). Waiting… 00:08:12 Not enough free cores: 91/96 busy → 5 free (need 8). Waiting… 00:08:22 Not enough free cores: 89/96 busy → 7 free (need 8). Waiting… 00:08:32 Not enough free cores: 91/96 busy → 5 free (need 8). Waiting… 00:08:42 Not enough free cores: 90/96 busy → 6 free (need 8). Waiting… 00:08:53 Not enough free cores: 89/96 busy → 7 free (need 8). Waiting… 00:09:03
+ Not enough free cores: 92/96 busy → 4 free (need 8). Waiting… 00:09:13 Not enough free cores: 90/96 busy → 6 free (need 8). Waiting… 00:09:23 Not enough free cores: 90/96 busy → 6 free (need 8). Waiting… 00:09:33 Not enough free cores: 91/96 busy → 5 free (need 8). Waiting… 00:09:44 Not enough free cores: 90/96 busy → 6 free (need 8). Waiting… 00:09:54 Not enough free cores: 90/96 busy → 6 free (need 8). Waiting… 00:10:04
+ Not enough free cores: 90/96 busy → 6 free (need 8). Waiting… 00:10:14 Not enough free cores: 89/96 busy → 7 free (need 8). Waiting… 00:10:25 Not enough free cores: 91/96 busy → 5 free (need 8). Waiting… 00:10:35 Not enough free cores: 91/96 busy → 5 free (need 8). Waiting… 00:10:45 Not enough free cores: 89/96 busy → 7 free (need 8). Waiting… 00:10:55 Not enough free cores: 90/96 busy → 6 free (need 8). Waiting… 00:11:06
+ Not enough free cores: 89/96 busy → 7 free (need 8). Waiting… 00:11:16 Not enough free cores: 91/96 busy → 5 free (need 8). Waiting… 00:11:26 Not enough free cores: 90/96 busy → 6 free (need 8). Waiting… 00:11:36 Not enough free cores: 91/96 busy → 5 free (need 8). Waiting… 00:11:47 Not enough free cores: 91/96 busy → 5 free (need 8). Waiting… 00:11:57 Not enough free cores: 90/96 busy → 6 free (need 8). Waiting… 00:12:07
+ Not enough free cores: 91/96 busy → 5 free (need 8). Waiting… 00:12:17 Not enough free cores: 89/96 busy → 7 free (need 8). Waiting… 00:12:27 Not enough free cores: 89/96 busy → 7 free (need 8). Waiting… 00:12:38 Not enough free cores: 89/96 busy → 7 free (need 8). Waiting… 00:12:48 Not enough free cores: 91/96 busy → 5 free (need 8). Waiting… 00:12:58 Not enough free cores: 89/96 busy → 7 free (need 8). Waiting… 00:13:08
+ Not enough free cores: 91/96 busy → 5 free (need 8). Waiting… 00:13:19 Not enough free cores: 95/96 busy → 1 free (need 8). Waiting… 00:13:29 Not enough free cores: 90/96 busy → 6 free (need 8). Waiting… 00:13:39 Not enough free cores: 90/96 busy → 6 free (need 8). Waiting… 00:13:49 Not enough free cores: 90/96 busy → 6 free (need 8). Waiting… 00:14:00 Not enough free cores: 96/96 busy → 0 free (need 8). Waiting… 00:14:10
+ Not enough free cores: 90/96 busy → 6 free (need 8). Waiting… 00:14:20 Not enough free cores: 89/96 busy → 7 free (need 8). Waiting… 00:14:30 Not enough free cores: 90/96 busy → 6 free (need 8). Waiting… 00:14:41 Not enough free cores: 90/96 busy → 6 free (need 8). Waiting… 00:14:51 Not enough free cores: 90/96 busy → 6 free (need 8). Waiting… 00:15:01 Not enough free cores: 89/96 busy → 7 free (need 8). Waiting… 00:15:11
+ Not enough free cores: 91/96 busy → 5 free (need 8). Waiting… 00:15:21 Not enough free cores: 90/96 busy → 6 free (need 8). Waiting… 00:15:32 Not enough free cores: 92/96 busy → 4 free (need 8). Waiting… 00:15:42 Not enough free cores: 91/96 busy → 5 free (need 8). Waiting… 00:15:52 Not enough free cores: 90/96 busy → 6 free (need 8). Waiting… 00:16:02 Not enough free cores: 90/96 busy → 6 free (need 8). Waiting… 00:16:13
+ Not enough free cores: 90/96 busy → 6 free (need 8). Waiting… 00:16:23 Not enough free cores: 90/96 busy → 6 free (need 8). Waiting… 00:16:33 Not enough free cores: 89/96 busy → 7 free (need 8). Waiting… 00:16:43 Not enough free cores: 89/96 busy → 7 free (need 8). Waiting… 00:16:54 Not enough free cores: 90/96 busy → 6 free (need 8). Waiting… 00:17:04 Not enough free cores: 91/96 busy → 5 free (need 8). Waiting… 00:17:14
+ Not enough free cores: 91/96 busy → 5 free (need 8). Waiting… 00:17:24 Not enough free cores: 90/96 busy → 6 free (need 8). Waiting… 00:17:35 Not enough free cores: 90/96 busy → 6 free (need 8). Waiting… 00:17:45 Not enough free cores: 90/96 busy → 6 free (need 8). Waiting… 00:17:55 Not enough free cores: 92/96 busy → 4 free (need 8). Waiting… 00:18:05 Not enough free cores: 90/96 busy → 6 free (need 8). Waiting… 00:18:15
+ Not enough free cores: 90/96 busy → 6 free (need 8). Waiting… 00:18:26 Not enough free cores: 90/96 busy → 6 free (need 8). Waiting… 00:18:36 Not enough free cores: 92/96 busy → 4 free (need 8). Waiting… 00:18:46 Not enough free cores: 90/96 busy → 6 free (need 8). Waiting… 00:18:56 Not enough free cores: 90/96 busy → 6 free (need 8). Waiting… 00:19:07 Not enough free cores: 92/96 busy → 4 free (need 8). Waiting… 00:19:17
+ Not enough free cores: 89/96 busy → 7 free (need 8). Waiting… 00:19:27 Not enough free cores: 89/96 busy → 7 free (need 8). Waiting… 00:19:37 Not enough free cores: 92/96 busy → 4 free (need 8). Waiting… 00:19:48 Not enough free cores: 90/96 busy → 6 free (need 8). Waiting… 00:19:58 Not enough free cores: 91/96 busy → 5 free (need 8). Waiting… 00:20:08 Not enough free cores: 92/96 busy → 4 free (need 8). Waiting… 00:20:18
+ Not enough free cores: 90/96 busy → 6 free (need 8). Waiting… 00:20:29 Not enough free cores: 89/96 busy → 7 free (need 8). Waiting… 00:20:39 Not enough free cores: 92/96 busy → 4 free (need 8). Waiting… 00:20:49 Not enough free cores: 91/96 busy → 5 free (need 8). Waiting… 00:20:59 Not enough free cores: 90/96 busy → 6 free (need 8). Waiting… 00:21:09 Not enough free cores: 90/96 busy → 6 free (need 8). Waiting… 00:21:20
+ Not enough free cores: 89/96 busy → 7 free (need 8). Waiting… 00:21:30 Not enough free cores: 91/96 busy → 5 free (need 8). Waiting… 00:21:40 Not enough free cores: 92/96 busy → 4 free (need 8). Waiting… 00:21:50 Not enough free cores: 89/96 busy → 7 free (need 8). Waiting… 00:22:01 Not enough free cores: 91/96 busy → 5 free (need 8). Waiting… 00:22:11 Not enough free cores: 91/96 busy → 5 free (need 8). Waiting… 00:22:21
+ Not enough free cores: 90/96 busy → 6 free (need 8). Waiting… 00:22:31 Not enough free cores: 90/96 busy → 6 free (need 8). Waiting… 00:22:42 Not enough free cores: 90/96 busy → 6 free (need 8). Waiting… 00:22:52 Not enough free cores: 91/96 busy → 5 free (need 8). Waiting… 00:23:02 Not enough free cores: 91/96 busy → 5 free (need 8). Waiting… 00:23:12 Not enough free cores: 93/96 busy → 3 free (need 8). Waiting… 00:23:23
+ Not enough free cores: 91/96 busy → 5 free (need 8). Waiting… 00:23:33 Not enough free cores: 89/96 busy → 7 free (need 8). Waiting… 00:23:43 Not enough free cores: 90/96 busy → 6 free (need 8). Waiting… 00:23:53 Not enough free cores: 90/96 busy → 6 free (need 8). Waiting… 00:24:03 Not enough free cores: 89/96 busy → 7 free (need 8). Waiting… 00:24:14 Not enough free cores: 90/96 busy → 6 free (need 8). Waiting… 00:24:24
+ Not enough free cores: 91/96 busy → 5 free (need 8). Waiting… 00:24:34 Not enough free cores: 90/96 busy → 6 free (need 8). Waiting… 00:24:44 Not enough free cores: 91/96 busy → 5 free (need 8). Waiting… 00:24:55 Not enough free cores: 90/96 busy → 6 free (need 8). Waiting… 00:25:05 Not enough free cores: 90/96 busy → 6 free (need 8). Waiting… 00:25:15 Not enough free cores: 90/96 busy → 6 free (need 8). Waiting… 00:25:25
+ Not enough free cores: 91/96 busy → 5 free (need 8). Waiting… 00:25:36 Not enough free cores: 94/96 busy → 2 free (need 8). Waiting… 00:25:46 Not enough free cores: 90/96 busy → 6 free (need 8). Waiting… 00:25:56 Not enough free cores: 91/96 busy → 5 free (need 8). Waiting… 00:26:06 Not enough free cores: 90/96 busy → 6 free (need 8). Waiting… 00:26:17 Not enough free cores: 90/96 busy → 6 free (need 8). Waiting… 00:26:27
+ Not enough free cores: 91/96 busy → 5 free (need 8). Waiting… 00:26:37 Not enough free cores: 90/96 busy → 6 free (need 8). Waiting… 00:26:47 Not enough free cores: 93/96 busy → 3 free (need 8). Waiting… 00:26:57 Not enough free cores: 92/96 busy → 4 free (need 8). Waiting… 00:27:08 Not enough free cores: 90/96 busy → 6 free (need 8). Waiting… 00:27:18 Not enough free cores: 90/96 busy → 6 free (need 8). Waiting… 00:27:28
+ Not enough free cores: 92/96 busy → 4 free (need 8). Waiting… 00:27:38 Not enough free cores: 91/96 busy → 5 free (need 8). Waiting… 00:27:49 Not enough free cores: 91/96 busy → 5 free (need 8). Waiting… 00:27:59 Not enough free cores: 90/96 busy → 6 free (need 8). Waiting… 00:28:09 Not enough free cores: 91/96 busy → 5 free (need 8). Waiting… 00:28:19 Not enough free cores: 89/96 busy → 7 free (need 8). Waiting… 00:28:30
+ Not enough free cores: 90/96 busy → 6 free (need 8). Waiting… 00:28:40 Not enough free cores: 91/96 busy → 5 free (need 8). Waiting… 00:28:50 Not enough free cores: 94/96 busy → 2 free (need 8). Waiting… 00:29:00 Not enough free cores: 90/96 busy → 6 free (need 8). Waiting… 00:29:11 Not enough free cores: 91/96 busy → 5 free (need 8). Waiting… 00:29:21 Not enough free cores: 91/96 busy → 5 free (need 8). Waiting… 00:29:31
+ Not enough free cores: 90/96 busy → 6 free (need 8). Waiting… 00:29:41 Not enough free cores: 92/96 busy → 4 free (need 8). Waiting… 00:29:51 Not enough free cores: 91/96 busy → 5 free (need 8). Waiting… 00:30:02 Not enough free cores: 89/96 busy → 7 free (need 8). Waiting… 00:30:12 Not enough free cores: 89/96 busy → 7 free (need 8). Waiting… 00:30:22 Not enough free cores: 90/96 busy → 6 free (need 8). Waiting… 00:30:32
+ Not enough free cores: 91/96 busy → 5 free (need 8). Waiting… 00:30:43 Not enough free cores: 91/96 busy → 5 free (need 8). Waiting… 00:30:53 Not enough free cores: 90/96 busy → 6 free (need 8). Waiting… 00:31:03 Not enough free cores: 90/96 busy → 6 free (need 8). Waiting… 00:31:13 Not enough free cores: 90/96 busy → 6 free (need 8). Waiting… 00:31:24 Not enough free cores: 90/96 busy → 6 free (need 8). Waiting… 00:31:34
+ Not enough free cores: 90/96 busy → 6 free (need 8). Waiting… 00:31:44 Not enough free cores: 90/96 busy → 6 free (need 8). Waiting… 00:31:54 Not enough free cores: 92/96 busy → 4 free (need 8). Waiting… 00:32:05 Not enough free cores: 89/96 busy → 7 free (need 8). Waiting… 00:32:15 Not enough free cores: 91/96 busy → 5 free (need 8). Waiting… 00:32:25 Not enough free cores: 91/96 busy → 5 free (need 8). Waiting… 00:32:35
+ Not enough free cores: 91/96 busy → 5 free (need 8). Waiting… 00:32:46 Not enough free cores: 89/96 busy → 7 free (need 8). Waiting… 00:32:56 Not enough free cores: 95/96 busy → 1 free (need 8). Waiting… 00:33:06 Not enough free cores: 90/96 busy → 6 free (need 8). Waiting… 00:33:16 Not enough free cores: 89/96 busy → 7 free (need 8). Waiting… 00:33:27 Not enough free cores: 92/96 busy → 4 free (need 8). Waiting… 00:33:37
+ Not enough free cores: 91/96 busy → 5 free (need 8). Waiting… 00:33:47 Not enough free cores: 90/96 busy → 6 free (need 8). Waiting… 00:33:57 Not enough free cores: 90/96 busy → 6 free (need 8). Waiting… 00:34:07 Not enough free cores: 90/96 busy → 6 free (need 8). Waiting… 00:34:18 Not enough free cores: 89/96 busy → 7 free (need 8). Waiting… 00:34:28 Not enough free cores: 91/96 busy → 5 free (need 8). Waiting… 00:34:38
+ Not enough free cores: 90/96 busy → 6 free (need 8). Waiting… 00:34:48 Not enough free cores: 89/96 busy → 7 free (need 8). Waiting… 00:34:59 Not enough free cores: 90/96 busy → 6 free (need 8). Waiting… 00:35:09 Not enough free cores: 90/96 busy → 6 free (need 8). Waiting… 00:35:19 Not enough free cores: 90/96 busy → 6 free (need 8). Waiting… 00:35:29 Not enough free cores: 89/96 busy → 7 free (need 8). Waiting… 00:35:40
+ Not enough free cores: 90/96 busy → 6 free (need 8). Waiting… 00:35:50 Not enough free cores: 89/96 busy → 7 free (need 8). Waiting… 00:36:00 Not enough free cores: 90/96 busy → 6 free (need 8). Waiting… 00:36:10 Not enough free cores: 89/96 busy → 7 free (need 8). Waiting… 00:36:21 Not enough free cores: 89/96 busy → 7 free (need 8). Waiting… 00:36:31 Not enough free cores: 93/96 busy → 3 free (need 8). Waiting… 00:36:41
+ Not enough free cores: 91/96 busy → 5 free (need 8). Waiting… 00:36:51 Not enough free cores: 90/96 busy → 6 free (need 8). Waiting… 00:37:02 Not enough free cores: 90/96 busy → 6 free (need 8). Waiting… 00:37:12 Not enough free cores: 92/96 busy → 4 free (need 8). Waiting… 00:37:22 Not enough free cores: 91/96 busy → 5 free (need 8). Waiting… 00:37:32 Not enough free cores: 90/96 busy → 6 free (need 8). Waiting… 00:37:42
+ Not enough free cores: 90/96 busy → 6 free (need 8). Waiting… 00:37:53 Not enough free cores: 90/96 busy → 6 free (need 8). Waiting… 00:38:03 Not enough free cores: 91/96 busy → 5 free (need 8). Waiting… 00:38:13 Not enough free cores: 90/96 busy → 6 free (need 8). Waiting… 00:38:23 Not enough free cores: 89/96 busy → 7 free (need 8). Waiting… 00:38:34 Not enough free cores: 92/96 busy → 4 free (need 8). Waiting… 00:38:44
+ Not enough free cores: 90/96 busy → 6 free (need 8). Waiting… 00:38:54 Not enough free cores: 89/96 busy → 7 free (need 8). Waiting… 00:39:04 Not enough free cores: 91/96 busy → 5 free (need 8). Waiting… 00:39:15 Not enough free cores: 90/96 busy → 6 free (need 8). Waiting… 00:39:25 Not enough free cores: 89/96 busy → 7 free (need 8). Waiting… 00:39:35 Not enough free cores: 93/96 busy → 3 free (need 8). Waiting… 00:39:45
+ Not enough free cores: 92/96 busy → 4 free (need 8). Waiting… 00:39:56 Not enough free cores: 90/96 busy → 6 free (need 8). Waiting… 00:40:06 Not enough free cores: 89/96 busy → 7 free (need 8). Waiting… 00:40:16 Not enough free cores: 90/96 busy → 6 free (need 8). Waiting… 00:40:26 Not enough free cores: 92/96 busy → 4 free (need 8). Waiting… 00:40:36 Not enough free cores: 89/96 busy → 7 free (need 8). Waiting… 00:40:47
+ Not enough free cores: 92/96 busy → 4 free (need 8). Waiting… 00:40:57 Not enough free cores: 90/96 busy → 6 free (need 8). Waiting… 00:41:07 Not enough free cores: 89/96 busy → 7 free (need 8). Waiting… 00:41:17 Not enough free cores: 90/96 busy → 6 free (need 8). Waiting… 00:41:28 Not enough free cores: 91/96 busy → 5 free (need 8). Waiting… 00:41:38 Not enough free cores: 91/96 busy → 5 free (need 8). Waiting… 00:41:48
+ Not enough free cores: 92/96 busy → 4 free (need 8). Waiting… 00:41:58 Not enough free cores: 90/96 busy → 6 free (need 8). Waiting… 00:42:09 Not enough free cores: 89/96 busy → 7 free (need 8). Waiting… 00:42:19 Not enough free cores: 90/96 busy → 6 free (need 8). Waiting… 00:42:29 Not enough free cores: 93/96 busy → 3 free (need 8). Waiting… 00:42:39 Not enough free cores: 92/96 busy → 4 free (need 8). Waiting… 00:42:50
+ Not enough free cores: 91/96 busy → 5 free (need 8). Waiting… 00:43:00 Not enough free cores: 91/96 busy → 5 free (need 8). Waiting… 00:43:10 Not enough free cores: 90/96 busy → 6 free (need 8). Waiting… 00:43:20 Not enough free cores: 89/96 busy → 7 free (need 8). Waiting… 00:43:30 Not enough free cores: 89/96 busy → 7 free (need 8). Waiting… 00:43:41 Not enough free cores: 89/96 busy → 7 free (need 8). Waiting… 00:43:51
+ Not enough free cores: 91/96 busy → 5 free (need 8). Waiting… 00:44:01 Not enough free cores: 90/96 busy → 6 free (need 8). Waiting… 00:44:11 Not enough free cores: 91/96 busy → 5 free (need 8). Waiting… 00:44:22 Not enough free cores: 90/96 busy → 6 free (need 8). Waiting… 00:44:32 Not enough free cores: 89/96 busy → 7 free (need 8). Waiting… 00:44:42 Not enough free cores: 90/96 busy → 6 free (need 8). Waiting… 00:44:52
+ Not enough free cores: 89/96 busy → 7 free (need 8). Waiting… 00:45:03 Not enough free cores: 89/96 busy → 7 free (need 8). Waiting… 00:45:13 Not enough free cores: 90/96 busy → 6 free (need 8). Waiting… 00:45:23 Not enough free cores: 91/96 busy → 5 free (need 8). Waiting… 00:45:33 Not enough free cores: 90/96 busy → 6 free (need 8). Waiting… 00:45:43 Not enough free cores: 89/96 busy → 7 free (need 8). Waiting… 00:45:54
+ Not enough free cores: 89/96 busy → 7 free (need 8). Waiting… 00:46:04 Not enough free cores: 91/96 busy → 5 free (need 8). Waiting… 00:46:14 Not enough free cores: 92/96 busy → 4 free (need 8). Waiting… 00:46:24 Not enough free cores: 89/96 busy → 7 free (need 8). Waiting… 00:46:35 Not enough free cores: 92/96 busy → 4 free (need 8). Waiting… 00:46:45 Not enough free cores: 90/96 busy → 6 free (need 8). Waiting… 00:46:55
+ Not enough free cores: 89/96 busy → 7 free (need 8). Waiting… 00:47:05 Not enough free cores: 89/96 busy → 7 free (need 8). Waiting… 00:47:16 Not enough free cores: 91/96 busy → 5 free (need 8). Waiting… 00:47:26 Not enough free cores: 90/96 busy → 6 free (need 8). Waiting… 00:47:36 Not enough free cores: 90/96 busy → 6 free (need 8). Waiting… 00:47:46 Not enough free cores: 90/96 busy → 6 free (need 8). Waiting… 00:47:57
+ Not enough free cores: 91/96 busy → 5 free (need 8). Waiting… 00:48:07 Not enough free cores: 89/96 busy → 7 free (need 8). Waiting… 00:48:17 Not enough free cores: 90/96 busy → 6 free (need 8). Waiting… 00:48:27STARTED → 8 cores granted (actual busy cores: 88/96)
+Total waiting time: 00:48:38 (hh:mm:ss)
+[32m================================================[0m
+
+
+     Program PW2BGW v.7.4.1 starts on  4Dec2026 at  1:44:56 
+
+     This program is part of the open-source Quantum ESPRESSO suite
+     for quantum simulation of materials; please cite
+         "P. Giannozzi et al., J. Phys.:Condens. Matter 21 395502 (2009);
+         "P. Giannozzi et al., J. Phys.:Condens. Matter 29 465901 (2017);
+         "P. Giannozzi et al., J. Chem. Phys. 152 154105 (2020);
+          URL http://www.quantum-espresso.org", 
+     in publications or presentations arising from this work. More details at
+     http://www.quantum-espresso.org/quote
+
+     Parallel version (MPI), running on     8 processors
+
+     MPI processes distributed on     1 nodes
+     R & G space division:  proc/nbgrp/npool/nimage =       8
+     166449 MiB available memory on the printing compute node when the environment starts
+
+
+     Reading xml data from directory:
+
+     ./tmp/MoS2.save/
+
+     IMPORTANT: XC functional enforced from input :
+     Exchange-correlation= PBE
+                           (   1   4   3   4   0   0   0)
+     Any further DFT definition will be discarded
+     Please, verify this is what you really want
+
+
+     Parallelization info
+     --------------------
+     sticks:   dense  smooth     PW     G-vecs:    dense   smooth      PW
+     Min         100     100     29                14318    14318    2239
+     Max         101     101     30                14333    14333    2254
+     Sum         805     805    235               114623   114623   17977
+
+     Using Slab Decomposition
+
+     Reading collected, re-writing distributed wavefunctions
+
+     NLCC is present
+
+     call write_wfng
+
+     WARNING: kgrid is set to zero in the wavefunction file.
+              The resulting file will only be usable as the fine grid in inteqp.
+
+     done write_wfng
+
+
+     write_wfng   :      5.04s CPU      5.55s WALL (       1 calls)
+
+     PW2BGW       :     29.43s CPU     51.54s WALL
+
+
+   This run was terminated on:   1:45:48   4Dec2026            
+
+=------------------------------------------------------------------------------=
+   JOB DONE.
+=------------------------------------------------------------------------------=

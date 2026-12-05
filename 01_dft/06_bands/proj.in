@@ -1,0 +1,6 @@
+&PROJWFC
+  prefix = 'MoS2'
+  outdir = './tmp'
+  lsym = .false.
+  filpdos = 'bands_proj'
+/

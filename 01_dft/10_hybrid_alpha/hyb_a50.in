@@ -1,0 +1,39 @@
+! MoS2 monolayer: screened hybrid alpha=0.50 (omega=0.106), PBE geometry, nq=6x6, ecutfock=160.0 Ry
+&CONTROL
+  calculation   = 'scf'
+  prefix        = 'hyb_a50'
+  outdir        = './tmp'
+  pseudo_dir    = '/data/mohiuddin/MoS2_GW_BSE/pseudo'
+  verbosity     = 'high'
+  tprnfor       = .false.
+  tstress       = .false.
+/
+&SYSTEM
+  ibrav         = 4
+  A             = 3.18507000
+  C             = 20.00000000
+  nat           = 3
+  ntyp          = 2
+  ecutwfc       = 80
+  ecutrho       = 320
+  occupations   = 'fixed'
+  nbnd          = 18
+  input_dft     = 'hse'
+  exx_fraction  = 0.50
+  screening_parameter = 0.106
+  nqx1 = 6, nqx2 = 6, nqx3 = 1
+  ecutfock      = 160.0
+/
+&ELECTRONS
+  conv_thr      = 1.0e-09
+  mixing_beta   = 0.5
+/
+ATOMIC_SPECIES
+  Mo  95.95  Mo.upf
+  S   32.06  S.upf
+ATOMIC_POSITIONS angstrom
+  Mo  0.000000000  0.000000000   0.000000000
+  S   0.000000000  1.838901022   1.562860000
+  S   0.000000000  1.838901022  -1.562860000
+K_POINTS automatic
+  12 12 1  0 0 0

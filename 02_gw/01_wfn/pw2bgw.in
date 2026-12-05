@@ -1,0 +1,21 @@
+&input_pw2bgw
+  prefix = 'MoS2'
+  outdir = './tmp'
+  real_or_complex = 2
+  wfng_flag = .true.
+  wfng_file = 'WFN_in'
+  wfng_kgrid = .true.
+  wfng_nk1 = 12
+  wfng_nk2 = 12
+  wfng_nk3 = 1
+  rhog_flag = .true.
+  rhog_file = 'RHO'
+  vxc_flag = .true.
+  vxc_file = 'vxc.dat'
+  vxc_diag_nmin = 1
+  vxc_diag_nmax = 24
+  vscg_flag = .true.
+  vscg_file = 'VSC'
+  vkbg_flag = .true.
+  vkbg_file = 'VKB'
+/

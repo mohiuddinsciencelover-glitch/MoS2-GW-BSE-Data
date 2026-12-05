@@ -1,0 +1,3 @@
+# reference for dE/atom: last row (scf = nan)
+#       scf        E_tot(Ry)      E/atom(eV)  dE/atom(meV)   Eg(eV)  Eg_K(eV)  VBG-VBK            VBM            CBM  Ftot(Ry/b)  sxx(kbar)       wall status
+        nan    -184.89994186     -838.563956       0.00000   1.6571    1.6758   0.0187              G              K    0.000088      -0.00      8.67s OK

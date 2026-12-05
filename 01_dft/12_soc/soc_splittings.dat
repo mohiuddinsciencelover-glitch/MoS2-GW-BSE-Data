@@ -1,0 +1,5 @@
+# PBE+SOC splittings at K (bands.out, nocc=26)
+Delta_SO_VB(K)   = 148.10 meV
+Delta_SO_CB(K)   = 3.00 meV
+Gap_KK(SOC)      = 1.5979 eV
+VB(G)-VB(K_top)  = -0.0521 eV

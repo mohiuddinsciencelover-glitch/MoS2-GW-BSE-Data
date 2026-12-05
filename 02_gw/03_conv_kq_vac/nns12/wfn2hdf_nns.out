@@ -1,0 +1,21 @@
+ Reading header and gvectors from WFNq_nns
+ Writing header and gvectors to WFNq_nns.h5
+ Reading/writing wavefunctions from WFNq_nns to WFNq_nns.h5
+
+ Started conversion of wavefunctions with 780 k-points(s) at 05:08:15.
+ [ 05:08:15 |   0% ] k-points   1 / 780.
+ [ 05:08:15 |   0% ] k-points   3 / 780, remaining: 5 s.
+ [ 05:08:15 |  10% ] k-points  78 / 780, remaining: 4 s.
+ [ 05:08:16 |  20% ] k-points 156 / 780, remaining: 3 s.
+ [ 05:08:16 |  30% ] k-points 234 / 780, remaining: 3 s.
+ [ 05:08:16 |  40% ] k-points 312 / 780, remaining: 2 s.
+ [ 05:08:17 |  50% ] k-points 390 / 780, remaining: 2 s.
+ [ 05:08:17 |  60% ] k-points 468 / 780, remaining: 2 s.
+ [ 05:08:18 |  70% ] k-points 546 / 780, remaining: 1 s.
+ [ 05:08:18 |  80% ] k-points 624 / 780, remaining: 1 s.
+ [ 05:08:18 |  90% ] k-points 702 / 780, remaining: 0 s.
+ [ 05:08:19 | 100% ] k-points 780 / 780, remaining: 0 s.
+ Finished conversion of wavefunctions at 05:08:19.
+ Elapsed time: 4 s.
+
+ Conversion from binary to HDF5 file complete!

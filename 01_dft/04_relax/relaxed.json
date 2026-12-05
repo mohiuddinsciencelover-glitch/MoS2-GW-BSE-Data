@@ -1,0 +1,16 @@
+{
+  "a_A": 3.18507,
+  "h_A": 1.56286,
+  "c_A": 20.0,
+  "SS_thickness_A": 3.12573,
+  "d_MoS_A": 2.41332,
+  "angle_SMoS_deg": 80.722,
+  "bfgs_steps": 7,
+  "final_total_force_Ry_bohr": 8.4e-05,
+  "final_sxx_kbar": -0.01,
+  "final_etot_Ry": -184.89994186,
+  "a_exp_A": 3.16,
+  "h_exp_A": 1.5859,
+  "a_dev_percent": 0.793,
+  "h_dev_percent": -1.453
+}

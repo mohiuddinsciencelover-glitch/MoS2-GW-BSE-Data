@@ -1,0 +1,10 @@
+hole_position 6.0 6.0 0.0
+supercell_size 12 12 1
+plot_state 3
+spinor
+hole_spin 1
+plot_spin 1
+use_symmetries_fine_grid
+use_symmetries_shifted_grid
+only_psi2
+use_wfn_hdf5

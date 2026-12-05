@@ -1,0 +1,38 @@
+WFN k-grid: 12 12 1
+Using q-grid: 12 12 1
+Grid degree: dq(i) = dq0 * i^{degree}, degree = 1.000
+Using a relative shift in the direction: 1.000 0.000 0.000
+
+Sampling q=0 Voronoi cell stocastically with 10000000 points.
+  Maximum |q| in Voronoi cell = 5.799306E-02 1/bohr
+  dq =   4.373729553792887E-04  0.000000000000000E+00  0.000000000000000E+00  (crystal units)
+     =   4.565769105343888E-04  2.636048022027784E-04  0.000000000000000E+00  1/bohr
+  |dq| =   5.272096044055848E-04   1/bohr
+
+Determining q0 weights.
+  |q| = 5.272096E-04  weight = 3.956000E+03
+  |q| = 2.108838E-03  weight = 3.194400E+04
+  |q| = 4.744886E-03  weight = 1.078610E+05
+  |q| = 8.435354E-03  weight = 2.557760E+05
+  |q| = 1.318024E-02  weight = 4.994980E+05
+  |q| = 1.897955E-02  weight = 8.640570E+05
+  |q| = 2.583327E-02  weight = 1.372922E+06
+  |q| = 3.374141E-02  weight = 2.044783E+06
+  |q| = 4.270398E-02  weight = 2.913487E+06
+  |q| = 5.272096E-02  weight = 1.905715E+06
+  Wrote q0 weights to subweights.dat
+  Wrote lines for epsilon.inp in epsilon_q0s.inp
+
+Generating k-points for WFNq file(s)
+  Wrote kpoints to kpoints_all.dat
+  Wrote kpoints to kpoints_001.dat
+  Wrote kpoints to kpoints_002.dat
+  Wrote kpoints to kpoints_003.dat
+  Wrote kpoints to kpoints_004.dat
+  Wrote kpoints to kpoints_005.dat
+  Wrote kpoints to kpoints_006.dat
+  Wrote kpoints to kpoints_007.dat
+  Wrote kpoints to kpoints_008.dat
+  Wrote kpoints to kpoints_009.dat
+  Wrote kpoints to kpoints_010.dat
+

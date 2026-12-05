@@ -1,0 +1,9 @@
+input_wfn_file WFN_in
+output_wfn_file WFN.h5
+vsc_file VSC
+vkb_file VKB
+number_bands 2000
+dont_use_pseudobands
+solver_algorithm 0
+number_pools 16
+verbosity 2

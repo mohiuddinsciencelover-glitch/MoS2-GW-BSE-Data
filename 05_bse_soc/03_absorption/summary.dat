@@ -1,0 +1,14 @@
+# Full-Spinor SOC GW+BSE Summary (E_QP^SOC(K) = 2.4471 eV)
+  k24_4x4_unif   E_low=1.4532  E_br1=1.4697  Eb1=0.9774  split_db=16.51 meV  A=1.4700  B=1.6200  AB=150.0 meV
+  k24_4x4_nns    E_low=1.6090  E_br1=1.6225  Eb1=0.8246  split_db=13.46 meV  A=1.6200  B=1.7700  AB=150.0 meV
+  k36_4x4_nns    E_low=1.6960  E_br1=1.7110  Eb1=0.7361  split_db=14.96 meV  A=1.7100  B=1.8600  AB=150.0 meV
+  k48_2x2_nns    E_low=1.7152  E_br1=1.7299  Eb1=0.7172  split_db=14.68 meV  A=1.7300  B=1.8800  AB=150.0 meV
+k36_4x4_nns E_lowest   = 1.6960 eV (osc=1.005e-17)
+k36_4x4_nns E_bright_1 = 1.7110 eV (Eb=0.7361 eV)
+dark-bright split      = 14.96 meV
+Peak A (36x36 4x4)     = 1.7100 eV  (Eb_A = 0.7371 eV)
+Peak B (36x36 4x4)     = 1.8600 eV
+A-B splitting (36x36)  = 150.0 meV
+Extrapolated Eb(inf)   = 0.5990 eV  (3-pt linear 1/Nk fit)
+Extrapolated E_A(inf)  = 1.8507 eV  (Peak A linear 1/Nk -> 1.8481 eV from Eb_inf)
+Extrapolated E_B(inf)  = 2.0007 eV  (A-B inf = 150.0 meV)

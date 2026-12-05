@@ -1,0 +1,13 @@
+# No-SOC GW+BSE convergence (E_QP(K->K) = 2.5262 eV)
+# case              E_low(eV)  E_bright1(eV)  Eb_bright1(eV)  split(meV)
+  k24_4x4              1.5609         1.5609          0.9653        0.00
+  k36_3x4_unif         1.5796         1.5796          0.9467        0.00
+  k24_3x4_nns          1.7127         1.7127          0.8135        0.00
+  k36_1x4_nns          1.8020         1.8020          0.7242        0.00
+  k36_3x4_nns          1.8014         1.8014          0.7249        0.00
+  k36_4x4_nns          1.8010         1.8010          0.7252        0.00
+  k48_1x4_nns          1.8187         1.8187          0.7075        0.00
+  k60_1x4_nns          1.8411         1.8411          0.6852        0.00
+# Extrapolation 1/Nk -> 0 (4-pt: k24,k36,k48,k60): Eb(inf) = 0.5971 eV, E1(inf) = 1.9291 eV
+# Extrapolation 1/Nk -> 0 (3-pt: k36,k48,k60):     Eb(inf) = 0.6316 eV, E1(inf) = 1.8947 eV
+# Rytova-Keldysh 1s benchmark:                    Eb(1s)  = 0.5627 eV

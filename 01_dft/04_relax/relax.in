@@ -1,0 +1,45 @@
+! MoS2 monolayer: vc-relax (2Dxy), PBE, ecut 80 Ry, k 12x12x1, c 20 A
+&CONTROL
+  calculation   = 'vc-relax'
+  prefix        = 'MoS2'
+  outdir        = './tmp'
+  pseudo_dir    = '/data/mohiuddin/MoS2_GW_BSE/pseudo'
+  verbosity     = 'high'
+  tprnfor       = .true.
+  tstress       = .true.
+  forc_conv_thr = 1.0d-4
+  etot_conv_thr = 1.0d-6
+  nstep = 100
+/
+&SYSTEM
+  ibrav         = 4
+  A             = 3.16000000
+  C             = 20.00000000
+  nat           = 3
+  ntyp          = 2
+  ecutwfc       = 80
+  ecutrho       = 320
+  occupations   = 'fixed'
+  nbnd          = 20
+/
+&ELECTRONS
+  conv_thr      = 1.0e-12
+  mixing_beta   = 0.5
+/
+&IONS
+  ion_dynamics = 'bfgs'
+/
+&CELL
+  cell_dynamics = 'bfgs'
+  cell_dofree   = '2Dxy'
+  press_conv_thr = 0.1
+/
+ATOMIC_SPECIES
+  Mo  95.95  Mo.upf
+  S   32.06  S.upf
+ATOMIC_POSITIONS angstrom
+  Mo  0.000000000  0.000000000   0.000000000
+  S   0.000000000  1.824426851   1.586000000
+  S   0.000000000  1.824426851  -1.586000000
+K_POINTS automatic
+  12 12 1  0 0 0

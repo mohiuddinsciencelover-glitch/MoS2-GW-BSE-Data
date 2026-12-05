@@ -1,0 +1,90 @@
+
+ frequency_dependence   1
+
+ band_index    13    15
+ sigma_matrix     0   0
+
+ finite_difference_form   2
+ finite_difference_spacing  1.000000
+
+ symmetries
+ ntran  = 12
+ mtrx01 =  1  0  0  0  1  0  0  0  1
+ mtrx02 = -1  1  0  0  1  0  0  0 -1
+ mtrx03 =  0 -1  0  1 -1  0  0  0  1
+ mtrx04 = -1  1  0 -1  0  0  0  0  1
+ mtrx05 =  0 -1  0 -1  0  0  0  0 -1
+ mtrx06 =  1  0  0  1 -1  0  0  0 -1
+ mtrx07 =  1  0  0  0  1  0  0  0 -1
+ mtrx08 = -1  1  0  0  1  0  0  0  1
+ mtrx09 = -1  1  0 -1  0  0  0  0 -1
+ mtrx10 =  0 -1  0  1 -1  0  0  0 -1
+ mtrx11 =  1  0  0  1 -1  0  0  0  1
+ mtrx12 =  0 -1  0 -1  0  0  0  0  1
+
+       k =  0.000000  0.000000  0.000000 ik =   1 spin = 1
+
+   n            Emf             Eo              X           SX-X             CH            Sig            Vxc           Eqp0           Eqp1            CH`           Sig`          Eqp0`          Eqp1`            Znk
+  13   -0.974467818   -0.974467818  -16.350604719   10.953131295  -11.448882990  -16.846356414  -15.349798098   -2.471026134   -2.197589952  -11.091307735  -16.488781159   -2.113450879   -1.905347275    0.817289992
+  14    1.777991746    1.777991746  -11.118477376    6.931042309  -11.714560122  -15.901995189  -15.617069144    1.493065701    1.546537007  -11.382398704  -15.569833772    1.825227118    1.816362583    0.812332682
+  15    1.777991748    1.777991748  -11.118477376    6.931042309  -11.714560122  -15.901995189  -15.617069144    1.493065702    1.546537009  -11.382398704  -15.569833772    1.825227120    1.816362584    0.812332682
+
+       k =  0.166667  0.166667  0.000000 ik =  22 spin = 1
+
+   n            Emf             Eo              X           SX-X             CH            Sig            Vxc           Eqp0           Eqp1            CH`           Sig`          Eqp0`          Eqp1`            Znk
+  13   -1.759094706   -1.759094706  -17.386426186   12.016631189  -12.177271090  -17.547066086  -16.064264792   -3.241896001   -2.960072973  -11.805502109  -17.175297106   -2.870127020   -2.658962859    0.809938777
+  14    0.959830157    0.959830157  -11.165054428    6.971340887  -11.360456584  -15.554170125  -15.337133189    0.742793220    0.783226958  -10.994572519  -15.188286060    1.108677286    1.080947233    0.813701122
+  15    1.491629334    1.491629334  -12.140220527    7.331272630  -12.231654841  -17.040602739  -16.881036298    1.332062892    1.363167687  -11.774983293  -16.583931191    1.788734441    1.730818796    0.805066816
+
+       k =  0.333333  0.333333  0.000000 ik =  31 spin = 1
+
+   n            Emf             Eo              X           SX-X             CH            Sig            Vxc           Eqp0           Eqp1            CH`           Sig`          Eqp0`          Eqp1`            Znk
+  13   -0.993164340   -0.993164340  -16.773767294   11.167420559  -12.108482370  -17.714829104  -16.362454426   -2.345539018   -2.088439547  -11.701347979  -17.307694714   -1.938404627   -1.758705331    0.809890354
+  14    0.682583286    0.682583286  -13.481206039    8.570145256  -12.811082505  -17.722143288  -17.579904203    0.540344201    0.568267247  -12.314042580  -17.225103363    1.037384126    0.967732946    0.803689359
+  15    2.083925904    2.083925904  -10.363744070    6.194728957  -11.229738301  -15.398753414  -15.330769406    2.015941896    2.028390687  -10.841725317  -15.010740429    2.403954880    2.345353247    0.816886476
+
+
+================================================================================
+
+    n = band index.
+  Emf = "inner" mean-field energy eigenvalue used to construct Sigma(E),
+        read from WFN_inner.
+   Eo = "outer" mean-field energy eigenvalue where we center the evaluation
+        frequency grid {E} of Sigma(E). Defaults to Emf, unless
+        you use WFN_outer and eqp_outer.dat / scissors_outer.
+  Vxc = exchange-correlation pot., calculated from VXC or read from vxc.dat.
+  KIH = Kinetic energy + Ionic potential + Hartree, read from kih.dat.
+    X = bare exchange.
+   SX = screened exchange contrib. to Sigma(E) at energy E=Eo
+   CH = Coulomb hole contrib. to Sigma(E) at energy E=Eo
+  Cor = SX-X + CH = correlation portion of Sigma(E) at energy E=Eo.
+  Sig = X + Cor = self energy, Sigma(E), at energy E=Eo.
+ Eqp0 = on-shell QP energy = Emf - Vxc + Sig(Eo)
+        Eqp0 is *not* the recommended quantity to use for QP properties.
+ Eqp1 = off-shell solution to the linearized  Dyson`s equation
+      = Eqp0 + (dSig/dE) / (1 - dSig/dE) * (Eqp0 - Eo),
+        or a full linear interpolation if more freq. points where computed.
+        Eqp1 is the recommended quantity to use for QP properties.
+  Znk = quasiparticle renormalization factor
+
+ Notes on the static remainder:
+ - Unprimed values, such as Eqp0, are evaluated WITH the static remainder
+ - Primed values, such as Eqp0`, are evaluated WITHOUT the static remainder
+
+ Notes on the finite_difference_form from sigma.inp file:
+   none    : -2 => dSig/dE = 0 (skip the expansion)
+   backward: -1 => dSig/dE = (Sig(Eo) - Sig(Eo-dE)) / dE
+   central :  0 => dSig/dE = (Sig(Eo+dE) - Sig(Eo-dE)) / (2*dE)
+   forward :  1 => dSig/dE = (Sig(Eo+dE) - Sig(Eo)) / dE
+   default :  2 => forward for diagonal and none for off-diagonal
+   dE is finite_difference_spacing from Sigma.inp file.
+   We are using the form #2 with dE = 1.000 eV.
+
+ General notes:
+ - All energies are reported here in eV.
+ - Both Emf and Vxc contain the average pot. Vxc0, so Vxc0 doesn`t affect Sigma.
+ - Eqp1 and Eqp0 are Eqs. (36-37) from Hybertsen & Louie PRB 34 5390.
+ - We recommend you use Eqp1 for QP properties of materials.
+
+================================================================================
+

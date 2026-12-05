@@ -1,0 +1,14 @@
+&input_pw2bgw
+  prefix = 'MoS2'
+  outdir = './tmp'
+  real_or_complex = 2
+  wfng_flag = .true.
+  wfng_file = 'WFN_fi'
+  wfng_kgrid = .true.
+  wfng_nk1 = 48
+  wfng_nk2 = 48
+  wfng_nk3 = 1
+  wfng_occupation = .true.
+  wfng_nvmin = 1
+  wfng_nvmax = 13
+/

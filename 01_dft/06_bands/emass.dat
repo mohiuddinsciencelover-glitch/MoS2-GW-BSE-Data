@@ -1,0 +1,8 @@
+# effective masses at K from 01_dft/06_bands/emass.out   (m*/m_e; hole masses given as positive numbers)
+# band direction   (i) parabola  (ii) branch  a3 (eV A^3)
+  VB   K->Gamma          0.5534       0.5617       -6.376
+  VB   K->M              0.5892       0.5600        9.063
+  CB   K->Gamma          0.4481       0.4488        3.803
+  CB   K->M              0.4607       0.4470       -7.162
+# fit (ii), averaged over directions: m_e* = 0.448  m_h* = 0.561  reduced mass mu = 0.249  (units of m_e)
+# fit (iii), joint signed fit: m_e* = 0.4522 (a3 = -3.514 eV A^3), m_h* = 0.5663 (a3 = +5.870 eV A^3), mu = 0.2514 m_e

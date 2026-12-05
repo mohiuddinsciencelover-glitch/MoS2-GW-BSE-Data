@@ -1,0 +1,16 @@
+screened_coulomb_cutoff 35.0
+bare_coulomb_cutoff 80.0
+number_bands 1199
+band_index_min 10
+band_index_max 18
+frequency_dependence 1
+cell_slab_truncation
+screening_semiconductor
+exact_static_ch 1
+use_wfn_hdf5
+begin kpoints
+  0.000000000  0.000000000  0.000000000   1.0
+  0.166666667  0.166666667  0.000000000   1.0
+  0.333333333  0.333333333  0.000000000   1.0
+  0.000000000  0.500000000  0.000000000   1.0
+end

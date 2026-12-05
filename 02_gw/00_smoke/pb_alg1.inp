@@ -1,0 +1,7 @@
+input_wfn_file WFN
+output_wfn_file WFN_pb1.h5
+vsc_file VSC
+vkb_file VKB
+number_bands 100
+dont_use_pseudobands
+solver_algorithm 1

@@ -1,0 +1,6 @@
+&INPUTPP
+  prefix = 'c30'
+  outdir = './tmp'
+  filplot = 'pot_30.dat'
+  plot_num = 11
+/

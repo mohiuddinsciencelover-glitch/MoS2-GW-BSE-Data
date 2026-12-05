@@ -1,0 +1,467 @@
+
+Number of cores running: 19/96
+
+96-CORE QUEUE → requesting 72 cores (max 96)
+STARTED → 72 cores granted (actual busy cores: 18/96)
+Total waiting time: 00:00:01 (hh:mm:ss)
+[32m================================================[0m
+
+
+ BerkeleyGW version 4.0
+ Sigma code, Complex version, run on 02-Dec-2026 at 15:45:08 +0600
+
+                                                                 ..o.          
+                                                                .oxxo.         
+                                                               .oxxxxo...      
+                                                               oxxxxxxo.       
+                                                              .oxxxxxxx.       
+                                                              .ooooooxxo..     
+                                                              .oooooooxo..     
+                                                              .oooooxxo...     
+                                                       .........oxooo......    
+                                                 ............................  
+                                             ................................. 
+                                          .................................... 
+           .          ..oo. ....  .................................oooxxxxxxxo.
+     .............oxxxx@ox@@@x@x.....................o...........ooooooooooxx. 
+    .o.........oox@x.oo........xxx@@............ooxxxxo..........ooooxxxxxoxo  
+    .x........x@xxo...............o@xxo........oxxx@@@xoooooooooooooooxxxo...  
+    .o......ox@@o..................oox@o.....ooxxx@xoooxxxxxxxoooooooooooo.... 
+    o..ooooo@@xoooo....ooo...........x@o.....ooxxxxo   .oxxxxxxxxxxooooooo.... 
+    . .oooo@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@....ooooox.     .oxx@@@@@xxoo........ 
+      .ooooxxxxxxxooooooxooooooooooooooxo...oooooxx.        ..ox@xxxoo.........
+      .ooooooxxxx@xoooooooooooooxxoooooooooooxxxxx.            .oxxooooooooxxo.
+     .oooooxxxxx@@@xxxxxxxxxxxxxxxxxxxxxxxxoxxxxo.                .oxxxxxxxxo. 
+   ....oooxxxxx@@@xo..oxxx@@@@@@xxxxoxxoooooooxx.                  .oxxxoo..   
+  .....ooxxxx@@xo.       ........    .ooooooooxxo                              
+  ..oooxxxx@@@o                       .oooooooxoo.                             
+  ....oxooxxxxx.                       .ooo..oooo.                             
+  .....o.ooxxxxxo.                     .oooooooxo.                             
+ ......ooooxxxxxxo.                     .ooooooxoo..                           
+........ooxxxxxxxo..                     .o....oxoo...                         
+.......ooooxxxxxxxo.                     ........oooo.                         
+.ooooooo..ooxxxxoooo.                    .........ooo...                       
+..oxo...ooooxxxoooo..                    .ooo......oooo...                     
+  .ooooo....o.                            .oxxxoo....ooo....                   
+    .oooooo...                              ...ooooo...ooo..                   
+       ...                                     .oo.......                      
+                                               ....ooo...                      
+                      __              __                                       
+ ______              [  |            [  |                 ._____  _          _ 
+|_   _ \              | |  _          | |                /  ___ \| |        | |
+  | |_) | .---.  _. _.| | / |  .---.  | | .---.  _    _ / /    \_|\ \  /\  / / 
+  |  __'./ /__\\[ /`\_| '' <  / /__\\ | |/ /__\\| \  | | |   _____ \ \/  \/ /  
+ _| |__| | \__. | |   | |`\ \ | \___. | || \___. \ \/ / \ \.___| |  \  /\  /   
+|_______/ \.__./[_]  [__|  \_] \.__./[___]\.__./  \  /   \.____./    \/  \/    
+                                                  / /                          
+                                                 /_/                           
+ --------------------------------------------------------------------------------
+ Please cite the main BerkeleyGW paper when using results from this calculation:
+
+ Jack Deslippe, Georgy Samsonidze, David A. Strubbe, Manish Jain, Marvin L.
+ Cohen, and Steven G. Louie, "BerkeleyGW: A Massively Parallel Computer Package
+ for the Calculation of the Quasiparticle and Optical Properties of Materials
+ and Nanostructures," Comput. Phys. Commun. 183, 1269 (2012)
+
+ Aditionally, PLEASE CITE ALL PAPERS REPORTED AT THE END OF THIS CALCULATION.
+ --------------------------------------------------------------------------------
+
+ Running MPI version (parallel)
+ Running with 72 MPI task(s)
+
+ Compilation flags:
+ - Compiler: GNU
+ - Para. flags: MPI
+ - Math  flags: USESCALAPACK, UNPACKED, USEFFTW3, HDF5
+ - Debug flags: 
+
+ Running with verbosity level 1 (default).
+
+
+ NOTE: `screened_coulomb_cutoff` and `bare_coulomb_cutoff` are now optional flags.
+
+ Using the Generalized Plasmon Pole model
+
+ We are communicating via MPI
+
+ Using Collectives (MPI_BCast) Communication Scheme
+
+ Computing CH as a partial sum over empty bands with the static remainder
+
+ Running with semiconductor screening
+
+ We are using a truncated Coulomb interaction: cell slab
+ Cutoff for Monte-Carlo average of Coulomb potential: 1.000E-012 Ry
+
+ Reading exchange-correlation matrix elements from vxc.dat file
+
+ Treating W within the Hybertsen-Louie Generalized Plasmon Pole model
+
+ Memory available: 2540.2 MB per PE
+
+ Read from eps0mat.h5:
+ - Number of G-vectors in the charge-density grid: 114623
+ - Max. number of G-vectors for dielectric matrices: 2509
+ - Cutoff of the dielectric matrix (Ry): 25.000
+ - Number of imaginary frequencies: 0
+ - Total number of frequencies: 1
+ - Frequency dependence: 0
+ - Number of q-points: 1
+ - Q grid: 12 12 1
+
+ Read from epsmat.h5:
+ - Number of G-vectors in the charge-density grid: 114623
+ - Max. number of G-vectors for dielectric matrices: 2528
+ - Cutoff of the dielectric matrix: 25.000
+ - Number of imaginary frequencies: 0
+ - Total number of frequencies: 1
+ - Frequency dependence: 0
+ - Number of q-points: 30
+ - Q grid: 12 12 1
+
+ Reading header of WFN_inner.h5
+ Highest occupied band (unshifted grid) = 13
+ Valence max    (unshifted grid) = -.974468 eV
+ Conduction min (unshifted grid) = .682583 eV
+ Middle energy  (unshifted grid) = -.145942 eV
+ Fermi  energy  (unshifted grid) = -.145942 eV
+
+
+ Calculation parameters:
+ - Cutoff of the bare Coulomb interaction (Ry): 80.00
+ - Cutoff of the screened Coulomb interaction (Ry): 25.00
+ - Number of G-vectors up to the bare int. cutoff: 14405
+ - Number of G-vectors up to the screened int. cutoff: 2509
+ - Total number of bands in the calculation: 399
+ - Number of fully occupied valence bands: 13
+ - Number of partially occ. conduction bands: 0
+
+ Memory required for execution: 135.8 MB per PE
+ Memory required for vcoul: 114.4 MB per PE
+
+ Number of electrons per unit cell (from ifmax) = 26.000000
+ Number of electrons per unit cell (from occupations) = 26.000000
+ Plasma Frequency = 1.049842 Ry
+
+ Q-grid symmetries are being used.
+
+ Parallelization report:
+ - Using 72 processor(s), 1 pool(s), 72 processor(s) per pool.
+ - Each pool is computing 3 diagonal sigma matrix element(s).
+ - Each pool is computing 0 off-diagonal sigma matrix element(s).
+ - Each pool is holding 0 to 6 band(s).
+ - Note: distribution is not ideal because the total number of bands
+   (399) is not divisible by the number of processors per pool (72).
+
+
+ Started reading wavefunctions (WFN_inner) with 21945 state(s) at 15:45:08.
+ Reading band block from WFN_inner.h5
+ Reading using H5FD_MPIO_COLLECTIVE.
+ Using communication style:  1
+
+ [ 15:45:09 |   0% ] state     1 / 21945.
+ [ 15:45:09 |   0% ] state     3 / 21945, remaining: 0 s.
+ [ 15:45:09 |  10% ] state  2195 / 21945, remaining: 1 s.
+ [ 15:45:09 |  20% ] state  4389 / 21945, remaining: 1 s.
+ [ 15:45:10 |  30% ] state  6584 / 21945, remaining: 1 s.
+ [ 15:45:10 |  40% ] state  8778 / 21945, remaining: 1 s.
+ [ 15:45:10 |  50% ] state 10973 / 21945, remaining: 1 s.
+ [ 15:45:10 |  60% ] state 13167 / 21945, remaining: 0 s.
+ [ 15:45:10 |  70% ] state 15362 / 21945, remaining: 0 s.
+ [ 15:45:10 |  80% ] state 17556 / 21945, remaining: 0 s.
+ [ 15:45:10 |  90% ] state 19751 / 21945, remaining: 0 s.
+ [ 15:45:10 | 100% ] state 21945 / 21945, remaining: 0 s.
+ Finished reading wavefunctions (WFN_inner) at 15:45:10.
+ Elapsed time: 2 s.
+
+
+ Scissors parameters:
+ - Valence:    es =   0.0000 eV, e0 =   0.0000 eV, edel =   0.0000
+ - Conduction: es =   0.0000 eV, e0 =   0.0000 eV, edel =   0.0000
+
+ Scissors parameters (outer):
+ - Valence:    es =   0.0000 eV, e0 =   0.0000 eV, edel =   0.0000
+ - Conduction: es =   0.0000 eV, e0 =   0.0000 eV, edel =   0.0000
+
+
+ Data for sum rule:
+ - rho(0,1) = 26.000000 electrons
+ - wp = 14.283830 eV
+
+ Number of bands to compute diagonal self-energy matrix elements: 3
+ Bands:
+ - 13
+ - 14
+ - 15
+ Number of off-diagonal bands to compute self-energy matrix elements: 0
+
+ GPU acceleration is : DISABLED
+
+ Algorithms used:
+ - mtxel     : CPU_ALGO
+ - sigma_gpp : CPU_ALGO
+
+ Total number of frequencies in the dielectric matrix: 1
+ Number of imag. frequencies in the dielectric matrix: 0
+
+
+ Started reading eps0mat.h5 with 1 q-point(s) at 15:45:10.
+ [ 15:45:10 |   0% ] q-point 1 / 1.
+ Finished reading eps0mat.h5 at 15:45:10.
+ Elapsed time: 0 s.
+
+
+ Started reading epsmat.h5 with 30 q-point(s) at 15:45:10.
+ [ 15:45:10 |   0% ] q-point  1 / 30.
+ [ 15:45:11 |   7% ] q-point  3 / 30, remaining: 1 s.
+ [ 15:45:11 |  17% ] q-point  6 / 30, remaining: 1 s.
+ [ 15:45:11 |  27% ] q-point  9 / 30, remaining: 1 s.
+ [ 15:45:11 |  37% ] q-point 12 / 30, remaining: 1 s.
+ [ 15:45:11 |  47% ] q-point 15 / 30, remaining: 1 s.
+ [ 15:45:11 |  57% ] q-point 18 / 30, remaining: 1 s.
+ [ 15:45:11 |  67% ] q-point 21 / 30, remaining: 0 s.
+ [ 15:45:11 |  77% ] q-point 24 / 30, remaining: 0 s.
+ [ 15:45:12 |  87% ] q-point 27 / 30, remaining: 0 s.
+ [ 15:45:12 |  97% ] q-point 30 / 30, remaining: 0 s.
+ Finished reading epsmat.h5 at 15:45:12.
+ Elapsed time: 1 s.
+
+ Number of k-points in WFN_inner: 55
+ Number of k-points in the full BZ of WFN_inner: 144
+
+================================================================================
+ 15:45:12   Dealing with k =  0.000000  0.000000  0.000000                 1 / 3
+================================================================================
+
+ Reading vxc.dat
+ Number of q-points in the irreducible BZ(k) (nrq): 31
+
+ Started calculating Sigma with 93 block(s) at 15:45:12.
+ [ 15:45:12 |   0% ] block  1 / 93.
+ [ 15:45:14 |   2% ] block  3 / 93, remaining: 57 s.
+ [ 15:45:18 |  10% ] block 10 / 93, remaining: 52 s.
+ [ 15:45:24 |  19% ] block 19 / 93, remaining: 46 s.
+ [ 15:45:29 |  29% ] block 28 / 93, remaining: 41 s.
+ [ 15:45:35 |  40% ] block 38 / 93, remaining: 34 s.
+ [ 15:45:40 |  49% ] block 47 / 93, remaining: 29 s.
+ [ 15:45:46 |  59% ] block 56 / 93, remaining: 23 s.
+ [ 15:45:52 |  70% ] block 66 / 93, remaining: 17 s.
+ [ 15:45:58 |  80% ] block 75 / 93, remaining: 12 s.
+ [ 15:46:04 |  89% ] block 84 / 93, remaining: 6 s.
+ Finished calculating Sigma at 15:46:10.
+ Elapsed time: 59 s.
+
+ Unsymmetrized values for ik =   1 spin = 1
+
+     n      Emf       Eo      Vxc        X     SX-X       CH      Cor      Sig
+    13   -0.974   -0.974  -15.350  -16.351   10.797  -11.182   -0.385  -16.736
+    14    1.778    1.778  -15.617  -11.356    6.655  -11.140   -4.485  -15.841
+    15    1.778    1.778  -15.617  -10.881    7.003  -11.870   -4.867  -15.748
+
+ Symmetrized values from band-averaging:
+
+       k =  0.000000  0.000000  0.000000 ik =   1 spin = 1
+
+     n      Emf       Eo      Vxc        X      Cor     Eqp0     Eqp1      Znk
+    13   -0.974   -0.974  -15.350  -16.351   -0.385   -2.360   -2.109    0.819
+    14    1.778    1.778  -15.617  -11.118   -4.676    1.601    1.634    0.814
+    15    1.778    1.778  -15.617  -11.118   -4.676    1.601    1.634    0.814
+
+================================================================================
+ 15:46:10   Dealing with k =  0.166667  0.166667  0.000000                 2 / 3
+================================================================================
+
+ Reading vxc.dat
+ Number of q-points in the irreducible BZ(k) (nrq): 144
+
+ Started calculating Sigma with 432 block(s) at 15:46:10.
+ [ 15:46:10 |   0% ] block   1 / 432.
+ [ 15:46:12 |   0% ] block   3 / 432, remaining: 288 s.
+ [ 15:46:38 |  10% ] block  44 / 432, remaining: 249 s.
+ [ 15:47:05 |  20% ] block  87 / 432, remaining: 219 s.
+ [ 15:47:31 |  30% ] block 130 / 432, remaining: 190 s.
+ [ 15:47:58 |  40% ] block 173 / 432, remaining: 163 s.
+ [ 15:48:26 |  50% ] block 217 / 432, remaining: 136 s.
+ [ 15:48:53 |  60% ] block 260 / 432, remaining: 108 s.
+ [ 15:49:19 |  70% ] block 303 / 432, remaining: 81 s.
+ [ 15:49:47 |  80% ] block 346 / 432, remaining: 55 s.
+ [ 15:50:14 |  90% ] block 389 / 432, remaining: 28 s.
+ Finished calculating Sigma at 15:50:42.
+ Elapsed time: 272 s.
+
+ Unsymmetrized values for ik =  22 spin = 1
+
+     n      Emf       Eo      Vxc        X     SX-X       CH      Cor      Sig
+    13   -1.759   -1.759  -16.064  -17.386   11.885  -11.934   -0.048  -17.435
+    14    0.960    0.960  -15.337  -11.165    6.856  -11.141   -4.285  -15.450
+    15    1.492    1.492  -16.881  -12.140    7.177  -11.957   -4.780  -16.920
+
+ Symmetrized values from band-averaging:
+
+       k =  0.166667  0.166667  0.000000 ik =  22 spin = 1
+
+     n      Emf       Eo      Vxc        X      Cor     Eqp0     Eqp1      Znk
+    13   -1.759   -1.759  -16.064  -17.386   -0.048   -3.130   -2.871    0.811
+    14    0.960    0.960  -15.337  -11.165   -4.285    0.847    0.867    0.815
+    15    1.492    1.492  -16.881  -12.140   -4.780    1.452    1.460    0.807
+
+================================================================================
+ 15:50:42   Dealing with k =  0.333333  0.333333  0.000000                 3 / 3
+================================================================================
+
+ Reading vxc.dat
+ Number of q-points in the irreducible BZ(k) (nrq): 50
+
+ Started calculating Sigma with 150 block(s) at 15:50:42.
+ [ 15:50:42 |   0% ] block   1 / 150.
+ [ 15:50:43 |   1% ] block   3 / 150, remaining: 93 s.
+ [ 15:50:51 |   9% ] block  15 / 150, remaining: 85 s.
+ [ 15:51:00 |  19% ] block  30 / 150, remaining: 75 s.
+ [ 15:51:09 |  29% ] block  45 / 150, remaining: 65 s.
+ [ 15:51:19 |  39% ] block  60 / 150, remaining: 56 s.
+ [ 15:51:28 |  49% ] block  75 / 150, remaining: 47 s.
+ [ 15:51:37 |  59% ] block  90 / 150, remaining: 38 s.
+ [ 15:51:46 |  69% ] block 105 / 150, remaining: 28 s.
+ [ 15:51:56 |  79% ] block 120 / 150, remaining: 19 s.
+ [ 15:52:05 |  89% ] block 135 / 150, remaining: 10 s.
+ [ 15:52:15 |  99% ] block 150 / 150, remaining: 1 s.
+ Finished calculating Sigma at 15:52:15.
+ Elapsed time: 93 s.
+
+ Unsymmetrized values for ik =  31 spin = 1
+
+     n      Emf       Eo      Vxc        X     SX-X       CH      Cor      Sig
+    13   -0.993   -0.993  -16.362  -16.774   11.033  -11.863   -0.830  -17.604
+    14    0.683    0.683  -17.580  -13.481    8.419  -12.530   -4.111  -17.593
+    15    2.084    2.084  -15.331  -10.364    6.083  -11.011   -4.928  -15.292
+
+ Symmetrized values from band-averaging:
+
+       k =  0.333333  0.333333  0.000000 ik =  31 spin = 1
+
+     n      Emf       Eo      Vxc        X      Cor     Eqp0     Eqp1      Znk
+    13   -0.993   -0.993  -16.362  -16.774   -0.830   -2.235   -2.001    0.812
+    14    0.683    0.683  -17.580  -13.481   -4.111    0.670    0.672    0.806
+    15    2.084    2.084  -15.331  -10.364   -4.928    2.123    2.116    0.818
+
+================================================================================
+
+    n = band index.
+  Emf = "inner" mean-field energy eigenvalue used to construct Sigma(E),
+        read from WFN_inner.
+   Eo = "outer" mean-field energy eigenvalue where we center the evaluation
+        frequency grid {E} of Sigma(E). Defaults to Emf, unless
+        you use WFN_outer and eqp_outer.dat / scissors_outer.
+  Vxc = exchange-correlation pot., calculated from VXC or read from vxc.dat.
+  KIH = Kinetic energy + Ionic potential + Hartree, read from kih.dat.
+    X = bare exchange.
+   SX = screened exchange contrib. to Sigma(E) at energy E=Eo
+   CH = Coulomb hole contrib. to Sigma(E) at energy E=Eo
+  Cor = SX-X + CH = correlation portion of Sigma(E) at energy E=Eo.
+  Sig = X + Cor = self energy, Sigma(E), at energy E=Eo.
+ Eqp0 = on-shell QP energy = Emf - Vxc + Sig(Eo)
+        Eqp0 is *not* the recommended quantity to use for QP properties.
+ Eqp1 = off-shell solution to the linearized  Dyson`s equation
+      = Eqp0 + (dSig/dE) / (1 - dSig/dE) * (Eqp0 - Eo),
+        or a full linear interpolation if more freq. points where computed.
+        Eqp1 is the recommended quantity to use for QP properties.
+  Znk = quasiparticle renormalization factor
+
+ Notes on the static remainder:
+ - Unprimed values, such as Eqp0, are evaluated WITH the static remainder
+ - Primed values, such as Eqp0`, are evaluated WITHOUT the static remainder
+
+ Notes on the finite_difference_form from sigma.inp file:
+   none    : -2 => dSig/dE = 0 (skip the expansion)
+   backward: -1 => dSig/dE = (Sig(Eo) - Sig(Eo-dE)) / dE
+   central :  0 => dSig/dE = (Sig(Eo+dE) - Sig(Eo-dE)) / (2*dE)
+   forward :  1 => dSig/dE = (Sig(Eo+dE) - Sig(Eo)) / dE
+   default :  2 => forward for diagonal and none for off-diagonal
+   dE is finite_difference_spacing from Sigma.inp file.
+   We are using the form #2 with dE = 1.000 eV.
+
+ General notes:
+ - All energies are reported here in eV.
+ - Both Emf and Vxc contain the average pot. Vxc0, so Vxc0 doesn`t affect Sigma.
+ - Eqp1 and Eqp0 are Eqs. (36-37) from Hybertsen & Louie PRB 34 5390.
+ - We recommend you use Eqp1 for QP properties of materials.
+
+================================================================================
+
+
+********************************************************************************
+*                                                                              *
+* Your calculation employed methods and algorithms published in peer-reviewed  *
+* papers. Please, cite the following references to give proper credit to their *
+*          authors and help support future development of BerkeleyGW.          *
+*                                                                              *
+********************************************************************************
+
+ J. Deslippe, G. Samsonidze, D. A. Strubbe, M. Jain, M. L. Cohen, and S. G.
+ Louie, BerkeleyGW: A Massively Parallel Computer Package for the Calculation
+ of the Quasiparticle and Optical Properties of Materials and Nanostructures,
+ Computer Physics Communications 183, 1269 (2012).
+
+ M. S. Hybertsen and S. G. Louie, Electron Correlation in Semiconductors and
+ Insulators: Band Gaps and Quasiparticle Energies, Phys. Rev. B 34, 5390
+ (1986).
+
+ S. Ismail-Beigi, Truncation of Periodic Image Interactions for Confined
+ Systems, Phys. Rev. B 73, 233103 (2006).
+
+ M. Del Ben, F. H. da Jornada, A. Canning, N. Wichmann, K. Raman, R. Sasanka,
+ C. Yang, S. G. Louie, and J. Deslippe, Large-Scale GW Calculations on Pre-
+ Exascale HPC Systems, Computer Physics Communications 235, 187 (2019).
+
+********************************************************************************
+
+ 
+ Timing information
+ 
+                                CPU time (s)          WALL time (s)       Number
+ Routine                       min        max        min        max     of calls
+ -------------------------  ---------  ---------  ---------  ---------  --------
+ - Epscopy Comm                  0.01       0.02       0.01       0.02        31
+ - Input I/O                     0.01       0.01       0.01       0.01         2
+ - Input Comm                    0.00       0.01       0.00       0.01         2
+ - FFT Zero                      0.16       1.31       0.15       1.35      4743
+ - FFT Put                       0.31       3.21       0.30       3.22      4743
+ - FFT Plan                      0.06       0.33       0.07       0.35      8802
+ - FFT Exec                      2.06      25.65       2.04      25.60      8802
+ - FFT Mltply                    0.00       1.67       0.00       1.68      4059
+ - FFT Conjg                     0.09       0.35       0.10       0.35       684
+ - FFT Get                       0.00       2.79       0.00       2.79      4059
+ - I/O TOTAL                     3.16       3.64       3.17       3.65         8
+ - INPUT                         1.87       2.35       1.87       2.35         1
+ - EPSCOPY                       1.36       1.36       1.36       1.36         1
+ - FULLBZ                        0.00       0.00       0.00       0.00         2
+ - VXC                           0.00       0.00       0.00       0.00         6
+ - MTXEL_CH                      0.09       0.11       0.08       0.11         9
+ - SUBGRP                        0.00       0.00       0.00       0.00         3
+ - IRRBZ                         0.00       0.00       0.00       0.00         3
+ - GMAP                          0.19       0.43       0.20       0.43       225
+ - GENWF                         1.84       2.23       1.85       2.24       225
+ - MTXEL                         2.64      34.73       2.66      34.73       675
+ - MTXEL_COR TOT               382.59     415.00     382.59     414.99       675
+ - VCOUL                         0.99       2.38       0.99       2.38       225
+ - EPSREAD                       0.25       0.77       0.24       0.77       225
+ - INPUT_OUTER                   0.00       0.48       0.00       0.48         1
+ - MTXEL COMM                    0.00       0.00       0.00       0.00       225
+ - BARE X                        0.00       0.71       0.00       0.71       678
+ - WF COMM                       0.02       0.03       0.02       0.03         3
+ - INPUT (READ)                  0.05       0.07       0.05       0.08    110001
+ - INPUT (WRITE)                 0.01       0.09       0.00       0.09     21948
+ - SUB-TRANSF TOT                0.00       0.00       0.00       0.00       675
+ - M.COR INIT                    0.05       0.12       0.05       0.13       675
+ - M.COR EPSINIT                10.06      11.99      10.05      11.99       675
+ - M.COR COMM                   13.99      89.50      14.05      89.49     48600
+ - M.COR PP PREP                 6.80       7.91       6.76       7.87     23640
+ - M.COR SX+CH                 289.67     328.25     289.72     328.33    269325
+ - M.COR REMAIN                 23.90      27.45      23.72      27.50    269325
+ - READ NEPS                     0.00       0.00       0.00       0.00         1
+ - EPSCOPY IO                    1.29       1.32       1.29       1.32        31
+ - EQP LOOP TOTAL              423.43     423.46     423.45     423.47         3
+ - TOTAL                       427.35     427.47     427.37     427.48         1
+ 
+ Job Done
+ 

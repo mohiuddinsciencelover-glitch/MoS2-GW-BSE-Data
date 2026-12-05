@@ -1,0 +1,36 @@
+! MoS2 monolayer: PBE+SOC SCF (relaxed geometry)
+&CONTROL
+  calculation   = 'scf'
+  prefix        = 'MoS2_soc'
+  outdir        = './tmp'
+  pseudo_dir    = '/data/mohiuddin/MoS2_GW_BSE/pseudo'
+  verbosity     = 'high'
+  tprnfor       = .true.
+  tstress       = .true.
+/
+&SYSTEM
+  ibrav         = 4
+  A             = 3.18507000
+  C             = 20.00000000
+  nat           = 3
+  ntyp          = 2
+  ecutwfc       = 80
+  ecutrho       = 320
+  occupations   = 'fixed'
+  nbnd          = 40
+  noncolin = .true.
+  lspinorb = .true.
+/
+&ELECTRONS
+  conv_thr      = 1.0e-12
+  mixing_beta   = 0.5
+/
+ATOMIC_SPECIES
+  Mo  95.95  Mo_fr.upf
+  S   32.06  S_fr.upf
+ATOMIC_POSITIONS angstrom
+  Mo  0.000000000  0.000000000   0.000000000
+  S   0.000000000  1.838901022   1.562860000
+  S   0.000000000  1.838901022  -1.562860000
+K_POINTS automatic
+  12 12 1  0 0 0

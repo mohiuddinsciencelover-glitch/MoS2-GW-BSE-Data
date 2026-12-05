@@ -1,0 +1,2999 @@
+
+Number of cores running: 18/96
+
+96-CORE QUEUE → requesting 16 cores (max 96)
+STARTED → 16 cores granted (actual busy cores: 20/96)
+Total waiting time: 00:00:00 (hh:mm:ss)
+[32m================================================[0m
+
+
+ BerkeleyGW version 4.0
+ ParaBands code, Complex version, run on 02-Dec-2026 at 06:13:10 +0600
+
+                                                                 ..o.          
+                                                                .oxxo.         
+                                                               .oxxxxo...      
+                                                               oxxxxxxo.       
+                                                              .oxxxxxxx.       
+                                                              .ooooooxxo..     
+                                                              .oooooooxo..     
+                                                              .oooooxxo...     
+                                                       .........oxooo......    
+                                                 ............................  
+                                             ................................. 
+                                          .................................... 
+           .          ..oo. ....  .................................oooxxxxxxxo.
+     .............oxxxx@ox@@@x@x.....................o...........ooooooooooxx. 
+    .o.........oox@x.oo........xxx@@............ooxxxxo..........ooooxxxxxoxo  
+    .x........x@xxo...............o@xxo........oxxx@@@xoooooooooooooooxxxo...  
+    .o......ox@@o..................oox@o.....ooxxx@xoooxxxxxxxoooooooooooo.... 
+    o..ooooo@@xoooo....ooo...........x@o.....ooxxxxo   .oxxxxxxxxxxooooooo.... 
+    . .oooo@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@....ooooox.     .oxx@@@@@xxoo........ 
+      .ooooxxxxxxxooooooxooooooooooooooxo...oooooxx.        ..ox@xxxoo.........
+      .ooooooxxxx@xoooooooooooooxxoooooooooooxxxxx.            .oxxooooooooxxo.
+     .oooooxxxxx@@@xxxxxxxxxxxxxxxxxxxxxxxxoxxxxo.                .oxxxxxxxxo. 
+   ....oooxxxxx@@@xo..oxxx@@@@@@xxxxoxxoooooooxx.                  .oxxxoo..   
+  .....ooxxxx@@xo.       ........    .ooooooooxxo                              
+  ..oooxxxx@@@o                       .oooooooxoo.                             
+  ....oxooxxxxx.                       .ooo..oooo.                             
+  .....o.ooxxxxxo.                     .oooooooxo.                             
+ ......ooooxxxxxxo.                     .ooooooxoo..                           
+........ooxxxxxxxo..                     .o....oxoo...                         
+.......ooooxxxxxxxo.                     ........oooo.                         
+.ooooooo..ooxxxxoooo.                    .........ooo...                       
+..oxo...ooooxxxoooo..                    .ooo......oooo...                     
+  .ooooo....o.                            .oxxxoo....ooo....                   
+    .oooooo...                              ...ooooo...ooo..                   
+       ...                                     .oo.......                      
+                                               ....ooo...                      
+                      __              __                                       
+ ______              [  |            [  |                 ._____  _          _ 
+|_   _ \              | |  _          | |                /  ___ \| |        | |
+  | |_) | .---.  _. _.| | / |  .---.  | | .---.  _    _ / /    \_|\ \  /\  / / 
+  |  __'./ /__\\[ /`\_| '' <  / /__\\ | |/ /__\\| \  | | |   _____ \ \/  \/ /  
+ _| |__| | \__. | |   | |`\ \ | \___. | || \___. \ \/ / \ \.___| |  \  /\  /   
+|_______/ \.__./[_]  [__|  \_] \.__./[___]\.__./  \  /   \.____./    \/  \/    
+                                                  / /                          
+                                                 /_/                           
+ --------------------------------------------------------------------------------
+ Please cite the main BerkeleyGW paper when using results from this calculation:
+
+ Jack Deslippe, Georgy Samsonidze, David A. Strubbe, Manish Jain, Marvin L.
+ Cohen, and Steven G. Louie, "BerkeleyGW: A Massively Parallel Computer Package
+ for the Calculation of the Quasiparticle and Optical Properties of Materials
+ and Nanostructures," Comput. Phys. Commun. 183, 1269 (2012)
+
+ Aditionally, PLEASE CITE ALL PAPERS REPORTED AT THE END OF THIS CALCULATION.
+ --------------------------------------------------------------------------------
+
+ Running MPI version (parallel)
+ Running with 16 MPI task(s)
+
+ Compilation flags:
+ - Compiler: GNU
+ - Para. flags: MPI
+ - Math  flags: USESCALAPACK, UNPACKED, USEFFTW3, HDF5
+ - Debug flags: 
+
+ Reading parameters from file parabands.inp
+
+
+ Running with verbosity level 1 (default).
+
+
+ Options for writing output WFN file:
+ - Using regular HDF5 write operation
+ - Using collective MPI-IO
+
+ Reading self-consistent potential from file VSC
+ Reading wavefunctions from file WFN
+ Reading k-point-dependent Kleinman-Bylander projectors from file VKB
+ Highest occupied band (unshifted grid) = 13
+ Valence max    (unshifted grid) = -.977457 eV
+ Conduction min (unshifted grid) = .678676 eV
+ Middle energy  (unshifted grid) = -.149391 eV
+ Fermi  energy  (unshifted grid) = -.149391 eV
+
+
+ Memory available per MPI task: 11453.760 MB
+
+ Problem description:
+   FFT grid: 27 27 180
+   Size of RHO G-space (gvec%ng): 56697
+   Max. number of G-vectors per k-point: 7110
+   Original number of bands in WFN file: 60
+   Number of spins: 1
+   Number of spinor components: 1
+   Number of k-points: 36
+   Max. number of occ states: 13
+
+ Summary of calculation:
+   Number of bands to generate: 100
+   Number of k-point pools: 1
+   Number of MPI ranks per pool: 16
+   Number of idle MPI ranks building Ham.: 0
+   Number of idle MPI ranks diagonalizing Ham.: 0
+   Matrix block size: 64
+   Diagonalization algorithm: 0 (PZHEEVX)
+
+================================================================================
+ 06:13:10   Dealing with k =  0.000000  0.000000  0.000000                1 / 36
+================================================================================
+
+ Constructing and diagonalizing Hamiltonian H of size 7069
+
+
+ Started building local part of H with 442 distributed column(s) at 06:13:10.
+ [ 06:13:10 |   0% ] distributed column   1 / 442.
+ [ 06:13:10 |   0% ] distributed column   3 / 442, remaining: 0 s.
+ [ 06:13:10 |  10% ] distributed column  45 / 442, remaining: 0 s.
+ [ 06:13:10 |  20% ] distributed column  89 / 442, remaining: 0 s.
+ [ 06:13:10 |  30% ] distributed column 133 / 442, remaining: 0 s.
+ [ 06:13:10 |  40% ] distributed column 177 / 442, remaining: 0 s.
+ [ 06:13:10 |  50% ] distributed column 222 / 442, remaining: 0 s.
+ [ 06:13:10 |  60% ] distributed column 266 / 442, remaining: 0 s.
+ [ 06:13:10 |  70% ] distributed column 310 / 442, remaining: 0 s.
+ [ 06:13:10 |  80% ] distributed column 354 / 442, remaining: 0 s.
+ [ 06:13:10 |  90% ] distributed column 398 / 442, remaining: 0 s.
+ Finished building local part of H at 06:13:10.
+ Elapsed time: 0 s.
+
+
+ Started building non-local part of H with 1326 distributed column(s) at 06:13:10.
+ [ 06:13:10 |   0% ] distributed column    1 / 1326.
+ [ 06:13:10 |   0% ] distributed column    3 / 1326, remaining: 0 s.
+ [ 06:13:10 |  10% ] distributed column  133 / 1326, remaining: 0 s.
+ [ 06:13:10 |  20% ] distributed column  266 / 1326, remaining: 0 s.
+ [ 06:13:10 |  30% ] distributed column  398 / 1326, remaining: 0 s.
+ [ 06:13:11 |  40% ] distributed column  531 / 1326, remaining: 0 s.
+ [ 06:13:11 |  50% ] distributed column  663 / 1326, remaining: 0 s.
+ [ 06:13:11 |  60% ] distributed column  796 / 1326, remaining: 0 s.
+ [ 06:13:11 |  70% ] distributed column  929 / 1326, remaining: 0 s.
+ [ 06:13:11 |  80% ] distributed column 1061 / 1326, remaining: 0 s.
+ [ 06:13:11 |  90% ] distributed column 1194 / 1326, remaining: 0 s.
+ [ 06:13:11 | 100% ] distributed column 1326 / 1326, remaining: 0 s.
+ Finished building non-local part of H at 06:13:11.
+ Elapsed time: 0 s.
+
+ Diagonalizing H.
+ Using diagonalization routine: PZHEEVX
+
+ BLACS processor grid: 4 x 4; BLOCKSIZE = 64 x 64
+ Number of idle processors: 0
+
+ Beginning ScaLAPACK diagonalization. Size: 7069
+ Done ScaLAPACK diagonalization
+ Done diagonalizing H.
+ Time elapsed: 18.800 s.
+
+ First 15 eigenvalues:
+    #     en (Ry)     en (eV)
+    1   -4.548315  -61.882980
+    2   -2.644661  -35.982440
+    3   -2.629506  -35.776256
+    4   -2.629506  -35.776256
+    5   -1.106078  -15.048956
+    6   -1.010434  -13.747651
+    7   -0.482609   -6.566225
+    8   -0.263421   -3.584027
+    9   -0.263421   -3.584027
+   10   -0.201120   -2.736377
+   11   -0.182466   -2.482576
+   12   -0.182466   -2.482576
+   13   -0.071842   -0.977457
+   14    0.130564    1.776413
+   15    0.130564    1.776413
+
+ Max. difference between input and output mean-field energies: 1.233E-07 Ry
+ at (ik, band, spin) = (1, 60, 1).
+
+
+ Setting up wavefunctions file WFN_pb.h5 in HDF5 format.
+
+ Writing wavefunctions to file WFN_pb.h5.
+ Done writing wavefunctions.
+ Time elapsed: .016 s.
+
+ Writing energies to file WFN_pb.h5.
+ Done writing energies and occupations.
+ Time elapsed: .001 s.
+
+================================================================================
+ 06:13:29   Dealing with k =  0.000000  0.166667  0.000000                2 / 36
+================================================================================
+
+ Constructing and diagonalizing Hamiltonian H of size 7072
+
+
+ Started building local part of H with 442 distributed column(s) at 06:13:29.
+ [ 06:13:29 |   0% ] distributed column   1 / 442.
+ [ 06:13:29 |   0% ] distributed column   3 / 442, remaining: 0 s.
+ [ 06:13:29 |  10% ] distributed column  45 / 442, remaining: 0 s.
+ [ 06:13:29 |  20% ] distributed column  89 / 442, remaining: 0 s.
+ [ 06:13:29 |  30% ] distributed column 133 / 442, remaining: 0 s.
+ [ 06:13:29 |  40% ] distributed column 177 / 442, remaining: 0 s.
+ [ 06:13:29 |  50% ] distributed column 222 / 442, remaining: 0 s.
+ [ 06:13:29 |  60% ] distributed column 266 / 442, remaining: 0 s.
+ [ 06:13:30 |  70% ] distributed column 310 / 442, remaining: 0 s.
+ [ 06:13:30 |  80% ] distributed column 354 / 442, remaining: 0 s.
+ [ 06:13:30 |  90% ] distributed column 398 / 442, remaining: 0 s.
+ Finished building local part of H at 06:13:30.
+ Elapsed time: 0 s.
+
+
+ Started building non-local part of H with 1326 distributed column(s) at 06:13:30.
+ [ 06:13:30 |   0% ] distributed column    1 / 1326.
+ [ 06:13:30 |   0% ] distributed column    3 / 1326, remaining: 0 s.
+ [ 06:13:30 |  10% ] distributed column  133 / 1326, remaining: 0 s.
+ [ 06:13:30 |  20% ] distributed column  266 / 1326, remaining: 0 s.
+ [ 06:13:30 |  30% ] distributed column  398 / 1326, remaining: 0 s.
+ [ 06:13:30 |  40% ] distributed column  531 / 1326, remaining: 0 s.
+ [ 06:13:30 |  50% ] distributed column  663 / 1326, remaining: 0 s.
+ [ 06:13:30 |  60% ] distributed column  796 / 1326, remaining: 0 s.
+ [ 06:13:30 |  70% ] distributed column  929 / 1326, remaining: 0 s.
+ [ 06:13:30 |  80% ] distributed column 1061 / 1326, remaining: 0 s.
+ [ 06:13:30 |  90% ] distributed column 1194 / 1326, remaining: 0 s.
+ [ 06:13:30 | 100% ] distributed column 1326 / 1326, remaining: 0 s.
+ Finished building non-local part of H at 06:13:30.
+ Elapsed time: 0 s.
+
+ Diagonalizing H.
+ Using diagonalization routine: PZHEEVX
+
+ BLACS processor grid: 4 x 4; BLOCKSIZE = 64 x 64
+ Number of idle processors: 0
+
+ Beginning ScaLAPACK diagonalization. Size: 7072
+ Done ScaLAPACK diagonalization
+ Done diagonalizing H.
+ Time elapsed: 14.846 s.
+
+ First 15 eigenvalues:
+    #     en (Ry)     en (eV)
+    1   -4.547603  -61.873283
+    2   -2.643441  -35.965851
+    3   -2.636292  -35.868582
+    4   -2.630992  -35.796469
+    5   -1.077320  -14.657688
+    6   -0.998646  -13.587275
+    7   -0.452520   -6.156844
+    8   -0.318381   -4.331794
+    9   -0.285014   -3.877810
+   10   -0.233682   -3.179406
+   11   -0.222512   -3.027435
+   12   -0.150635   -2.049499
+   13   -0.092895   -1.263903
+   14    0.096989    1.319601
+   15    0.116840    1.589685
+
+ Max. difference between input and output mean-field energies: 2.078E-13 Ry
+ at (ik, band, spin) = (2, 3, 1).
+
+ Writing wavefunctions to file WFN_pb.h5.
+ Done writing wavefunctions.
+ Time elapsed: .013 s.
+
+ Writing energies to file WFN_pb.h5.
+ Done writing energies and occupations.
+ Time elapsed: .001 s.
+
+================================================================================
+ 06:13:45   Dealing with k =  0.000000  0.333333  0.000000                3 / 36
+================================================================================
+
+ Constructing and diagonalizing Hamiltonian H of size 7094
+
+
+ Started building local part of H with 444 distributed column(s) at 06:13:45.
+ [ 06:13:45 |   0% ] distributed column   1 / 444.
+ [ 06:13:45 |   0% ] distributed column   3 / 444, remaining: 0 s.
+ [ 06:13:45 |  10% ] distributed column  45 / 444, remaining: 0 s.
+ [ 06:13:45 |  20% ] distributed column  89 / 444, remaining: 0 s.
+ [ 06:13:45 |  30% ] distributed column 134 / 444, remaining: 0 s.
+ [ 06:13:45 |  40% ] distributed column 178 / 444, remaining: 0 s.
+ [ 06:13:45 |  50% ] distributed column 222 / 444, remaining: 0 s.
+ [ 06:13:45 |  60% ] distributed column 267 / 444, remaining: 0 s.
+ [ 06:13:45 |  70% ] distributed column 311 / 444, remaining: 0 s.
+ [ 06:13:45 |  80% ] distributed column 356 / 444, remaining: 0 s.
+ [ 06:13:45 |  90% ] distributed column 400 / 444, remaining: 0 s.
+ [ 06:13:45 | 100% ] distributed column 444 / 444, remaining: 0 s.
+ Finished building local part of H at 06:13:45.
+ Elapsed time: 0 s.
+
+
+ Started building non-local part of H with 1332 distributed column(s) at 06:13:45.
+ [ 06:13:45 |   0% ] distributed column    1 / 1332.
+ [ 06:13:45 |   0% ] distributed column    3 / 1332, remaining: 0 s.
+ [ 06:13:45 |  10% ] distributed column  134 / 1332, remaining: 0 s.
+ [ 06:13:45 |  20% ] distributed column  267 / 1332, remaining: 0 s.
+ [ 06:13:45 |  30% ] distributed column  400 / 1332, remaining: 0 s.
+ [ 06:13:45 |  40% ] distributed column  533 / 1332, remaining: 0 s.
+ [ 06:13:45 |  50% ] distributed column  666 / 1332, remaining: 0 s.
+ [ 06:13:45 |  60% ] distributed column  800 / 1332, remaining: 0 s.
+ [ 06:13:45 |  70% ] distributed column  933 / 1332, remaining: 0 s.
+ [ 06:13:45 |  80% ] distributed column 1066 / 1332, remaining: 0 s.
+ [ 06:13:45 |  90% ] distributed column 1199 / 1332, remaining: 0 s.
+ [ 06:13:45 | 100% ] distributed column 1332 / 1332, remaining: 0 s.
+ Finished building non-local part of H at 06:13:45.
+ Elapsed time: 0 s.
+
+ Diagonalizing H.
+ Using diagonalization routine: PZHEEVX
+
+ BLACS processor grid: 4 x 4; BLOCKSIZE = 64 x 64
+ Number of idle processors: 0
+
+ Beginning ScaLAPACK diagonalization. Size: 7094
+ Done ScaLAPACK diagonalization
+ Done diagonalizing H.
+ Time elapsed: 17.517 s.
+
+ First 15 eigenvalues:
+    #     en (Ry)     en (eV)
+    1   -4.546221  -61.854483
+    2   -2.649728  -36.051379
+    3   -2.640728  -35.928936
+    4   -2.634210  -35.840246
+    5   -1.010597  -13.749872
+    6   -0.971783  -13.221780
+    7   -0.455078   -6.191656
+    8   -0.377401   -5.134805
+    9   -0.357284   -4.861093
+   10   -0.280631   -3.818174
+   11   -0.190232   -2.588236
+   12   -0.172238   -2.343415
+   13   -0.142433   -1.937901
+   14    0.090237    1.227740
+   15    0.099581    1.354875
+
+ Max. difference between input and output mean-field energies: 8.935E-13 Ry
+ at (ik, band, spin) = (3, 60, 1).
+
+ Writing wavefunctions to file WFN_pb.h5.
+ Done writing wavefunctions.
+ Time elapsed: .013 s.
+
+ Writing energies to file WFN_pb.h5.
+ Done writing energies and occupations.
+ Time elapsed: .001 s.
+
+================================================================================
+ 06:14:02   Dealing with k =  0.000000  0.500000  0.000000                4 / 36
+================================================================================
+
+ Constructing and diagonalizing Hamiltonian H of size 7110
+
+
+ Started building local part of H with 445 distributed column(s) at 06:14:02.
+ [ 06:14:02 |   0% ] distributed column   1 / 445.
+ [ 06:14:02 |   0% ] distributed column   3 / 445, remaining: 0 s.
+ [ 06:14:02 |  10% ] distributed column  45 / 445, remaining: 0 s.
+ [ 06:14:02 |  20% ] distributed column  89 / 445, remaining: 0 s.
+ [ 06:14:02 |  30% ] distributed column 134 / 445, remaining: 0 s.
+ [ 06:14:02 |  40% ] distributed column 178 / 445, remaining: 0 s.
+ [ 06:14:02 |  50% ] distributed column 223 / 445, remaining: 0 s.
+ [ 06:14:02 |  60% ] distributed column 267 / 445, remaining: 0 s.
+ [ 06:14:02 |  70% ] distributed column 312 / 445, remaining: 0 s.
+ [ 06:14:02 |  80% ] distributed column 356 / 445, remaining: 0 s.
+ [ 06:14:02 |  90% ] distributed column 401 / 445, remaining: 0 s.
+ [ 06:14:02 | 100% ] distributed column 445 / 445, remaining: 0 s.
+ Finished building local part of H at 06:14:02.
+ Elapsed time: 0 s.
+
+
+ Started building non-local part of H with 1335 distributed column(s) at 06:14:02.
+ [ 06:14:02 |   0% ] distributed column    1 / 1335.
+ [ 06:14:02 |   0% ] distributed column    3 / 1335, remaining: 0 s.
+ [ 06:14:02 |  10% ] distributed column  134 / 1335, remaining: 0 s.
+ [ 06:14:02 |  20% ] distributed column  267 / 1335, remaining: 0 s.
+ [ 06:14:03 |  30% ] distributed column  401 / 1335, remaining: 0 s.
+ [ 06:14:03 |  40% ] distributed column  534 / 1335, remaining: 0 s.
+ [ 06:14:03 |  50% ] distributed column  668 / 1335, remaining: 0 s.
+ [ 06:14:03 |  60% ] distributed column  801 / 1335, remaining: 0 s.
+ [ 06:14:03 |  70% ] distributed column  935 / 1335, remaining: 0 s.
+ [ 06:14:03 |  80% ] distributed column 1068 / 1335, remaining: 0 s.
+ [ 06:14:03 |  90% ] distributed column 1202 / 1335, remaining: 0 s.
+ [ 06:14:03 | 100% ] distributed column 1335 / 1335, remaining: 0 s.
+ Finished building non-local part of H at 06:14:03.
+ Elapsed time: 0 s.
+
+ Diagonalizing H.
+ Using diagonalization routine: PZHEEVX
+
+ BLACS processor grid: 4 x 4; BLOCKSIZE = 64 x 64
+ Number of idle processors: 0
+
+ Beginning ScaLAPACK diagonalization. Size: 7110
+ Done ScaLAPACK diagonalization
+ Done diagonalizing H.
+ Time elapsed: 16.122 s.
+
+ First 15 eigenvalues:
+    #     en (Ry)     en (eV)
+    1   -4.545559  -61.845482
+    2   -2.656437  -36.142659
+    3   -2.639477  -35.911908
+    4   -2.635648  -35.859813
+    5   -0.969637  -13.192580
+    6   -0.956119  -13.008664
+    7   -0.493984   -6.720992
+    8   -0.421736   -5.738007
+    9   -0.369440   -5.026492
+   10   -0.303832   -4.133843
+   11   -0.208592   -2.838044
+   12   -0.143523   -1.952725
+   13   -0.117658   -1.600819
+   14    0.092093    1.252983
+   15    0.129484    1.761718
+
+ Max. difference between input and output mean-field energies: 2.949E-13 Ry
+ at (ik, band, spin) = (4, 60, 1).
+
+ Writing wavefunctions to file WFN_pb.h5.
+ Done writing wavefunctions.
+ Time elapsed: .013 s.
+
+ Writing energies to file WFN_pb.h5.
+ Done writing energies and occupations.
+ Time elapsed: .001 s.
+
+================================================================================
+ 06:14:19   Dealing with k =  0.000000  0.666667  0.000000                5 / 36
+================================================================================
+
+ Constructing and diagonalizing Hamiltonian H of size 7094
+
+
+ Started building local part of H with 444 distributed column(s) at 06:14:19.
+ [ 06:14:19 |   0% ] distributed column   1 / 444.
+ [ 06:14:19 |   0% ] distributed column   3 / 444, remaining: 0 s.
+ [ 06:14:19 |  10% ] distributed column  45 / 444, remaining: 0 s.
+ [ 06:14:19 |  20% ] distributed column  89 / 444, remaining: 0 s.
+ [ 06:14:19 |  30% ] distributed column 134 / 444, remaining: 0 s.
+ [ 06:14:19 |  40% ] distributed column 178 / 444, remaining: 0 s.
+ [ 06:14:19 |  50% ] distributed column 222 / 444, remaining: 0 s.
+ [ 06:14:19 |  60% ] distributed column 267 / 444, remaining: 0 s.
+ [ 06:14:19 |  70% ] distributed column 311 / 444, remaining: 0 s.
+ [ 06:14:19 |  80% ] distributed column 356 / 444, remaining: 0 s.
+ [ 06:14:19 |  90% ] distributed column 400 / 444, remaining: 0 s.
+ [ 06:14:19 | 100% ] distributed column 444 / 444, remaining: 0 s.
+ Finished building local part of H at 06:14:19.
+ Elapsed time: 0 s.
+
+
+ Started building non-local part of H with 1332 distributed column(s) at 06:14:19.
+ [ 06:14:19 |   0% ] distributed column    1 / 1332.
+ [ 06:14:19 |   0% ] distributed column    3 / 1332, remaining: 0 s.
+ [ 06:14:19 |  10% ] distributed column  134 / 1332, remaining: 0 s.
+ [ 06:14:19 |  20% ] distributed column  267 / 1332, remaining: 0 s.
+ [ 06:14:19 |  30% ] distributed column  400 / 1332, remaining: 0 s.
+ [ 06:14:19 |  40% ] distributed column  533 / 1332, remaining: 0 s.
+ [ 06:14:19 |  50% ] distributed column  666 / 1332, remaining: 0 s.
+ [ 06:14:19 |  60% ] distributed column  800 / 1332, remaining: 0 s.
+ [ 06:14:19 |  70% ] distributed column  933 / 1332, remaining: 0 s.
+ [ 06:14:19 |  80% ] distributed column 1066 / 1332, remaining: 0 s.
+ [ 06:14:19 |  90% ] distributed column 1199 / 1332, remaining: 0 s.
+ [ 06:14:19 | 100% ] distributed column 1332 / 1332, remaining: 0 s.
+ Finished building non-local part of H at 06:14:19.
+ Elapsed time: 0 s.
+
+ Diagonalizing H.
+ Using diagonalization routine: PZHEEVX
+
+ BLACS processor grid: 4 x 4; BLOCKSIZE = 64 x 64
+ Number of idle processors: 0
+
+ Beginning ScaLAPACK diagonalization. Size: 7094
+ Done ScaLAPACK diagonalization
+ Done diagonalizing H.
+ Time elapsed: 15.162 s.
+
+ First 15 eigenvalues:
+    #     en (Ry)     en (eV)
+    1   -4.546221  -61.854483
+    2   -2.649728  -36.051379
+    3   -2.640728  -35.928936
+    4   -2.634210  -35.840246
+    5   -1.010597  -13.749872
+    6   -0.971783  -13.221780
+    7   -0.455078   -6.191656
+    8   -0.377401   -5.134805
+    9   -0.357284   -4.861093
+   10   -0.280631   -3.818174
+   11   -0.190232   -2.588236
+   12   -0.172238   -2.343415
+   13   -0.142433   -1.937901
+   14    0.090237    1.227740
+   15    0.099581    1.354875
+
+ Max. difference between input and output mean-field energies: 3.181E-12 Ry
+ at (ik, band, spin) = (5, 60, 1).
+
+ Writing wavefunctions to file WFN_pb.h5.
+ Done writing wavefunctions.
+ Time elapsed: .013 s.
+
+ Writing energies to file WFN_pb.h5.
+ Done writing energies and occupations.
+ Time elapsed: .001 s.
+
+================================================================================
+ 06:14:34   Dealing with k =  0.000000  0.833333  0.000000                6 / 36
+================================================================================
+
+ Constructing and diagonalizing Hamiltonian H of size 7072
+
+
+ Started building local part of H with 442 distributed column(s) at 06:14:34.
+ [ 06:14:34 |   0% ] distributed column   1 / 442.
+ [ 06:14:34 |   0% ] distributed column   3 / 442, remaining: 0 s.
+ [ 06:14:34 |  10% ] distributed column  45 / 442, remaining: 0 s.
+ [ 06:14:34 |  20% ] distributed column  89 / 442, remaining: 0 s.
+ [ 06:14:34 |  30% ] distributed column 133 / 442, remaining: 0 s.
+ [ 06:14:34 |  40% ] distributed column 177 / 442, remaining: 0 s.
+ [ 06:14:34 |  50% ] distributed column 222 / 442, remaining: 0 s.
+ [ 06:14:34 |  60% ] distributed column 266 / 442, remaining: 0 s.
+ [ 06:14:34 |  70% ] distributed column 310 / 442, remaining: 0 s.
+ [ 06:14:34 |  80% ] distributed column 354 / 442, remaining: 0 s.
+ [ 06:14:34 |  90% ] distributed column 398 / 442, remaining: 0 s.
+ Finished building local part of H at 06:14:34.
+ Elapsed time: 0 s.
+
+
+ Started building non-local part of H with 1326 distributed column(s) at 06:14:34.
+ [ 06:14:34 |   0% ] distributed column    1 / 1326.
+ [ 06:14:34 |   0% ] distributed column    3 / 1326, remaining: 1 s.
+ [ 06:14:34 |  10% ] distributed column  133 / 1326, remaining: 0 s.
+ [ 06:14:34 |  20% ] distributed column  266 / 1326, remaining: 0 s.
+ [ 06:14:34 |  30% ] distributed column  398 / 1326, remaining: 0 s.
+ [ 06:14:34 |  40% ] distributed column  531 / 1326, remaining: 0 s.
+ [ 06:14:34 |  50% ] distributed column  663 / 1326, remaining: 0 s.
+ [ 06:14:34 |  60% ] distributed column  796 / 1326, remaining: 0 s.
+ [ 06:14:34 |  70% ] distributed column  929 / 1326, remaining: 0 s.
+ [ 06:14:34 |  80% ] distributed column 1061 / 1326, remaining: 0 s.
+ [ 06:14:34 |  90% ] distributed column 1194 / 1326, remaining: 0 s.
+ [ 06:14:34 | 100% ] distributed column 1326 / 1326, remaining: 0 s.
+ Finished building non-local part of H at 06:14:34.
+ Elapsed time: 0 s.
+
+ Diagonalizing H.
+ Using diagonalization routine: PZHEEVX
+
+ BLACS processor grid: 4 x 4; BLOCKSIZE = 64 x 64
+ Number of idle processors: 0
+
+ Beginning ScaLAPACK diagonalization. Size: 7072
+ Done ScaLAPACK diagonalization
+ Done diagonalizing H.
+ Time elapsed: 13.751 s.
+
+ First 15 eigenvalues:
+    #     en (Ry)     en (eV)
+    1   -4.547603  -61.873283
+    2   -2.643441  -35.965851
+    3   -2.636292  -35.868582
+    4   -2.630992  -35.796469
+    5   -1.077320  -14.657688
+    6   -0.998646  -13.587275
+    7   -0.452520   -6.156844
+    8   -0.318381   -4.331794
+    9   -0.285014   -3.877810
+   10   -0.233682   -3.179406
+   11   -0.222512   -3.027435
+   12   -0.150635   -2.049499
+   13   -0.092895   -1.263903
+   14    0.096989    1.319601
+   15    0.116840    1.589685
+
+ Max. difference between input and output mean-field energies: 2.358E-13 Ry
+ at (ik, band, spin) = (6, 3, 1).
+
+ Writing wavefunctions to file WFN_pb.h5.
+ Done writing wavefunctions.
+ Time elapsed: .013 s.
+
+ Writing energies to file WFN_pb.h5.
+ Done writing energies and occupations.
+ Time elapsed: .001 s.
+
+================================================================================
+ 06:14:48   Dealing with k =  0.166667  0.000000  0.000000                7 / 36
+================================================================================
+
+ Constructing and diagonalizing Hamiltonian H of size 7072
+
+
+ Started building local part of H with 442 distributed column(s) at 06:14:48.
+ [ 06:14:48 |   0% ] distributed column   1 / 442.
+ [ 06:14:48 |   0% ] distributed column   3 / 442, remaining: 0 s.
+ [ 06:14:48 |  10% ] distributed column  45 / 442, remaining: 0 s.
+ [ 06:14:48 |  20% ] distributed column  89 / 442, remaining: 0 s.
+ [ 06:14:48 |  30% ] distributed column 133 / 442, remaining: 0 s.
+ [ 06:14:48 |  40% ] distributed column 177 / 442, remaining: 0 s.
+ [ 06:14:48 |  50% ] distributed column 222 / 442, remaining: 0 s.
+ [ 06:14:48 |  60% ] distributed column 266 / 442, remaining: 0 s.
+ [ 06:14:48 |  70% ] distributed column 310 / 442, remaining: 0 s.
+ [ 06:14:48 |  80% ] distributed column 354 / 442, remaining: 0 s.
+ [ 06:14:48 |  90% ] distributed column 398 / 442, remaining: 0 s.
+ Finished building local part of H at 06:14:48.
+ Elapsed time: 0 s.
+
+
+ Started building non-local part of H with 1326 distributed column(s) at 06:14:48.
+ [ 06:14:48 |   0% ] distributed column    1 / 1326.
+ [ 06:14:48 |   0% ] distributed column    3 / 1326, remaining: 0 s.
+ [ 06:14:48 |  10% ] distributed column  133 / 1326, remaining: 0 s.
+ [ 06:14:48 |  20% ] distributed column  266 / 1326, remaining: 0 s.
+ [ 06:14:48 |  30% ] distributed column  398 / 1326, remaining: 0 s.
+ [ 06:14:48 |  40% ] distributed column  531 / 1326, remaining: 0 s.
+ [ 06:14:48 |  50% ] distributed column  663 / 1326, remaining: 0 s.
+ [ 06:14:48 |  60% ] distributed column  796 / 1326, remaining: 0 s.
+ [ 06:14:48 |  70% ] distributed column  929 / 1326, remaining: 0 s.
+ [ 06:14:48 |  80% ] distributed column 1061 / 1326, remaining: 0 s.
+ [ 06:14:48 |  90% ] distributed column 1194 / 1326, remaining: 0 s.
+ [ 06:14:48 | 100% ] distributed column 1326 / 1326, remaining: 0 s.
+ Finished building non-local part of H at 06:14:48.
+ Elapsed time: 0 s.
+
+ Diagonalizing H.
+ Using diagonalization routine: PZHEEVX
+
+ BLACS processor grid: 4 x 4; BLOCKSIZE = 64 x 64
+ Number of idle processors: 0
+
+ Beginning ScaLAPACK diagonalization. Size: 7072
+ Done ScaLAPACK diagonalization
+ Done diagonalizing H.
+ Time elapsed: 13.930 s.
+
+ First 15 eigenvalues:
+    #     en (Ry)     en (eV)
+    1   -4.547603  -61.873283
+    2   -2.643441  -35.965851
+    3   -2.636292  -35.868582
+    4   -2.630992  -35.796469
+    5   -1.077320  -14.657688
+    6   -0.998646  -13.587275
+    7   -0.452520   -6.156844
+    8   -0.318381   -4.331794
+    9   -0.285014   -3.877810
+   10   -0.233682   -3.179406
+   11   -0.222512   -3.027435
+   12   -0.150635   -2.049499
+   13   -0.092895   -1.263903
+   14    0.096989    1.319601
+   15    0.116840    1.589685
+
+ Max. difference between input and output mean-field energies: 1.350E-13 Ry
+ at (ik, band, spin) = (7, 4, 1).
+
+ Writing wavefunctions to file WFN_pb.h5.
+ Done writing wavefunctions.
+ Time elapsed: .014 s.
+
+ Writing energies to file WFN_pb.h5.
+ Done writing energies and occupations.
+ Time elapsed: .001 s.
+
+================================================================================
+ 06:15:02   Dealing with k =  0.166667  0.166667  0.000000                8 / 36
+================================================================================
+
+ Constructing and diagonalizing Hamiltonian H of size 7075
+
+
+ Started building local part of H with 443 distributed column(s) at 06:15:02.
+ [ 06:15:02 |   0% ] distributed column   1 / 443.
+ [ 06:15:02 |   0% ] distributed column   3 / 443, remaining: 0 s.
+ [ 06:15:02 |  10% ] distributed column  45 / 443, remaining: 0 s.
+ [ 06:15:02 |  20% ] distributed column  89 / 443, remaining: 0 s.
+ [ 06:15:02 |  30% ] distributed column 133 / 443, remaining: 0 s.
+ [ 06:15:02 |  40% ] distributed column 178 / 443, remaining: 0 s.
+ [ 06:15:02 |  50% ] distributed column 222 / 443, remaining: 0 s.
+ [ 06:15:02 |  60% ] distributed column 266 / 443, remaining: 0 s.
+ [ 06:15:02 |  70% ] distributed column 311 / 443, remaining: 0 s.
+ [ 06:15:03 |  80% ] distributed column 355 / 443, remaining: 0 s.
+ [ 06:15:03 |  90% ] distributed column 399 / 443, remaining: 0 s.
+ [ 06:15:03 | 100% ] distributed column 443 / 443, remaining: 0 s.
+ Finished building local part of H at 06:15:03.
+ Elapsed time: 0 s.
+
+
+ Started building non-local part of H with 1329 distributed column(s) at 06:15:03.
+ [ 06:15:03 |   0% ] distributed column    1 / 1329.
+ [ 06:15:03 |   0% ] distributed column    3 / 1329, remaining: 0 s.
+ [ 06:15:03 |  10% ] distributed column  133 / 1329, remaining: 0 s.
+ [ 06:15:03 |  20% ] distributed column  266 / 1329, remaining: 0 s.
+ [ 06:15:03 |  30% ] distributed column  399 / 1329, remaining: 0 s.
+ [ 06:15:03 |  40% ] distributed column  532 / 1329, remaining: 0 s.
+ [ 06:15:03 |  50% ] distributed column  665 / 1329, remaining: 0 s.
+ [ 06:15:03 |  60% ] distributed column  798 / 1329, remaining: 0 s.
+ [ 06:15:03 |  70% ] distributed column  931 / 1329, remaining: 0 s.
+ [ 06:15:03 |  80% ] distributed column 1064 / 1329, remaining: 0 s.
+ [ 06:15:03 |  90% ] distributed column 1197 / 1329, remaining: 0 s.
+ Finished building non-local part of H at 06:15:03.
+ Elapsed time: 0 s.
+
+ Diagonalizing H.
+ Using diagonalization routine: PZHEEVX
+
+ BLACS processor grid: 4 x 4; BLOCKSIZE = 64 x 64
+ Number of idle processors: 0
+
+ Beginning ScaLAPACK diagonalization. Size: 7075
+ Done ScaLAPACK diagonalization
+ Done diagonalizing H.
+ Time elapsed: 14.660 s.
+
+ First 15 eigenvalues:
+    #     en (Ry)     en (eV)
+    1   -4.546535  -61.858757
+    2   -2.645175  -35.989440
+    3   -2.641351  -35.937416
+    4   -2.634615  -35.845763
+    5   -1.028983  -14.000021
+    6   -0.978760  -13.316704
+    7   -0.432278   -5.881435
+    8   -0.351576   -4.783431
+    9   -0.340413   -4.631555
+   10   -0.304812   -4.147180
+   11   -0.215989   -2.938686
+   12   -0.148029   -2.014040
+   13   -0.129471   -1.761544
+   14    0.070439    0.958373
+   15    0.109433    1.488914
+
+ Max. difference between input and output mean-field energies: 2.065E-13 Ry
+ at (ik, band, spin) = (8, 2, 1).
+
+ Writing wavefunctions to file WFN_pb.h5.
+ Done writing wavefunctions.
+ Time elapsed: .013 s.
+
+ Writing energies to file WFN_pb.h5.
+ Done writing energies and occupations.
+ Time elapsed: .001 s.
+
+================================================================================
+ 06:15:17   Dealing with k =  0.166667  0.333333  0.000000                9 / 36
+================================================================================
+
+ Constructing and diagonalizing Hamiltonian H of size 7082
+
+
+ Started building local part of H with 443 distributed column(s) at 06:15:17.
+ [ 06:15:17 |   0% ] distributed column   1 / 443.
+ [ 06:15:17 |   0% ] distributed column   3 / 443, remaining: 0 s.
+ [ 06:15:17 |  10% ] distributed column  45 / 443, remaining: 0 s.
+ [ 06:15:17 |  20% ] distributed column  89 / 443, remaining: 0 s.
+ [ 06:15:17 |  30% ] distributed column 133 / 443, remaining: 0 s.
+ [ 06:15:17 |  40% ] distributed column 178 / 443, remaining: 0 s.
+ [ 06:15:17 |  50% ] distributed column 222 / 443, remaining: 0 s.
+ [ 06:15:17 |  60% ] distributed column 266 / 443, remaining: 0 s.
+ [ 06:15:17 |  70% ] distributed column 311 / 443, remaining: 0 s.
+ [ 06:15:17 |  80% ] distributed column 355 / 443, remaining: 0 s.
+ [ 06:15:17 |  90% ] distributed column 399 / 443, remaining: 0 s.
+ [ 06:15:17 | 100% ] distributed column 443 / 443, remaining: 0 s.
+ Finished building local part of H at 06:15:17.
+ Elapsed time: 0 s.
+
+
+ Started building non-local part of H with 1329 distributed column(s) at 06:15:17.
+ [ 06:15:17 |   0% ] distributed column    1 / 1329.
+ [ 06:15:17 |   0% ] distributed column    3 / 1329, remaining: 1 s.
+ [ 06:15:17 |  10% ] distributed column  133 / 1329, remaining: 0 s.
+ [ 06:15:18 |  20% ] distributed column  266 / 1329, remaining: 0 s.
+ [ 06:15:18 |  30% ] distributed column  399 / 1329, remaining: 0 s.
+ [ 06:15:18 |  40% ] distributed column  532 / 1329, remaining: 0 s.
+ [ 06:15:18 |  50% ] distributed column  665 / 1329, remaining: 0 s.
+ [ 06:15:18 |  60% ] distributed column  798 / 1329, remaining: 0 s.
+ [ 06:15:18 |  70% ] distributed column  931 / 1329, remaining: 0 s.
+ [ 06:15:18 |  80% ] distributed column 1064 / 1329, remaining: 0 s.
+ [ 06:15:18 |  90% ] distributed column 1197 / 1329, remaining: 0 s.
+ Finished building non-local part of H at 06:15:18.
+ Elapsed time: 0 s.
+
+ Diagonalizing H.
+ Using diagonalization routine: PZHEEVX
+
+ BLACS processor grid: 4 x 4; BLOCKSIZE = 64 x 64
+ Number of idle processors: 0
+
+ Beginning ScaLAPACK diagonalization. Size: 7082
+ Done ScaLAPACK diagonalization
+ Done diagonalizing H.
+ Time elapsed: 15.400 s.
+
+ First 15 eigenvalues:
+    #     en (Ry)     en (eV)
+    1   -4.545496  -61.844622
+    2   -2.653026  -36.096259
+    3   -2.639332  -35.909944
+    4   -2.639108  -35.906897
+    5   -0.971147  -13.213122
+    6   -0.954935  -12.992549
+    7   -0.460108   -6.260088
+    8   -0.429417   -5.842510
+    9   -0.352053   -4.789927
+   10   -0.306315   -4.167631
+   11   -0.244275   -3.323536
+   12   -0.196761   -2.677071
+   13   -0.108265   -1.473023
+   14    0.090059    1.225315
+   15    0.132287    1.799850
+
+ Max. difference between input and output mean-field energies: 1.078E-12 Ry
+ at (ik, band, spin) = (9, 60, 1).
+
+ Writing wavefunctions to file WFN_pb.h5.
+ Done writing wavefunctions.
+ Time elapsed: .012 s.
+
+ Writing energies to file WFN_pb.h5.
+ Done writing energies and occupations.
+ Time elapsed: .001 s.
+
+================================================================================
+ 06:15:33   Dealing with k =  0.166667  0.500000  0.000000               10 / 36
+================================================================================
+
+ Constructing and diagonalizing Hamiltonian H of size 7082
+
+
+ Started building local part of H with 443 distributed column(s) at 06:15:33.
+ [ 06:15:33 |   0% ] distributed column   1 / 443.
+ [ 06:15:33 |   0% ] distributed column   3 / 443, remaining: 0 s.
+ [ 06:15:33 |  10% ] distributed column  45 / 443, remaining: 0 s.
+ [ 06:15:33 |  20% ] distributed column  89 / 443, remaining: 0 s.
+ [ 06:15:33 |  30% ] distributed column 133 / 443, remaining: 0 s.
+ [ 06:15:33 |  40% ] distributed column 178 / 443, remaining: 0 s.
+ [ 06:15:33 |  50% ] distributed column 222 / 443, remaining: 0 s.
+ [ 06:15:33 |  60% ] distributed column 266 / 443, remaining: 0 s.
+ [ 06:15:33 |  70% ] distributed column 311 / 443, remaining: 0 s.
+ [ 06:15:33 |  80% ] distributed column 355 / 443, remaining: 0 s.
+ [ 06:15:33 |  90% ] distributed column 399 / 443, remaining: 0 s.
+ [ 06:15:33 | 100% ] distributed column 443 / 443, remaining: 0 s.
+ Finished building local part of H at 06:15:33.
+ Elapsed time: 0 s.
+
+
+ Started building non-local part of H with 1329 distributed column(s) at 06:15:33.
+ [ 06:15:33 |   0% ] distributed column    1 / 1329.
+ [ 06:15:33 |   0% ] distributed column    3 / 1329, remaining: 0 s.
+ [ 06:15:33 |  10% ] distributed column  133 / 1329, remaining: 0 s.
+ [ 06:15:33 |  20% ] distributed column  266 / 1329, remaining: 0 s.
+ [ 06:15:33 |  30% ] distributed column  399 / 1329, remaining: 0 s.
+ [ 06:15:33 |  40% ] distributed column  532 / 1329, remaining: 0 s.
+ [ 06:15:33 |  50% ] distributed column  665 / 1329, remaining: 0 s.
+ [ 06:15:33 |  60% ] distributed column  798 / 1329, remaining: 0 s.
+ [ 06:15:33 |  70% ] distributed column  931 / 1329, remaining: 0 s.
+ [ 06:15:33 |  80% ] distributed column 1064 / 1329, remaining: 0 s.
+ [ 06:15:33 |  90% ] distributed column 1197 / 1329, remaining: 0 s.
+ Finished building non-local part of H at 06:15:33.
+ Elapsed time: 0 s.
+
+ Diagonalizing H.
+ Using diagonalization routine: PZHEEVX
+
+ BLACS processor grid: 4 x 4; BLOCKSIZE = 64 x 64
+ Number of idle processors: 0
+
+ Beginning ScaLAPACK diagonalization. Size: 7082
+ Done ScaLAPACK diagonalization
+ Done diagonalizing H.
+ Time elapsed: 15.471 s.
+
+ First 15 eigenvalues:
+    #     en (Ry)     en (eV)
+    1   -4.545496  -61.844622
+    2   -2.653026  -36.096259
+    3   -2.639332  -35.909944
+    4   -2.639108  -35.906897
+    5   -0.971147  -13.213122
+    6   -0.954935  -12.992549
+    7   -0.460108   -6.260088
+    8   -0.429417   -5.842510
+    9   -0.352053   -4.789927
+   10   -0.306315   -4.167631
+   11   -0.244275   -3.323536
+   12   -0.196761   -2.677071
+   13   -0.108265   -1.473023
+   14    0.090059    1.225315
+   15    0.132287    1.799850
+
+ Max. difference between input and output mean-field energies: 4.818E-13 Ry
+ at (ik, band, spin) = (10, 60, 1).
+
+ Writing wavefunctions to file WFN_pb.h5.
+ Done writing wavefunctions.
+ Time elapsed: .013 s.
+
+ Writing energies to file WFN_pb.h5.
+ Done writing energies and occupations.
+ Time elapsed: .001 s.
+
+================================================================================
+ 06:15:49   Dealing with k =  0.166667  0.666667  0.000000               11 / 36
+================================================================================
+
+ Constructing and diagonalizing Hamiltonian H of size 7075
+
+
+ Started building local part of H with 443 distributed column(s) at 06:15:49.
+ [ 06:15:49 |   0% ] distributed column   1 / 443.
+ [ 06:15:49 |   0% ] distributed column   3 / 443, remaining: 0 s.
+ [ 06:15:49 |  10% ] distributed column  45 / 443, remaining: 0 s.
+ [ 06:15:49 |  20% ] distributed column  89 / 443, remaining: 0 s.
+ [ 06:15:49 |  30% ] distributed column 133 / 443, remaining: 0 s.
+ [ 06:15:49 |  40% ] distributed column 178 / 443, remaining: 0 s.
+ [ 06:15:49 |  50% ] distributed column 222 / 443, remaining: 0 s.
+ [ 06:15:49 |  60% ] distributed column 266 / 443, remaining: 0 s.
+ [ 06:15:49 |  70% ] distributed column 311 / 443, remaining: 0 s.
+ [ 06:15:49 |  80% ] distributed column 355 / 443, remaining: 0 s.
+ [ 06:15:49 |  90% ] distributed column 399 / 443, remaining: 0 s.
+ [ 06:15:49 | 100% ] distributed column 443 / 443, remaining: 0 s.
+ Finished building local part of H at 06:15:49.
+ Elapsed time: 0 s.
+
+
+ Started building non-local part of H with 1329 distributed column(s) at 06:15:49.
+ [ 06:15:49 |   0% ] distributed column    1 / 1329.
+ [ 06:15:49 |   0% ] distributed column    3 / 1329, remaining: 0 s.
+ [ 06:15:49 |  10% ] distributed column  133 / 1329, remaining: 0 s.
+ [ 06:15:49 |  20% ] distributed column  266 / 1329, remaining: 0 s.
+ [ 06:15:49 |  30% ] distributed column  399 / 1329, remaining: 0 s.
+ [ 06:15:49 |  40% ] distributed column  532 / 1329, remaining: 0 s.
+ [ 06:15:49 |  50% ] distributed column  665 / 1329, remaining: 0 s.
+ [ 06:15:49 |  60% ] distributed column  798 / 1329, remaining: 0 s.
+ [ 06:15:49 |  70% ] distributed column  931 / 1329, remaining: 0 s.
+ [ 06:15:49 |  80% ] distributed column 1064 / 1329, remaining: 0 s.
+ [ 06:15:49 |  90% ] distributed column 1197 / 1329, remaining: 0 s.
+ Finished building non-local part of H at 06:15:49.
+ Elapsed time: 0 s.
+
+ Diagonalizing H.
+ Using diagonalization routine: PZHEEVX
+
+ BLACS processor grid: 4 x 4; BLOCKSIZE = 64 x 64
+ Number of idle processors: 0
+
+ Beginning ScaLAPACK diagonalization. Size: 7075
+ Done ScaLAPACK diagonalization
+ Done diagonalizing H.
+ Time elapsed: 14.172 s.
+
+ First 15 eigenvalues:
+    #     en (Ry)     en (eV)
+    1   -4.546535  -61.858757
+    2   -2.645175  -35.989440
+    3   -2.641351  -35.937416
+    4   -2.634615  -35.845763
+    5   -1.028983  -14.000021
+    6   -0.978760  -13.316704
+    7   -0.432278   -5.881435
+    8   -0.351576   -4.783431
+    9   -0.340413   -4.631555
+   10   -0.304812   -4.147180
+   11   -0.215989   -2.938686
+   12   -0.148029   -2.014040
+   13   -0.129471   -1.761544
+   14    0.070439    0.958373
+   15    0.109433    1.488914
+
+ Max. difference between input and output mean-field energies: 1.594E-13 Ry
+ at (ik, band, spin) = (11, 60, 1).
+
+ Writing wavefunctions to file WFN_pb.h5.
+ Done writing wavefunctions.
+ Time elapsed: .013 s.
+
+ Writing energies to file WFN_pb.h5.
+ Done writing energies and occupations.
+ Time elapsed: .001 s.
+
+================================================================================
+ 06:16:03   Dealing with k =  0.166667  0.833333  0.000000               12 / 36
+================================================================================
+
+ Constructing and diagonalizing Hamiltonian H of size 7072
+
+
+ Started building local part of H with 442 distributed column(s) at 06:16:03.
+ [ 06:16:03 |   0% ] distributed column   1 / 442.
+ [ 06:16:03 |   0% ] distributed column   3 / 442, remaining: 0 s.
+ [ 06:16:03 |  10% ] distributed column  45 / 442, remaining: 0 s.
+ [ 06:16:03 |  20% ] distributed column  89 / 442, remaining: 0 s.
+ [ 06:16:03 |  30% ] distributed column 133 / 442, remaining: 0 s.
+ [ 06:16:03 |  40% ] distributed column 177 / 442, remaining: 0 s.
+ [ 06:16:03 |  50% ] distributed column 222 / 442, remaining: 0 s.
+ [ 06:16:03 |  60% ] distributed column 266 / 442, remaining: 0 s.
+ [ 06:16:03 |  70% ] distributed column 310 / 442, remaining: 0 s.
+ [ 06:16:03 |  80% ] distributed column 354 / 442, remaining: 0 s.
+ [ 06:16:03 |  90% ] distributed column 398 / 442, remaining: 0 s.
+ Finished building local part of H at 06:16:03.
+ Elapsed time: 0 s.
+
+
+ Started building non-local part of H with 1326 distributed column(s) at 06:16:03.
+ [ 06:16:03 |   0% ] distributed column    1 / 1326.
+ [ 06:16:03 |   0% ] distributed column    3 / 1326, remaining: 0 s.
+ [ 06:16:03 |  10% ] distributed column  133 / 1326, remaining: 0 s.
+ [ 06:16:03 |  20% ] distributed column  266 / 1326, remaining: 0 s.
+ [ 06:16:03 |  30% ] distributed column  398 / 1326, remaining: 0 s.
+ [ 06:16:03 |  40% ] distributed column  531 / 1326, remaining: 0 s.
+ [ 06:16:03 |  50% ] distributed column  663 / 1326, remaining: 0 s.
+ [ 06:16:03 |  60% ] distributed column  796 / 1326, remaining: 0 s.
+ [ 06:16:03 |  70% ] distributed column  929 / 1326, remaining: 0 s.
+ [ 06:16:03 |  80% ] distributed column 1061 / 1326, remaining: 0 s.
+ [ 06:16:03 |  90% ] distributed column 1194 / 1326, remaining: 0 s.
+ [ 06:16:04 | 100% ] distributed column 1326 / 1326, remaining: 0 s.
+ Finished building non-local part of H at 06:16:04.
+ Elapsed time: 0 s.
+
+ Diagonalizing H.
+ Using diagonalization routine: PZHEEVX
+
+ BLACS processor grid: 4 x 4; BLOCKSIZE = 64 x 64
+ Number of idle processors: 0
+
+ Beginning ScaLAPACK diagonalization. Size: 7072
+ Done ScaLAPACK diagonalization
+ Done diagonalizing H.
+ Time elapsed: 13.414 s.
+
+ First 15 eigenvalues:
+    #     en (Ry)     en (eV)
+    1   -4.547603  -61.873283
+    2   -2.643441  -35.965851
+    3   -2.636292  -35.868582
+    4   -2.630992  -35.796469
+    5   -1.077320  -14.657688
+    6   -0.998646  -13.587275
+    7   -0.452520   -6.156844
+    8   -0.318381   -4.331794
+    9   -0.285014   -3.877810
+   10   -0.233682   -3.179406
+   11   -0.222512   -3.027435
+   12   -0.150635   -2.049499
+   13   -0.092895   -1.263903
+   14    0.096989    1.319601
+   15    0.116840    1.589685
+
+ Max. difference between input and output mean-field energies: 2.078E-13 Ry
+ at (ik, band, spin) = (12, 4, 1).
+
+ Writing wavefunctions to file WFN_pb.h5.
+ Done writing wavefunctions.
+ Time elapsed: .012 s.
+
+ Writing energies to file WFN_pb.h5.
+ Done writing energies and occupations.
+ Time elapsed: .001 s.
+
+================================================================================
+ 06:16:17   Dealing with k =  0.333333  0.000000  0.000000               13 / 36
+================================================================================
+
+ Constructing and diagonalizing Hamiltonian H of size 7094
+
+
+ Started building local part of H with 444 distributed column(s) at 06:16:17.
+ [ 06:16:17 |   0% ] distributed column   1 / 444.
+ [ 06:16:17 |   0% ] distributed column   3 / 444, remaining: 0 s.
+ [ 06:16:17 |  10% ] distributed column  45 / 444, remaining: 0 s.
+ [ 06:16:17 |  20% ] distributed column  89 / 444, remaining: 0 s.
+ [ 06:16:17 |  30% ] distributed column 134 / 444, remaining: 0 s.
+ [ 06:16:17 |  40% ] distributed column 178 / 444, remaining: 0 s.
+ [ 06:16:17 |  50% ] distributed column 222 / 444, remaining: 0 s.
+ [ 06:16:17 |  60% ] distributed column 267 / 444, remaining: 0 s.
+ [ 06:16:17 |  70% ] distributed column 311 / 444, remaining: 0 s.
+ [ 06:16:17 |  80% ] distributed column 356 / 444, remaining: 0 s.
+ [ 06:16:17 |  90% ] distributed column 400 / 444, remaining: 0 s.
+ [ 06:16:17 | 100% ] distributed column 444 / 444, remaining: 0 s.
+ Finished building local part of H at 06:16:17.
+ Elapsed time: 0 s.
+
+
+ Started building non-local part of H with 1332 distributed column(s) at 06:16:17.
+ [ 06:16:17 |   0% ] distributed column    1 / 1332.
+ [ 06:16:17 |   0% ] distributed column    3 / 1332, remaining: 0 s.
+ [ 06:16:17 |  10% ] distributed column  134 / 1332, remaining: 0 s.
+ [ 06:16:17 |  20% ] distributed column  267 / 1332, remaining: 0 s.
+ [ 06:16:17 |  30% ] distributed column  400 / 1332, remaining: 0 s.
+ [ 06:16:17 |  40% ] distributed column  533 / 1332, remaining: 0 s.
+ [ 06:16:17 |  50% ] distributed column  666 / 1332, remaining: 0 s.
+ [ 06:16:17 |  60% ] distributed column  800 / 1332, remaining: 0 s.
+ [ 06:16:17 |  70% ] distributed column  933 / 1332, remaining: 0 s.
+ [ 06:16:17 |  80% ] distributed column 1066 / 1332, remaining: 0 s.
+ [ 06:16:17 |  90% ] distributed column 1199 / 1332, remaining: 0 s.
+ [ 06:16:17 | 100% ] distributed column 1332 / 1332, remaining: 0 s.
+ Finished building non-local part of H at 06:16:17.
+ Elapsed time: 0 s.
+
+ Diagonalizing H.
+ Using diagonalization routine: PZHEEVX
+
+ BLACS processor grid: 4 x 4; BLOCKSIZE = 64 x 64
+ Number of idle processors: 0
+
+ Beginning ScaLAPACK diagonalization. Size: 7094
+ Done ScaLAPACK diagonalization
+ Done diagonalizing H.
+ Time elapsed: 15.704 s.
+
+ First 15 eigenvalues:
+    #     en (Ry)     en (eV)
+    1   -4.546221  -61.854483
+    2   -2.649728  -36.051379
+    3   -2.640728  -35.928936
+    4   -2.634210  -35.840246
+    5   -1.010597  -13.749872
+    6   -0.971783  -13.221780
+    7   -0.455078   -6.191656
+    8   -0.377401   -5.134805
+    9   -0.357284   -4.861093
+   10   -0.280631   -3.818174
+   11   -0.190232   -2.588236
+   12   -0.172238   -2.343415
+   13   -0.142433   -1.937901
+   14    0.090237    1.227740
+   15    0.099581    1.354875
+
+ Max. difference between input and output mean-field energies: 5.549E-13 Ry
+ at (ik, band, spin) = (13, 60, 1).
+
+ Writing wavefunctions to file WFN_pb.h5.
+ Done writing wavefunctions.
+ Time elapsed: .012 s.
+
+ Writing energies to file WFN_pb.h5.
+ Done writing energies and occupations.
+ Time elapsed: .001 s.
+
+================================================================================
+ 06:16:33   Dealing with k =  0.333333  0.166667  0.000000               14 / 36
+================================================================================
+
+ Constructing and diagonalizing Hamiltonian H of size 7082
+
+
+ Started building local part of H with 443 distributed column(s) at 06:16:33.
+ [ 06:16:33 |   0% ] distributed column   1 / 443.
+ [ 06:16:33 |   0% ] distributed column   3 / 443, remaining: 0 s.
+ [ 06:16:33 |  10% ] distributed column  45 / 443, remaining: 0 s.
+ [ 06:16:33 |  20% ] distributed column  89 / 443, remaining: 0 s.
+ [ 06:16:33 |  30% ] distributed column 133 / 443, remaining: 0 s.
+ [ 06:16:33 |  40% ] distributed column 178 / 443, remaining: 0 s.
+ [ 06:16:33 |  50% ] distributed column 222 / 443, remaining: 0 s.
+ [ 06:16:33 |  60% ] distributed column 266 / 443, remaining: 0 s.
+ [ 06:16:33 |  70% ] distributed column 311 / 443, remaining: 0 s.
+ [ 06:16:33 |  80% ] distributed column 355 / 443, remaining: 0 s.
+ [ 06:16:33 |  90% ] distributed column 399 / 443, remaining: 0 s.
+ [ 06:16:33 | 100% ] distributed column 443 / 443, remaining: 0 s.
+ Finished building local part of H at 06:16:33.
+ Elapsed time: 0 s.
+
+
+ Started building non-local part of H with 1329 distributed column(s) at 06:16:33.
+ [ 06:16:33 |   0% ] distributed column    1 / 1329.
+ [ 06:16:33 |   0% ] distributed column    3 / 1329, remaining: 0 s.
+ [ 06:16:33 |  10% ] distributed column  133 / 1329, remaining: 0 s.
+ [ 06:16:33 |  20% ] distributed column  266 / 1329, remaining: 0 s.
+ [ 06:16:33 |  30% ] distributed column  399 / 1329, remaining: 0 s.
+ [ 06:16:33 |  40% ] distributed column  532 / 1329, remaining: 0 s.
+ [ 06:16:33 |  50% ] distributed column  665 / 1329, remaining: 0 s.
+ [ 06:16:33 |  60% ] distributed column  798 / 1329, remaining: 0 s.
+ [ 06:16:33 |  70% ] distributed column  931 / 1329, remaining: 0 s.
+ [ 06:16:33 |  80% ] distributed column 1064 / 1329, remaining: 0 s.
+ [ 06:16:33 |  90% ] distributed column 1197 / 1329, remaining: 0 s.
+ Finished building non-local part of H at 06:16:33.
+ Elapsed time: 0 s.
+
+ Diagonalizing H.
+ Using diagonalization routine: PZHEEVX
+
+ BLACS processor grid: 4 x 4; BLOCKSIZE = 64 x 64
+ Number of idle processors: 0
+
+ Beginning ScaLAPACK diagonalization. Size: 7082
+ Done ScaLAPACK diagonalization
+ Done diagonalizing H.
+ Time elapsed: 14.784 s.
+
+ First 15 eigenvalues:
+    #     en (Ry)     en (eV)
+    1   -4.545496  -61.844622
+    2   -2.653026  -36.096259
+    3   -2.639332  -35.909944
+    4   -2.639108  -35.906897
+    5   -0.971147  -13.213122
+    6   -0.954935  -12.992549
+    7   -0.460108   -6.260088
+    8   -0.429417   -5.842510
+    9   -0.352053   -4.789927
+   10   -0.306315   -4.167631
+   11   -0.244275   -3.323536
+   12   -0.196761   -2.677071
+   13   -0.108265   -1.473023
+   14    0.090059    1.225315
+   15    0.132287    1.799850
+
+ Max. difference between input and output mean-field energies: 2.136E-13 Ry
+ at (ik, band, spin) = (14, 60, 1).
+
+ Writing wavefunctions to file WFN_pb.h5.
+ Done writing wavefunctions.
+ Time elapsed: .012 s.
+
+ Writing energies to file WFN_pb.h5.
+ Done writing energies and occupations.
+ Time elapsed: .001 s.
+
+================================================================================
+ 06:16:48   Dealing with k =  0.333333  0.333333  0.000000               15 / 36
+================================================================================
+
+ Constructing and diagonalizing Hamiltonian H of size 7101
+
+
+ Started building local part of H with 444 distributed column(s) at 06:16:48.
+ [ 06:16:48 |   0% ] distributed column   1 / 444.
+ [ 06:16:48 |   0% ] distributed column   3 / 444, remaining: 0 s.
+ [ 06:16:48 |  10% ] distributed column  45 / 444, remaining: 0 s.
+ [ 06:16:48 |  20% ] distributed column  89 / 444, remaining: 0 s.
+ [ 06:16:48 |  30% ] distributed column 134 / 444, remaining: 0 s.
+ [ 06:16:48 |  40% ] distributed column 178 / 444, remaining: 0 s.
+ [ 06:16:48 |  50% ] distributed column 222 / 444, remaining: 0 s.
+ [ 06:16:48 |  60% ] distributed column 267 / 444, remaining: 0 s.
+ [ 06:16:48 |  70% ] distributed column 311 / 444, remaining: 0 s.
+ [ 06:16:48 |  80% ] distributed column 356 / 444, remaining: 0 s.
+ [ 06:16:48 |  90% ] distributed column 400 / 444, remaining: 0 s.
+ [ 06:16:48 | 100% ] distributed column 444 / 444, remaining: 0 s.
+ Finished building local part of H at 06:16:48.
+ Elapsed time: 0 s.
+
+
+ Started building non-local part of H with 1332 distributed column(s) at 06:16:48.
+ [ 06:16:48 |   0% ] distributed column    1 / 1332.
+ [ 06:16:48 |   0% ] distributed column    3 / 1332, remaining: 0 s.
+ [ 06:16:48 |  10% ] distributed column  134 / 1332, remaining: 0 s.
+ [ 06:16:48 |  20% ] distributed column  267 / 1332, remaining: 0 s.
+ [ 06:16:48 |  30% ] distributed column  400 / 1332, remaining: 0 s.
+ [ 06:16:48 |  40% ] distributed column  533 / 1332, remaining: 0 s.
+ [ 06:16:48 |  50% ] distributed column  666 / 1332, remaining: 0 s.
+ [ 06:16:48 |  60% ] distributed column  800 / 1332, remaining: 0 s.
+ [ 06:16:48 |  70% ] distributed column  933 / 1332, remaining: 0 s.
+ [ 06:16:48 |  80% ] distributed column 1066 / 1332, remaining: 0 s.
+ [ 06:16:48 |  90% ] distributed column 1199 / 1332, remaining: 0 s.
+ [ 06:16:48 | 100% ] distributed column 1332 / 1332, remaining: 0 s.
+ Finished building non-local part of H at 06:16:48.
+ Elapsed time: 0 s.
+
+ Diagonalizing H.
+ Using diagonalization routine: PZHEEVX
+
+ BLACS processor grid: 4 x 4; BLOCKSIZE = 64 x 64
+ Number of idle processors: 0
+
+ Beginning ScaLAPACK diagonalization. Size: 7101
+ Done ScaLAPACK diagonalization
+ Done diagonalizing H.
+ Time elapsed: 17.369 s.
+
+ First 15 eigenvalues:
+    #     en (Ry)     en (eV)
+    1   -4.545192  -61.840478
+    2   -2.649770  -36.051962
+    3   -2.646641  -36.009378
+    4   -2.638729  -35.901738
+    5   -0.950231  -12.928546
+    6   -0.944552  -12.851289
+    7   -0.467439   -6.359831
+    8   -0.407406   -5.543047
+    9   -0.369129   -5.022259
+   10   -0.332117   -4.518687
+   11   -0.281863   -3.834939
+   12   -0.229375   -3.120802
+   13   -0.073117   -0.994801
+   14    0.049882    0.678676
+   15    0.152977    2.081364
+
+ Max. difference between input and output mean-field energies: 9.948E-14 Ry
+ at (ik, band, spin) = (15, 3, 1).
+
+ Writing wavefunctions to file WFN_pb.h5.
+ Done writing wavefunctions.
+ Time elapsed: .013 s.
+
+ Writing energies to file WFN_pb.h5.
+ Done writing energies and occupations.
+ Time elapsed: .001 s.
+
+================================================================================
+ 06:17:06   Dealing with k =  0.333333  0.500000  0.000000               16 / 36
+================================================================================
+
+ Constructing and diagonalizing Hamiltonian H of size 7082
+
+
+ Started building local part of H with 443 distributed column(s) at 06:17:06.
+ [ 06:17:06 |   0% ] distributed column   1 / 443.
+ [ 06:17:06 |   0% ] distributed column   3 / 443, remaining: 0 s.
+ [ 06:17:06 |  10% ] distributed column  45 / 443, remaining: 0 s.
+ [ 06:17:06 |  20% ] distributed column  89 / 443, remaining: 0 s.
+ [ 06:17:06 |  30% ] distributed column 133 / 443, remaining: 0 s.
+ [ 06:17:06 |  40% ] distributed column 178 / 443, remaining: 0 s.
+ [ 06:17:06 |  50% ] distributed column 222 / 443, remaining: 0 s.
+ [ 06:17:06 |  60% ] distributed column 266 / 443, remaining: 0 s.
+ [ 06:17:06 |  70% ] distributed column 311 / 443, remaining: 0 s.
+ [ 06:17:06 |  80% ] distributed column 355 / 443, remaining: 0 s.
+ [ 06:17:06 |  90% ] distributed column 399 / 443, remaining: 0 s.
+ [ 06:17:06 | 100% ] distributed column 443 / 443, remaining: 0 s.
+ Finished building local part of H at 06:17:06.
+ Elapsed time: 0 s.
+
+
+ Started building non-local part of H with 1329 distributed column(s) at 06:17:06.
+ [ 06:17:06 |   0% ] distributed column    1 / 1329.
+ [ 06:17:06 |   0% ] distributed column    3 / 1329, remaining: 0 s.
+ [ 06:17:06 |  10% ] distributed column  133 / 1329, remaining: 0 s.
+ [ 06:17:06 |  20% ] distributed column  266 / 1329, remaining: 0 s.
+ [ 06:17:06 |  30% ] distributed column  399 / 1329, remaining: 0 s.
+ [ 06:17:06 |  40% ] distributed column  532 / 1329, remaining: 0 s.
+ [ 06:17:06 |  50% ] distributed column  665 / 1329, remaining: 0 s.
+ [ 06:17:06 |  60% ] distributed column  798 / 1329, remaining: 0 s.
+ [ 06:17:06 |  70% ] distributed column  931 / 1329, remaining: 0 s.
+ [ 06:17:06 |  80% ] distributed column 1064 / 1329, remaining: 0 s.
+ [ 06:17:06 |  90% ] distributed column 1197 / 1329, remaining: 0 s.
+ Finished building non-local part of H at 06:17:06.
+ Elapsed time: 0 s.
+
+ Diagonalizing H.
+ Using diagonalization routine: PZHEEVX
+
+ BLACS processor grid: 4 x 4; BLOCKSIZE = 64 x 64
+ Number of idle processors: 0
+
+ Beginning ScaLAPACK diagonalization. Size: 7082
+ Done ScaLAPACK diagonalization
+ Done diagonalizing H.
+ Time elapsed: 15.085 s.
+
+ First 15 eigenvalues:
+    #     en (Ry)     en (eV)
+    1   -4.545496  -61.844622
+    2   -2.653026  -36.096259
+    3   -2.639332  -35.909944
+    4   -2.639108  -35.906897
+    5   -0.971147  -13.213122
+    6   -0.954935  -12.992549
+    7   -0.460108   -6.260088
+    8   -0.429417   -5.842510
+    9   -0.352053   -4.789927
+   10   -0.306315   -4.167631
+   11   -0.244275   -3.323536
+   12   -0.196761   -2.677071
+   13   -0.108265   -1.473023
+   14    0.090059    1.225315
+   15    0.132287    1.799850
+
+ Max. difference between input and output mean-field energies: 2.274E-13 Ry
+ at (ik, band, spin) = (16, 60, 1).
+
+ Writing wavefunctions to file WFN_pb.h5.
+ Done writing wavefunctions.
+ Time elapsed: .013 s.
+
+ Writing energies to file WFN_pb.h5.
+ Done writing energies and occupations.
+ Time elapsed: .001 s.
+
+================================================================================
+ 06:17:21   Dealing with k =  0.333333  0.666667  0.000000               17 / 36
+================================================================================
+
+ Constructing and diagonalizing Hamiltonian H of size 7094
+
+
+ Started building local part of H with 444 distributed column(s) at 06:17:21.
+ [ 06:17:21 |   0% ] distributed column   1 / 444.
+ [ 06:17:21 |   0% ] distributed column   3 / 444, remaining: 0 s.
+ [ 06:17:21 |  10% ] distributed column  45 / 444, remaining: 0 s.
+ [ 06:17:21 |  20% ] distributed column  89 / 444, remaining: 0 s.
+ [ 06:17:21 |  30% ] distributed column 134 / 444, remaining: 0 s.
+ [ 06:17:21 |  40% ] distributed column 178 / 444, remaining: 0 s.
+ [ 06:17:21 |  50% ] distributed column 222 / 444, remaining: 0 s.
+ [ 06:17:21 |  60% ] distributed column 267 / 444, remaining: 0 s.
+ [ 06:17:21 |  70% ] distributed column 311 / 444, remaining: 0 s.
+ [ 06:17:21 |  80% ] distributed column 356 / 444, remaining: 0 s.
+ [ 06:17:21 |  90% ] distributed column 400 / 444, remaining: 0 s.
+ [ 06:17:21 | 100% ] distributed column 444 / 444, remaining: 0 s.
+ Finished building local part of H at 06:17:21.
+ Elapsed time: 0 s.
+
+
+ Started building non-local part of H with 1332 distributed column(s) at 06:17:21.
+ [ 06:17:21 |   0% ] distributed column    1 / 1332.
+ [ 06:17:21 |   0% ] distributed column    3 / 1332, remaining: 0 s.
+ [ 06:17:21 |  10% ] distributed column  134 / 1332, remaining: 0 s.
+ [ 06:17:21 |  20% ] distributed column  267 / 1332, remaining: 0 s.
+ [ 06:17:21 |  30% ] distributed column  400 / 1332, remaining: 0 s.
+ [ 06:17:21 |  40% ] distributed column  533 / 1332, remaining: 0 s.
+ [ 06:17:21 |  50% ] distributed column  666 / 1332, remaining: 0 s.
+ [ 06:17:21 |  60% ] distributed column  800 / 1332, remaining: 0 s.
+ [ 06:17:21 |  70% ] distributed column  933 / 1332, remaining: 0 s.
+ [ 06:17:21 |  80% ] distributed column 1066 / 1332, remaining: 0 s.
+ [ 06:17:21 |  90% ] distributed column 1199 / 1332, remaining: 0 s.
+ [ 06:17:21 | 100% ] distributed column 1332 / 1332, remaining: 0 s.
+ Finished building non-local part of H at 06:17:21.
+ Elapsed time: 0 s.
+
+ Diagonalizing H.
+ Using diagonalization routine: PZHEEVX
+
+ BLACS processor grid: 4 x 4; BLOCKSIZE = 64 x 64
+ Number of idle processors: 0
+
+ Beginning ScaLAPACK diagonalization. Size: 7094
+ Done ScaLAPACK diagonalization
+ Done diagonalizing H.
+ Time elapsed: 15.550 s.
+
+ First 15 eigenvalues:
+    #     en (Ry)     en (eV)
+    1   -4.546221  -61.854483
+    2   -2.649728  -36.051379
+    3   -2.640728  -35.928936
+    4   -2.634210  -35.840246
+    5   -1.010597  -13.749872
+    6   -0.971783  -13.221780
+    7   -0.455078   -6.191656
+    8   -0.377401   -5.134805
+    9   -0.357284   -4.861093
+   10   -0.280631   -3.818174
+   11   -0.190232   -2.588236
+   12   -0.172238   -2.343415
+   13   -0.142433   -1.937901
+   14    0.090237    1.227740
+   15    0.099581    1.354875
+
+ Max. difference between input and output mean-field energies: 2.097E-12 Ry
+ at (ik, band, spin) = (17, 60, 1).
+
+ Writing wavefunctions to file WFN_pb.h5.
+ Done writing wavefunctions.
+ Time elapsed: .012 s.
+
+ Writing energies to file WFN_pb.h5.
+ Done writing energies and occupations.
+ Time elapsed: .001 s.
+
+================================================================================
+ 06:17:37   Dealing with k =  0.333333  0.833333  0.000000               18 / 36
+================================================================================
+
+ Constructing and diagonalizing Hamiltonian H of size 7075
+
+
+ Started building local part of H with 443 distributed column(s) at 06:17:37.
+ [ 06:17:37 |   0% ] distributed column   1 / 443.
+ [ 06:17:37 |   0% ] distributed column   3 / 443, remaining: 0 s.
+ [ 06:17:37 |  10% ] distributed column  45 / 443, remaining: 0 s.
+ [ 06:17:37 |  20% ] distributed column  89 / 443, remaining: 0 s.
+ [ 06:17:37 |  30% ] distributed column 133 / 443, remaining: 0 s.
+ [ 06:17:37 |  40% ] distributed column 178 / 443, remaining: 0 s.
+ [ 06:17:37 |  50% ] distributed column 222 / 443, remaining: 0 s.
+ [ 06:17:37 |  60% ] distributed column 266 / 443, remaining: 0 s.
+ [ 06:17:37 |  70% ] distributed column 311 / 443, remaining: 0 s.
+ [ 06:17:37 |  80% ] distributed column 355 / 443, remaining: 0 s.
+ [ 06:17:37 |  90% ] distributed column 399 / 443, remaining: 0 s.
+ [ 06:17:37 | 100% ] distributed column 443 / 443, remaining: 0 s.
+ Finished building local part of H at 06:17:37.
+ Elapsed time: 0 s.
+
+
+ Started building non-local part of H with 1329 distributed column(s) at 06:17:37.
+ [ 06:17:37 |   0% ] distributed column    1 / 1329.
+ [ 06:17:37 |   0% ] distributed column    3 / 1329, remaining: 0 s.
+ [ 06:17:37 |  10% ] distributed column  133 / 1329, remaining: 0 s.
+ [ 06:17:37 |  20% ] distributed column  266 / 1329, remaining: 0 s.
+ [ 06:17:37 |  30% ] distributed column  399 / 1329, remaining: 0 s.
+ [ 06:17:37 |  40% ] distributed column  532 / 1329, remaining: 0 s.
+ [ 06:17:37 |  50% ] distributed column  665 / 1329, remaining: 0 s.
+ [ 06:17:37 |  60% ] distributed column  798 / 1329, remaining: 0 s.
+ [ 06:17:37 |  70% ] distributed column  931 / 1329, remaining: 0 s.
+ [ 06:17:37 |  80% ] distributed column 1064 / 1329, remaining: 0 s.
+ [ 06:17:37 |  90% ] distributed column 1197 / 1329, remaining: 0 s.
+ Finished building non-local part of H at 06:17:37.
+ Elapsed time: 0 s.
+
+ Diagonalizing H.
+ Using diagonalization routine: PZHEEVX
+
+ BLACS processor grid: 4 x 4; BLOCKSIZE = 64 x 64
+ Number of idle processors: 0
+
+ Beginning ScaLAPACK diagonalization. Size: 7075
+ Done ScaLAPACK diagonalization
+ Done diagonalizing H.
+ Time elapsed: 14.297 s.
+
+ First 15 eigenvalues:
+    #     en (Ry)     en (eV)
+    1   -4.546535  -61.858757
+    2   -2.645175  -35.989440
+    3   -2.641351  -35.937416
+    4   -2.634615  -35.845763
+    5   -1.028983  -14.000021
+    6   -0.978760  -13.316704
+    7   -0.432278   -5.881435
+    8   -0.351576   -4.783431
+    9   -0.340413   -4.631555
+   10   -0.304812   -4.147180
+   11   -0.215989   -2.938686
+   12   -0.148029   -2.014040
+   13   -0.129471   -1.761544
+   14    0.070439    0.958373
+   15    0.109433    1.488914
+
+ Max. difference between input and output mean-field energies: 2.314E-13 Ry
+ at (ik, band, spin) = (18, 4, 1).
+
+ Writing wavefunctions to file WFN_pb.h5.
+ Done writing wavefunctions.
+ Time elapsed: .012 s.
+
+ Writing energies to file WFN_pb.h5.
+ Done writing energies and occupations.
+ Time elapsed: .001 s.
+
+================================================================================
+ 06:17:51   Dealing with k =  0.500000 -0.000000  0.000000               19 / 36
+================================================================================
+
+ Constructing and diagonalizing Hamiltonian H of size 7110
+
+
+ Started building local part of H with 445 distributed column(s) at 06:17:51.
+ [ 06:17:51 |   0% ] distributed column   1 / 445.
+ [ 06:17:51 |   0% ] distributed column   3 / 445, remaining: 0 s.
+ [ 06:17:51 |  10% ] distributed column  45 / 445, remaining: 0 s.
+ [ 06:17:51 |  20% ] distributed column  89 / 445, remaining: 0 s.
+ [ 06:17:51 |  30% ] distributed column 134 / 445, remaining: 0 s.
+ [ 06:17:51 |  40% ] distributed column 178 / 445, remaining: 0 s.
+ [ 06:17:51 |  50% ] distributed column 223 / 445, remaining: 0 s.
+ [ 06:17:51 |  60% ] distributed column 267 / 445, remaining: 0 s.
+ [ 06:17:51 |  70% ] distributed column 312 / 445, remaining: 0 s.
+ [ 06:17:51 |  80% ] distributed column 356 / 445, remaining: 0 s.
+ [ 06:17:51 |  90% ] distributed column 401 / 445, remaining: 0 s.
+ [ 06:17:51 | 100% ] distributed column 445 / 445, remaining: 0 s.
+ Finished building local part of H at 06:17:51.
+ Elapsed time: 0 s.
+
+
+ Started building non-local part of H with 1335 distributed column(s) at 06:17:51.
+ [ 06:17:52 |   0% ] distributed column    1 / 1335.
+ [ 06:17:52 |   0% ] distributed column    3 / 1335, remaining: 0 s.
+ [ 06:17:52 |  10% ] distributed column  134 / 1335, remaining: 0 s.
+ [ 06:17:52 |  20% ] distributed column  267 / 1335, remaining: 0 s.
+ [ 06:17:52 |  30% ] distributed column  401 / 1335, remaining: 0 s.
+ [ 06:17:52 |  40% ] distributed column  534 / 1335, remaining: 0 s.
+ [ 06:17:52 |  50% ] distributed column  668 / 1335, remaining: 0 s.
+ [ 06:17:52 |  60% ] distributed column  801 / 1335, remaining: 0 s.
+ [ 06:17:52 |  70% ] distributed column  935 / 1335, remaining: 0 s.
+ [ 06:17:52 |  80% ] distributed column 1068 / 1335, remaining: 0 s.
+ [ 06:17:52 |  90% ] distributed column 1202 / 1335, remaining: 0 s.
+ [ 06:17:52 | 100% ] distributed column 1335 / 1335, remaining: 0 s.
+ Finished building non-local part of H at 06:17:52.
+ Elapsed time: 0 s.
+
+ Diagonalizing H.
+ Using diagonalization routine: PZHEEVX
+
+ BLACS processor grid: 4 x 4; BLOCKSIZE = 64 x 64
+ Number of idle processors: 0
+
+ Beginning ScaLAPACK diagonalization. Size: 7110
+ Done ScaLAPACK diagonalization
+ Done diagonalizing H.
+ Time elapsed: 15.633 s.
+
+ First 15 eigenvalues:
+    #     en (Ry)     en (eV)
+    1   -4.545559  -61.845482
+    2   -2.656437  -36.142659
+    3   -2.639477  -35.911908
+    4   -2.635648  -35.859813
+    5   -0.969637  -13.192580
+    6   -0.956119  -13.008664
+    7   -0.493984   -6.720992
+    8   -0.421736   -5.738007
+    9   -0.369440   -5.026492
+   10   -0.303832   -4.133843
+   11   -0.208592   -2.838044
+   12   -0.143523   -1.952725
+   13   -0.117658   -1.600819
+   14    0.092093    1.252983
+   15    0.129484    1.761718
+
+ Max. difference between input and output mean-field energies: 6.364E-13 Ry
+ at (ik, band, spin) = (19, 60, 1).
+
+ Writing wavefunctions to file WFN_pb.h5.
+ Done writing wavefunctions.
+ Time elapsed: .875 s.
+
+ Writing energies to file WFN_pb.h5.
+ Done writing energies and occupations.
+ Time elapsed: .001 s.
+
+================================================================================
+ 06:18:08   Dealing with k =  0.500000  0.166667  0.000000               20 / 36
+================================================================================
+
+ Constructing and diagonalizing Hamiltonian H of size 7082
+
+
+ Started building local part of H with 443 distributed column(s) at 06:18:08.
+ [ 06:18:08 |   0% ] distributed column   1 / 443.
+ [ 06:18:08 |   0% ] distributed column   3 / 443, remaining: 0 s.
+ [ 06:18:08 |  10% ] distributed column  45 / 443, remaining: 0 s.
+ [ 06:18:08 |  20% ] distributed column  89 / 443, remaining: 0 s.
+ [ 06:18:08 |  30% ] distributed column 133 / 443, remaining: 0 s.
+ [ 06:18:08 |  40% ] distributed column 178 / 443, remaining: 0 s.
+ [ 06:18:08 |  50% ] distributed column 222 / 443, remaining: 0 s.
+ [ 06:18:08 |  60% ] distributed column 266 / 443, remaining: 0 s.
+ [ 06:18:08 |  70% ] distributed column 311 / 443, remaining: 0 s.
+ [ 06:18:08 |  80% ] distributed column 355 / 443, remaining: 0 s.
+ [ 06:18:08 |  90% ] distributed column 399 / 443, remaining: 0 s.
+ [ 06:18:08 | 100% ] distributed column 443 / 443, remaining: 0 s.
+ Finished building local part of H at 06:18:08.
+ Elapsed time: 0 s.
+
+
+ Started building non-local part of H with 1329 distributed column(s) at 06:18:08.
+ [ 06:18:08 |   0% ] distributed column    1 / 1329.
+ [ 06:18:08 |   0% ] distributed column    3 / 1329, remaining: 0 s.
+ [ 06:18:08 |  10% ] distributed column  133 / 1329, remaining: 0 s.
+ [ 06:18:08 |  20% ] distributed column  266 / 1329, remaining: 0 s.
+ [ 06:18:08 |  30% ] distributed column  399 / 1329, remaining: 0 s.
+ [ 06:18:08 |  40% ] distributed column  532 / 1329, remaining: 0 s.
+ [ 06:18:08 |  50% ] distributed column  665 / 1329, remaining: 0 s.
+ [ 06:18:08 |  60% ] distributed column  798 / 1329, remaining: 0 s.
+ [ 06:18:08 |  70% ] distributed column  931 / 1329, remaining: 0 s.
+ [ 06:18:08 |  80% ] distributed column 1064 / 1329, remaining: 0 s.
+ [ 06:18:08 |  90% ] distributed column 1197 / 1329, remaining: 0 s.
+ Finished building non-local part of H at 06:18:08.
+ Elapsed time: 0 s.
+
+ Diagonalizing H.
+ Using diagonalization routine: PZHEEVX
+
+ BLACS processor grid: 4 x 4; BLOCKSIZE = 64 x 64
+ Number of idle processors: 0
+
+ Beginning ScaLAPACK diagonalization. Size: 7082
+ Done ScaLAPACK diagonalization
+ Done diagonalizing H.
+ Time elapsed: 14.954 s.
+
+ First 15 eigenvalues:
+    #     en (Ry)     en (eV)
+    1   -4.545496  -61.844622
+    2   -2.653026  -36.096259
+    3   -2.639332  -35.909944
+    4   -2.639108  -35.906897
+    5   -0.971147  -13.213122
+    6   -0.954935  -12.992549
+    7   -0.460108   -6.260088
+    8   -0.429417   -5.842510
+    9   -0.352053   -4.789927
+   10   -0.306315   -4.167631
+   11   -0.244275   -3.323536
+   12   -0.196761   -2.677071
+   13   -0.108265   -1.473023
+   14    0.090059    1.225315
+   15    0.132287    1.799850
+
+ Max. difference between input and output mean-field energies: 4.599E-13 Ry
+ at (ik, band, spin) = (20, 60, 1).
+
+ Writing wavefunctions to file WFN_pb.h5.
+ Done writing wavefunctions.
+ Time elapsed: .012 s.
+
+ Writing energies to file WFN_pb.h5.
+ Done writing energies and occupations.
+ Time elapsed: .001 s.
+
+================================================================================
+ 06:18:23   Dealing with k =  0.500000  0.333333  0.000000               21 / 36
+================================================================================
+
+ Constructing and diagonalizing Hamiltonian H of size 7082
+
+
+ Started building local part of H with 443 distributed column(s) at 06:18:23.
+ [ 06:18:23 |   0% ] distributed column   1 / 443.
+ [ 06:18:23 |   0% ] distributed column   3 / 443, remaining: 0 s.
+ [ 06:18:23 |  10% ] distributed column  45 / 443, remaining: 0 s.
+ [ 06:18:23 |  20% ] distributed column  89 / 443, remaining: 0 s.
+ [ 06:18:23 |  30% ] distributed column 133 / 443, remaining: 0 s.
+ [ 06:18:23 |  40% ] distributed column 178 / 443, remaining: 0 s.
+ [ 06:18:23 |  50% ] distributed column 222 / 443, remaining: 0 s.
+ [ 06:18:23 |  60% ] distributed column 266 / 443, remaining: 0 s.
+ [ 06:18:23 |  70% ] distributed column 311 / 443, remaining: 0 s.
+ [ 06:18:23 |  80% ] distributed column 355 / 443, remaining: 0 s.
+ [ 06:18:23 |  90% ] distributed column 399 / 443, remaining: 0 s.
+ [ 06:18:23 | 100% ] distributed column 443 / 443, remaining: 0 s.
+ Finished building local part of H at 06:18:23.
+ Elapsed time: 0 s.
+
+
+ Started building non-local part of H with 1329 distributed column(s) at 06:18:23.
+ [ 06:18:24 |   0% ] distributed column    1 / 1329.
+ [ 06:18:24 |   0% ] distributed column    3 / 1329, remaining: 0 s.
+ [ 06:18:24 |  10% ] distributed column  133 / 1329, remaining: 0 s.
+ [ 06:18:24 |  20% ] distributed column  266 / 1329, remaining: 0 s.
+ [ 06:18:24 |  30% ] distributed column  399 / 1329, remaining: 0 s.
+ [ 06:18:24 |  40% ] distributed column  532 / 1329, remaining: 0 s.
+ [ 06:18:24 |  50% ] distributed column  665 / 1329, remaining: 0 s.
+ [ 06:18:24 |  60% ] distributed column  798 / 1329, remaining: 0 s.
+ [ 06:18:24 |  70% ] distributed column  931 / 1329, remaining: 0 s.
+ [ 06:18:24 |  80% ] distributed column 1064 / 1329, remaining: 0 s.
+ [ 06:18:24 |  90% ] distributed column 1197 / 1329, remaining: 0 s.
+ Finished building non-local part of H at 06:18:24.
+ Elapsed time: 0 s.
+
+ Diagonalizing H.
+ Using diagonalization routine: PZHEEVX
+
+ BLACS processor grid: 4 x 4; BLOCKSIZE = 64 x 64
+ Number of idle processors: 0
+
+ Beginning ScaLAPACK diagonalization. Size: 7082
+ Done ScaLAPACK diagonalization
+ Done diagonalizing H.
+ Time elapsed: 14.277 s.
+
+ First 15 eigenvalues:
+    #     en (Ry)     en (eV)
+    1   -4.545496  -61.844622
+    2   -2.653026  -36.096259
+    3   -2.639332  -35.909944
+    4   -2.639108  -35.906897
+    5   -0.971147  -13.213122
+    6   -0.954935  -12.992549
+    7   -0.460108   -6.260088
+    8   -0.429417   -5.842510
+    9   -0.352053   -4.789927
+   10   -0.306315   -4.167631
+   11   -0.244275   -3.323536
+   12   -0.196761   -2.677071
+   13   -0.108265   -1.473023
+   14    0.090059    1.225315
+   15    0.132287    1.799850
+
+ Max. difference between input and output mean-field energies: 2.669E-13 Ry
+ at (ik, band, spin) = (21, 60, 1).
+
+ Writing wavefunctions to file WFN_pb.h5.
+ Done writing wavefunctions.
+ Time elapsed: .011 s.
+
+ Writing energies to file WFN_pb.h5.
+ Done writing energies and occupations.
+ Time elapsed: .001 s.
+
+================================================================================
+ 06:18:38   Dealing with k =  0.500000  0.500000  0.000000               22 / 36
+================================================================================
+
+ Constructing and diagonalizing Hamiltonian H of size 7110
+
+
+ Started building local part of H with 445 distributed column(s) at 06:18:38.
+ [ 06:18:38 |   0% ] distributed column   1 / 445.
+ [ 06:18:38 |   0% ] distributed column   3 / 445, remaining: 0 s.
+ [ 06:18:38 |  10% ] distributed column  45 / 445, remaining: 0 s.
+ [ 06:18:38 |  20% ] distributed column  89 / 445, remaining: 0 s.
+ [ 06:18:38 |  30% ] distributed column 134 / 445, remaining: 0 s.
+ [ 06:18:38 |  40% ] distributed column 178 / 445, remaining: 0 s.
+ [ 06:18:38 |  50% ] distributed column 223 / 445, remaining: 0 s.
+ [ 06:18:38 |  60% ] distributed column 267 / 445, remaining: 0 s.
+ [ 06:18:38 |  70% ] distributed column 312 / 445, remaining: 0 s.
+ [ 06:18:38 |  80% ] distributed column 356 / 445, remaining: 0 s.
+ [ 06:18:38 |  90% ] distributed column 401 / 445, remaining: 0 s.
+ [ 06:18:38 | 100% ] distributed column 445 / 445, remaining: 0 s.
+ Finished building local part of H at 06:18:38.
+ Elapsed time: 0 s.
+
+
+ Started building non-local part of H with 1335 distributed column(s) at 06:18:38.
+ [ 06:18:38 |   0% ] distributed column    1 / 1335.
+ [ 06:18:38 |   0% ] distributed column    3 / 1335, remaining: 0 s.
+ [ 06:18:38 |  10% ] distributed column  134 / 1335, remaining: 0 s.
+ [ 06:18:38 |  20% ] distributed column  267 / 1335, remaining: 0 s.
+ [ 06:18:38 |  30% ] distributed column  401 / 1335, remaining: 0 s.
+ [ 06:18:38 |  40% ] distributed column  534 / 1335, remaining: 0 s.
+ [ 06:18:38 |  50% ] distributed column  668 / 1335, remaining: 0 s.
+ [ 06:18:38 |  60% ] distributed column  801 / 1335, remaining: 0 s.
+ [ 06:18:38 |  70% ] distributed column  935 / 1335, remaining: 0 s.
+ [ 06:18:38 |  80% ] distributed column 1068 / 1335, remaining: 0 s.
+ [ 06:18:38 |  90% ] distributed column 1202 / 1335, remaining: 0 s.
+ [ 06:18:38 | 100% ] distributed column 1335 / 1335, remaining: 0 s.
+ Finished building non-local part of H at 06:18:38.
+ Elapsed time: 0 s.
+
+ Diagonalizing H.
+ Using diagonalization routine: PZHEEVX
+
+ BLACS processor grid: 4 x 4; BLOCKSIZE = 64 x 64
+ Number of idle processors: 0
+
+ Beginning ScaLAPACK diagonalization. Size: 7110
+ Done ScaLAPACK diagonalization
+ Done diagonalizing H.
+ Time elapsed: 17.299 s.
+
+ First 15 eigenvalues:
+    #     en (Ry)     en (eV)
+    1   -4.545559  -61.845482
+    2   -2.656437  -36.142659
+    3   -2.639477  -35.911908
+    4   -2.635648  -35.859813
+    5   -0.969637  -13.192580
+    6   -0.956119  -13.008664
+    7   -0.493984   -6.720992
+    8   -0.421736   -5.738007
+    9   -0.369440   -5.026492
+   10   -0.303832   -4.133843
+   11   -0.208592   -2.838044
+   12   -0.143523   -1.952725
+   13   -0.117658   -1.600819
+   14    0.092093    1.252983
+   15    0.129484    1.761718
+
+ Max. difference between input and output mean-field energies: 9.082E-13 Ry
+ at (ik, band, spin) = (22, 60, 1).
+
+ Writing wavefunctions to file WFN_pb.h5.
+ Done writing wavefunctions.
+ Time elapsed: .012 s.
+
+ Writing energies to file WFN_pb.h5.
+ Done writing energies and occupations.
+ Time elapsed: .001 s.
+
+================================================================================
+ 06:18:56   Dealing with k =  0.500000  0.666667  0.000000               23 / 36
+================================================================================
+
+ Constructing and diagonalizing Hamiltonian H of size 7082
+
+
+ Started building local part of H with 443 distributed column(s) at 06:18:56.
+ [ 06:18:56 |   0% ] distributed column   1 / 443.
+ [ 06:18:56 |   0% ] distributed column   3 / 443, remaining: 0 s.
+ [ 06:18:56 |  10% ] distributed column  45 / 443, remaining: 0 s.
+ [ 06:18:56 |  20% ] distributed column  89 / 443, remaining: 0 s.
+ [ 06:18:56 |  30% ] distributed column 133 / 443, remaining: 0 s.
+ [ 06:18:56 |  40% ] distributed column 178 / 443, remaining: 0 s.
+ [ 06:18:56 |  50% ] distributed column 222 / 443, remaining: 0 s.
+ [ 06:18:56 |  60% ] distributed column 266 / 443, remaining: 0 s.
+ [ 06:18:56 |  70% ] distributed column 311 / 443, remaining: 0 s.
+ [ 06:18:56 |  80% ] distributed column 355 / 443, remaining: 0 s.
+ [ 06:18:56 |  90% ] distributed column 399 / 443, remaining: 0 s.
+ [ 06:18:56 | 100% ] distributed column 443 / 443, remaining: 0 s.
+ Finished building local part of H at 06:18:56.
+ Elapsed time: 0 s.
+
+
+ Started building non-local part of H with 1329 distributed column(s) at 06:18:56.
+ [ 06:18:56 |   0% ] distributed column    1 / 1329.
+ [ 06:18:56 |   0% ] distributed column    3 / 1329, remaining: 0 s.
+ [ 06:18:56 |  10% ] distributed column  133 / 1329, remaining: 0 s.
+ [ 06:18:56 |  20% ] distributed column  266 / 1329, remaining: 0 s.
+ [ 06:18:56 |  30% ] distributed column  399 / 1329, remaining: 0 s.
+ [ 06:18:56 |  40% ] distributed column  532 / 1329, remaining: 0 s.
+ [ 06:18:56 |  50% ] distributed column  665 / 1329, remaining: 0 s.
+ [ 06:18:56 |  60% ] distributed column  798 / 1329, remaining: 0 s.
+ [ 06:18:56 |  70% ] distributed column  931 / 1329, remaining: 0 s.
+ [ 06:18:56 |  80% ] distributed column 1064 / 1329, remaining: 0 s.
+ [ 06:18:56 |  90% ] distributed column 1197 / 1329, remaining: 0 s.
+ Finished building non-local part of H at 06:18:56.
+ Elapsed time: 0 s.
+
+ Diagonalizing H.
+ Using diagonalization routine: PZHEEVX
+
+ BLACS processor grid: 4 x 4; BLOCKSIZE = 64 x 64
+ Number of idle processors: 0
+
+ Beginning ScaLAPACK diagonalization. Size: 7082
+ Done ScaLAPACK diagonalization
+ Done diagonalizing H.
+ Time elapsed: 14.560 s.
+
+ First 15 eigenvalues:
+    #     en (Ry)     en (eV)
+    1   -4.545496  -61.844622
+    2   -2.653026  -36.096259
+    3   -2.639332  -35.909944
+    4   -2.639108  -35.906897
+    5   -0.971147  -13.213122
+    6   -0.954935  -12.992549
+    7   -0.460108   -6.260088
+    8   -0.429417   -5.842510
+    9   -0.352053   -4.789927
+   10   -0.306315   -4.167631
+   11   -0.244275   -3.323536
+   12   -0.196761   -2.677071
+   13   -0.108265   -1.473023
+   14    0.090059    1.225315
+   15    0.132287    1.799850
+
+ Max. difference between input and output mean-field energies: 7.844E-12 Ry
+ at (ik, band, spin) = (23, 60, 1).
+
+ Writing wavefunctions to file WFN_pb.h5.
+ Done writing wavefunctions.
+ Time elapsed: .012 s.
+
+ Writing energies to file WFN_pb.h5.
+ Done writing energies and occupations.
+ Time elapsed: .001 s.
+
+================================================================================
+ 06:19:10   Dealing with k =  0.500000  0.833333  0.000000               24 / 36
+================================================================================
+
+ Constructing and diagonalizing Hamiltonian H of size 7082
+
+
+ Started building local part of H with 443 distributed column(s) at 06:19:10.
+ [ 06:19:10 |   0% ] distributed column   1 / 443.
+ [ 06:19:10 |   0% ] distributed column   3 / 443, remaining: 0 s.
+ [ 06:19:10 |  10% ] distributed column  45 / 443, remaining: 0 s.
+ [ 06:19:10 |  20% ] distributed column  89 / 443, remaining: 0 s.
+ [ 06:19:10 |  30% ] distributed column 133 / 443, remaining: 0 s.
+ [ 06:19:10 |  40% ] distributed column 178 / 443, remaining: 0 s.
+ [ 06:19:10 |  50% ] distributed column 222 / 443, remaining: 0 s.
+ [ 06:19:10 |  60% ] distributed column 266 / 443, remaining: 0 s.
+ [ 06:19:10 |  70% ] distributed column 311 / 443, remaining: 0 s.
+ [ 06:19:10 |  80% ] distributed column 355 / 443, remaining: 0 s.
+ [ 06:19:10 |  90% ] distributed column 399 / 443, remaining: 0 s.
+ [ 06:19:10 | 100% ] distributed column 443 / 443, remaining: 0 s.
+ Finished building local part of H at 06:19:10.
+ Elapsed time: 0 s.
+
+
+ Started building non-local part of H with 1329 distributed column(s) at 06:19:10.
+ [ 06:19:10 |   0% ] distributed column    1 / 1329.
+ [ 06:19:10 |   0% ] distributed column    3 / 1329, remaining: 0 s.
+ [ 06:19:10 |  10% ] distributed column  133 / 1329, remaining: 0 s.
+ [ 06:19:11 |  20% ] distributed column  266 / 1329, remaining: 0 s.
+ [ 06:19:11 |  30% ] distributed column  399 / 1329, remaining: 0 s.
+ [ 06:19:11 |  40% ] distributed column  532 / 1329, remaining: 0 s.
+ [ 06:19:11 |  50% ] distributed column  665 / 1329, remaining: 0 s.
+ [ 06:19:11 |  60% ] distributed column  798 / 1329, remaining: 0 s.
+ [ 06:19:11 |  70% ] distributed column  931 / 1329, remaining: 0 s.
+ [ 06:19:11 |  80% ] distributed column 1064 / 1329, remaining: 0 s.
+ [ 06:19:11 |  90% ] distributed column 1197 / 1329, remaining: 0 s.
+ Finished building non-local part of H at 06:19:11.
+ Elapsed time: 0 s.
+
+ Diagonalizing H.
+ Using diagonalization routine: PZHEEVX
+
+ BLACS processor grid: 4 x 4; BLOCKSIZE = 64 x 64
+ Number of idle processors: 0
+
+ Beginning ScaLAPACK diagonalization. Size: 7082
+ Done ScaLAPACK diagonalization
+ Done diagonalizing H.
+ Time elapsed: 15.648 s.
+
+ First 15 eigenvalues:
+    #     en (Ry)     en (eV)
+    1   -4.545496  -61.844622
+    2   -2.653026  -36.096259
+    3   -2.639332  -35.909944
+    4   -2.639108  -35.906897
+    5   -0.971147  -13.213122
+    6   -0.954935  -12.992549
+    7   -0.460108   -6.260088
+    8   -0.429417   -5.842510
+    9   -0.352053   -4.789927
+   10   -0.306315   -4.167631
+   11   -0.244275   -3.323536
+   12   -0.196761   -2.677071
+   13   -0.108265   -1.473023
+   14    0.090059    1.225315
+   15    0.132287    1.799850
+
+ Max. difference between input and output mean-field energies: 3.306E-13 Ry
+ at (ik, band, spin) = (24, 60, 1).
+
+ Writing wavefunctions to file WFN_pb.h5.
+ Done writing wavefunctions.
+ Time elapsed: .012 s.
+
+ Writing energies to file WFN_pb.h5.
+ Done writing energies and occupations.
+ Time elapsed: .001 s.
+
+================================================================================
+ 06:19:26   Dealing with k =  0.666667  0.000000  0.000000               25 / 36
+================================================================================
+
+ Constructing and diagonalizing Hamiltonian H of size 7094
+
+
+ Started building local part of H with 444 distributed column(s) at 06:19:26.
+ [ 06:19:26 |   0% ] distributed column   1 / 444.
+ [ 06:19:26 |   0% ] distributed column   3 / 444, remaining: 0 s.
+ [ 06:19:26 |  10% ] distributed column  45 / 444, remaining: 0 s.
+ [ 06:19:26 |  20% ] distributed column  89 / 444, remaining: 0 s.
+ [ 06:19:26 |  30% ] distributed column 134 / 444, remaining: 0 s.
+ [ 06:19:26 |  40% ] distributed column 178 / 444, remaining: 0 s.
+ [ 06:19:26 |  50% ] distributed column 222 / 444, remaining: 0 s.
+ [ 06:19:26 |  60% ] distributed column 267 / 444, remaining: 0 s.
+ [ 06:19:26 |  70% ] distributed column 311 / 444, remaining: 0 s.
+ [ 06:19:26 |  80% ] distributed column 356 / 444, remaining: 0 s.
+ [ 06:19:26 |  90% ] distributed column 400 / 444, remaining: 0 s.
+ [ 06:19:26 | 100% ] distributed column 444 / 444, remaining: 0 s.
+ Finished building local part of H at 06:19:26.
+ Elapsed time: 0 s.
+
+
+ Started building non-local part of H with 1332 distributed column(s) at 06:19:26.
+ [ 06:19:26 |   0% ] distributed column    1 / 1332.
+ [ 06:19:26 |   0% ] distributed column    3 / 1332, remaining: 0 s.
+ [ 06:19:26 |  10% ] distributed column  134 / 1332, remaining: 0 s.
+ [ 06:19:26 |  20% ] distributed column  267 / 1332, remaining: 0 s.
+ [ 06:19:26 |  30% ] distributed column  400 / 1332, remaining: 0 s.
+ [ 06:19:26 |  40% ] distributed column  533 / 1332, remaining: 0 s.
+ [ 06:19:26 |  50% ] distributed column  666 / 1332, remaining: 0 s.
+ [ 06:19:27 |  60% ] distributed column  800 / 1332, remaining: 0 s.
+ [ 06:19:27 |  70% ] distributed column  933 / 1332, remaining: 0 s.
+ [ 06:19:27 |  80% ] distributed column 1066 / 1332, remaining: 0 s.
+ [ 06:19:27 |  90% ] distributed column 1199 / 1332, remaining: 0 s.
+ [ 06:19:27 | 100% ] distributed column 1332 / 1332, remaining: 0 s.
+ Finished building non-local part of H at 06:19:27.
+ Elapsed time: 0 s.
+
+ Diagonalizing H.
+ Using diagonalization routine: PZHEEVX
+
+ BLACS processor grid: 4 x 4; BLOCKSIZE = 64 x 64
+ Number of idle processors: 0
+
+ Beginning ScaLAPACK diagonalization. Size: 7094
+ Done ScaLAPACK diagonalization
+ Done diagonalizing H.
+ Time elapsed: 17.576 s.
+
+ First 15 eigenvalues:
+    #     en (Ry)     en (eV)
+    1   -4.546221  -61.854483
+    2   -2.649728  -36.051379
+    3   -2.640728  -35.928936
+    4   -2.634210  -35.840246
+    5   -1.010597  -13.749872
+    6   -0.971783  -13.221780
+    7   -0.455078   -6.191656
+    8   -0.377401   -5.134805
+    9   -0.357284   -4.861093
+   10   -0.280631   -3.818174
+   11   -0.190232   -2.588236
+   12   -0.172238   -2.343415
+   13   -0.142433   -1.937901
+   14    0.090237    1.227740
+   15    0.099581    1.354875
+
+ Max. difference between input and output mean-field energies: 4.582E-12 Ry
+ at (ik, band, spin) = (25, 60, 1).
+
+ Writing wavefunctions to file WFN_pb.h5.
+ Done writing wavefunctions.
+ Time elapsed: .012 s.
+
+ Writing energies to file WFN_pb.h5.
+ Done writing energies and occupations.
+ Time elapsed: .001 s.
+
+================================================================================
+ 06:19:44   Dealing with k =  0.666667  0.166667  0.000000               26 / 36
+================================================================================
+
+ Constructing and diagonalizing Hamiltonian H of size 7075
+
+
+ Started building local part of H with 443 distributed column(s) at 06:19:44.
+ [ 06:19:44 |   0% ] distributed column   1 / 443.
+ [ 06:19:44 |   0% ] distributed column   3 / 443, remaining: 0 s.
+ [ 06:19:44 |  10% ] distributed column  45 / 443, remaining: 0 s.
+ [ 06:19:44 |  20% ] distributed column  89 / 443, remaining: 0 s.
+ [ 06:19:44 |  30% ] distributed column 133 / 443, remaining: 0 s.
+ [ 06:19:44 |  40% ] distributed column 178 / 443, remaining: 0 s.
+ [ 06:19:44 |  50% ] distributed column 222 / 443, remaining: 0 s.
+ [ 06:19:44 |  60% ] distributed column 266 / 443, remaining: 0 s.
+ [ 06:19:44 |  70% ] distributed column 311 / 443, remaining: 0 s.
+ [ 06:19:44 |  80% ] distributed column 355 / 443, remaining: 0 s.
+ [ 06:19:44 |  90% ] distributed column 399 / 443, remaining: 0 s.
+ [ 06:19:44 | 100% ] distributed column 443 / 443, remaining: 0 s.
+ Finished building local part of H at 06:19:44.
+ Elapsed time: 0 s.
+
+
+ Started building non-local part of H with 1329 distributed column(s) at 06:19:44.
+ [ 06:19:44 |   0% ] distributed column    1 / 1329.
+ [ 06:19:44 |   0% ] distributed column    3 / 1329, remaining: 0 s.
+ [ 06:19:44 |  10% ] distributed column  133 / 1329, remaining: 0 s.
+ [ 06:19:44 |  20% ] distributed column  266 / 1329, remaining: 0 s.
+ [ 06:19:44 |  30% ] distributed column  399 / 1329, remaining: 0 s.
+ [ 06:19:44 |  40% ] distributed column  532 / 1329, remaining: 0 s.
+ [ 06:19:44 |  50% ] distributed column  665 / 1329, remaining: 0 s.
+ [ 06:19:44 |  60% ] distributed column  798 / 1329, remaining: 0 s.
+ [ 06:19:44 |  70% ] distributed column  931 / 1329, remaining: 0 s.
+ [ 06:19:44 |  80% ] distributed column 1064 / 1329, remaining: 0 s.
+ [ 06:19:44 |  90% ] distributed column 1197 / 1329, remaining: 0 s.
+ Finished building non-local part of H at 06:19:44.
+ Elapsed time: 0 s.
+
+ Diagonalizing H.
+ Using diagonalization routine: PZHEEVX
+
+ BLACS processor grid: 4 x 4; BLOCKSIZE = 64 x 64
+ Number of idle processors: 0
+
+ Beginning ScaLAPACK diagonalization. Size: 7075
+ Done ScaLAPACK diagonalization
+ Done diagonalizing H.
+ Time elapsed: 14.987 s.
+
+ First 15 eigenvalues:
+    #     en (Ry)     en (eV)
+    1   -4.546535  -61.858757
+    2   -2.645175  -35.989440
+    3   -2.641351  -35.937416
+    4   -2.634615  -35.845763
+    5   -1.028983  -14.000021
+    6   -0.978760  -13.316704
+    7   -0.432278   -5.881435
+    8   -0.351576   -4.783431
+    9   -0.340413   -4.631555
+   10   -0.304812   -4.147180
+   11   -0.215989   -2.938686
+   12   -0.148029   -2.014040
+   13   -0.129471   -1.761544
+   14    0.070439    0.958373
+   15    0.109433    1.488914
+
+ Max. difference between input and output mean-field energies: 2.318E-13 Ry
+ at (ik, band, spin) = (26, 4, 1).
+
+ Writing wavefunctions to file WFN_pb.h5.
+ Done writing wavefunctions.
+ Time elapsed: .012 s.
+
+ Writing energies to file WFN_pb.h5.
+ Done writing energies and occupations.
+ Time elapsed: .001 s.
+
+================================================================================
+ 06:19:59   Dealing with k =  0.666667  0.333333  0.000000               27 / 36
+================================================================================
+
+ Constructing and diagonalizing Hamiltonian H of size 7094
+
+
+ Started building local part of H with 444 distributed column(s) at 06:19:59.
+ [ 06:19:59 |   0% ] distributed column   1 / 444.
+ [ 06:19:59 |   0% ] distributed column   3 / 444, remaining: 0 s.
+ [ 06:19:59 |  10% ] distributed column  45 / 444, remaining: 0 s.
+ [ 06:19:59 |  20% ] distributed column  89 / 444, remaining: 0 s.
+ [ 06:19:59 |  30% ] distributed column 134 / 444, remaining: 0 s.
+ [ 06:19:59 |  40% ] distributed column 178 / 444, remaining: 0 s.
+ [ 06:19:59 |  50% ] distributed column 222 / 444, remaining: 0 s.
+ [ 06:19:59 |  60% ] distributed column 267 / 444, remaining: 0 s.
+ [ 06:19:59 |  70% ] distributed column 311 / 444, remaining: 0 s.
+ [ 06:19:59 |  80% ] distributed column 356 / 444, remaining: 0 s.
+ [ 06:20:00 |  90% ] distributed column 400 / 444, remaining: 0 s.
+ [ 06:20:00 | 100% ] distributed column 444 / 444, remaining: 0 s.
+ Finished building local part of H at 06:20:00.
+ Elapsed time: 0 s.
+
+
+ Started building non-local part of H with 1332 distributed column(s) at 06:20:00.
+ [ 06:20:00 |   0% ] distributed column    1 / 1332.
+ [ 06:20:00 |   0% ] distributed column    3 / 1332, remaining: 0 s.
+ [ 06:20:00 |  10% ] distributed column  134 / 1332, remaining: 0 s.
+ [ 06:20:00 |  20% ] distributed column  267 / 1332, remaining: 0 s.
+ [ 06:20:00 |  30% ] distributed column  400 / 1332, remaining: 0 s.
+ [ 06:20:00 |  40% ] distributed column  533 / 1332, remaining: 0 s.
+ [ 06:20:00 |  50% ] distributed column  666 / 1332, remaining: 0 s.
+ [ 06:20:00 |  60% ] distributed column  800 / 1332, remaining: 0 s.
+ [ 06:20:00 |  70% ] distributed column  933 / 1332, remaining: 0 s.
+ [ 06:20:00 |  80% ] distributed column 1066 / 1332, remaining: 0 s.
+ [ 06:20:00 |  90% ] distributed column 1199 / 1332, remaining: 0 s.
+ [ 06:20:00 | 100% ] distributed column 1332 / 1332, remaining: 0 s.
+ Finished building non-local part of H at 06:20:00.
+ Elapsed time: 0 s.
+
+ Diagonalizing H.
+ Using diagonalization routine: PZHEEVX
+
+ BLACS processor grid: 4 x 4; BLOCKSIZE = 64 x 64
+ Number of idle processors: 0
+
+ Beginning ScaLAPACK diagonalization. Size: 7094
+ Done ScaLAPACK diagonalization
+ Done diagonalizing H.
+ Time elapsed: 15.753 s.
+
+ First 15 eigenvalues:
+    #     en (Ry)     en (eV)
+    1   -4.546221  -61.854483
+    2   -2.649728  -36.051379
+    3   -2.640728  -35.928936
+    4   -2.634210  -35.840246
+    5   -1.010597  -13.749872
+    6   -0.971783  -13.221780
+    7   -0.455078   -6.191656
+    8   -0.377401   -5.134805
+    9   -0.357284   -4.861093
+   10   -0.280631   -3.818174
+   11   -0.190232   -2.588236
+   12   -0.172238   -2.343415
+   13   -0.142433   -1.937901
+   14    0.090237    1.227740
+   15    0.099581    1.354875
+
+ Max. difference between input and output mean-field energies: 1.600E-12 Ry
+ at (ik, band, spin) = (27, 60, 1).
+
+ Writing wavefunctions to file WFN_pb.h5.
+ Done writing wavefunctions.
+ Time elapsed: .012 s.
+
+ Writing energies to file WFN_pb.h5.
+ Done writing energies and occupations.
+ Time elapsed: .001 s.
+
+================================================================================
+ 06:20:15   Dealing with k =  0.666667  0.500000  0.000000               28 / 36
+================================================================================
+
+ Constructing and diagonalizing Hamiltonian H of size 7082
+
+
+ Started building local part of H with 443 distributed column(s) at 06:20:15.
+ [ 06:20:15 |   0% ] distributed column   1 / 443.
+ [ 06:20:15 |   0% ] distributed column   3 / 443, remaining: 0 s.
+ [ 06:20:15 |  10% ] distributed column  45 / 443, remaining: 0 s.
+ [ 06:20:15 |  20% ] distributed column  89 / 443, remaining: 0 s.
+ [ 06:20:15 |  30% ] distributed column 133 / 443, remaining: 0 s.
+ [ 06:20:16 |  40% ] distributed column 178 / 443, remaining: 0 s.
+ [ 06:20:16 |  50% ] distributed column 222 / 443, remaining: 0 s.
+ [ 06:20:16 |  60% ] distributed column 266 / 443, remaining: 0 s.
+ [ 06:20:16 |  70% ] distributed column 311 / 443, remaining: 0 s.
+ [ 06:20:16 |  80% ] distributed column 355 / 443, remaining: 0 s.
+ [ 06:20:16 |  90% ] distributed column 399 / 443, remaining: 0 s.
+ [ 06:20:16 | 100% ] distributed column 443 / 443, remaining: 0 s.
+ Finished building local part of H at 06:20:16.
+ Elapsed time: 0 s.
+
+
+ Started building non-local part of H with 1329 distributed column(s) at 06:20:16.
+ [ 06:20:16 |   0% ] distributed column    1 / 1329.
+ [ 06:20:16 |   0% ] distributed column    3 / 1329, remaining: 0 s.
+ [ 06:20:16 |  10% ] distributed column  133 / 1329, remaining: 0 s.
+ [ 06:20:16 |  20% ] distributed column  266 / 1329, remaining: 0 s.
+ [ 06:20:16 |  30% ] distributed column  399 / 1329, remaining: 0 s.
+ [ 06:20:16 |  40% ] distributed column  532 / 1329, remaining: 0 s.
+ [ 06:20:16 |  50% ] distributed column  665 / 1329, remaining: 0 s.
+ [ 06:20:16 |  60% ] distributed column  798 / 1329, remaining: 0 s.
+ [ 06:20:16 |  70% ] distributed column  931 / 1329, remaining: 0 s.
+ [ 06:20:16 |  80% ] distributed column 1064 / 1329, remaining: 0 s.
+ [ 06:20:16 |  90% ] distributed column 1197 / 1329, remaining: 0 s.
+ Finished building non-local part of H at 06:20:16.
+ Elapsed time: 0 s.
+
+ Diagonalizing H.
+ Using diagonalization routine: PZHEEVX
+
+ BLACS processor grid: 4 x 4; BLOCKSIZE = 64 x 64
+ Number of idle processors: 0
+
+ Beginning ScaLAPACK diagonalization. Size: 7082
+ Done ScaLAPACK diagonalization
+ Done diagonalizing H.
+ Time elapsed: 14.808 s.
+
+ First 15 eigenvalues:
+    #     en (Ry)     en (eV)
+    1   -4.545496  -61.844622
+    2   -2.653026  -36.096259
+    3   -2.639332  -35.909944
+    4   -2.639108  -35.906897
+    5   -0.971147  -13.213122
+    6   -0.954935  -12.992549
+    7   -0.460108   -6.260088
+    8   -0.429417   -5.842510
+    9   -0.352053   -4.789927
+   10   -0.306315   -4.167631
+   11   -0.244275   -3.323536
+   12   -0.196761   -2.677071
+   13   -0.108265   -1.473023
+   14    0.090059    1.225315
+   15    0.132287    1.799850
+
+ Max. difference between input and output mean-field energies: 1.843E-12 Ry
+ at (ik, band, spin) = (28, 60, 1).
+
+ Writing wavefunctions to file WFN_pb.h5.
+ Done writing wavefunctions.
+ Time elapsed: .012 s.
+
+ Writing energies to file WFN_pb.h5.
+ Done writing energies and occupations.
+ Time elapsed: .001 s.
+
+================================================================================
+ 06:20:31   Dealing with k =  0.666667  0.666667  0.000000               29 / 36
+================================================================================
+
+ Constructing and diagonalizing Hamiltonian H of size 7101
+
+
+ Started building local part of H with 444 distributed column(s) at 06:20:31.
+ [ 06:20:31 |   0% ] distributed column   1 / 444.
+ [ 06:20:31 |   0% ] distributed column   3 / 444, remaining: 0 s.
+ [ 06:20:31 |  10% ] distributed column  45 / 444, remaining: 0 s.
+ [ 06:20:31 |  20% ] distributed column  89 / 444, remaining: 0 s.
+ [ 06:20:31 |  30% ] distributed column 134 / 444, remaining: 0 s.
+ [ 06:20:31 |  40% ] distributed column 178 / 444, remaining: 0 s.
+ [ 06:20:31 |  50% ] distributed column 222 / 444, remaining: 0 s.
+ [ 06:20:31 |  60% ] distributed column 267 / 444, remaining: 0 s.
+ [ 06:20:31 |  70% ] distributed column 311 / 444, remaining: 0 s.
+ [ 06:20:31 |  80% ] distributed column 356 / 444, remaining: 0 s.
+ [ 06:20:31 |  90% ] distributed column 400 / 444, remaining: 0 s.
+ [ 06:20:31 | 100% ] distributed column 444 / 444, remaining: 0 s.
+ Finished building local part of H at 06:20:31.
+ Elapsed time: 0 s.
+
+
+ Started building non-local part of H with 1332 distributed column(s) at 06:20:31.
+ [ 06:20:31 |   0% ] distributed column    1 / 1332.
+ [ 06:20:31 |   0% ] distributed column    3 / 1332, remaining: 0 s.
+ [ 06:20:31 |  10% ] distributed column  134 / 1332, remaining: 0 s.
+ [ 06:20:31 |  20% ] distributed column  267 / 1332, remaining: 0 s.
+ [ 06:20:31 |  30% ] distributed column  400 / 1332, remaining: 0 s.
+ [ 06:20:31 |  40% ] distributed column  533 / 1332, remaining: 0 s.
+ [ 06:20:31 |  50% ] distributed column  666 / 1332, remaining: 0 s.
+ [ 06:20:31 |  60% ] distributed column  800 / 1332, remaining: 0 s.
+ [ 06:20:31 |  70% ] distributed column  933 / 1332, remaining: 0 s.
+ [ 06:20:31 |  80% ] distributed column 1066 / 1332, remaining: 0 s.
+ [ 06:20:31 |  90% ] distributed column 1199 / 1332, remaining: 0 s.
+ [ 06:20:31 | 100% ] distributed column 1332 / 1332, remaining: 0 s.
+ Finished building non-local part of H at 06:20:31.
+ Elapsed time: 0 s.
+
+ Diagonalizing H.
+ Using diagonalization routine: PZHEEVX
+
+ BLACS processor grid: 4 x 4; BLOCKSIZE = 64 x 64
+ Number of idle processors: 0
+
+ Beginning ScaLAPACK diagonalization. Size: 7101
+ Done ScaLAPACK diagonalization
+ Done diagonalizing H.
+ Time elapsed: 18.888 s.
+
+ First 15 eigenvalues:
+    #     en (Ry)     en (eV)
+    1   -4.545192  -61.840478
+    2   -2.649770  -36.051962
+    3   -2.646641  -36.009378
+    4   -2.638729  -35.901738
+    5   -0.950231  -12.928546
+    6   -0.944552  -12.851289
+    7   -0.467439   -6.359831
+    8   -0.407406   -5.543047
+    9   -0.369129   -5.022259
+   10   -0.332117   -4.518687
+   11   -0.281863   -3.834939
+   12   -0.229375   -3.120802
+   13   -0.073117   -0.994801
+   14    0.049882    0.678676
+   15    0.152977    2.081364
+
+ Max. difference between input and output mean-field energies: 4.896E-13 Ry
+ at (ik, band, spin) = (29, 60, 1).
+
+ Writing wavefunctions to file WFN_pb.h5.
+ Done writing wavefunctions.
+ Time elapsed: .012 s.
+
+ Writing energies to file WFN_pb.h5.
+ Done writing energies and occupations.
+ Time elapsed: .001 s.
+
+================================================================================
+ 06:20:50   Dealing with k =  0.666667  0.833333  0.000000               30 / 36
+================================================================================
+
+ Constructing and diagonalizing Hamiltonian H of size 7082
+
+
+ Started building local part of H with 443 distributed column(s) at 06:20:50.
+ [ 06:20:50 |   0% ] distributed column   1 / 443.
+ [ 06:20:50 |   0% ] distributed column   3 / 443, remaining: 0 s.
+ [ 06:20:50 |  10% ] distributed column  45 / 443, remaining: 0 s.
+ [ 06:20:50 |  20% ] distributed column  89 / 443, remaining: 0 s.
+ [ 06:20:50 |  30% ] distributed column 133 / 443, remaining: 0 s.
+ [ 06:20:50 |  40% ] distributed column 178 / 443, remaining: 0 s.
+ [ 06:20:50 |  50% ] distributed column 222 / 443, remaining: 0 s.
+ [ 06:20:50 |  60% ] distributed column 266 / 443, remaining: 0 s.
+ [ 06:20:50 |  70% ] distributed column 311 / 443, remaining: 0 s.
+ [ 06:20:50 |  80% ] distributed column 355 / 443, remaining: 0 s.
+ [ 06:20:50 |  90% ] distributed column 399 / 443, remaining: 0 s.
+ [ 06:20:50 | 100% ] distributed column 443 / 443, remaining: 0 s.
+ Finished building local part of H at 06:20:50.
+ Elapsed time: 0 s.
+
+
+ Started building non-local part of H with 1329 distributed column(s) at 06:20:50.
+ [ 06:20:50 |   0% ] distributed column    1 / 1329.
+ [ 06:20:50 |   0% ] distributed column    3 / 1329, remaining: 0 s.
+ [ 06:20:50 |  10% ] distributed column  133 / 1329, remaining: 0 s.
+ [ 06:20:50 |  20% ] distributed column  266 / 1329, remaining: 0 s.
+ [ 06:20:50 |  30% ] distributed column  399 / 1329, remaining: 0 s.
+ [ 06:20:50 |  40% ] distributed column  532 / 1329, remaining: 0 s.
+ [ 06:20:50 |  50% ] distributed column  665 / 1329, remaining: 0 s.
+ [ 06:20:50 |  60% ] distributed column  798 / 1329, remaining: 0 s.
+ [ 06:20:50 |  70% ] distributed column  931 / 1329, remaining: 0 s.
+ [ 06:20:50 |  80% ] distributed column 1064 / 1329, remaining: 0 s.
+ [ 06:20:50 |  90% ] distributed column 1197 / 1329, remaining: 0 s.
+ Finished building non-local part of H at 06:20:50.
+ Elapsed time: 0 s.
+
+ Diagonalizing H.
+ Using diagonalization routine: PZHEEVX
+
+ BLACS processor grid: 4 x 4; BLOCKSIZE = 64 x 64
+ Number of idle processors: 0
+
+ Beginning ScaLAPACK diagonalization. Size: 7082
+ Done ScaLAPACK diagonalization
+ Done diagonalizing H.
+ Time elapsed: 15.446 s.
+
+ First 15 eigenvalues:
+    #     en (Ry)     en (eV)
+    1   -4.545496  -61.844622
+    2   -2.653026  -36.096259
+    3   -2.639332  -35.909944
+    4   -2.639108  -35.906897
+    5   -0.971147  -13.213122
+    6   -0.954935  -12.992549
+    7   -0.460108   -6.260088
+    8   -0.429417   -5.842510
+    9   -0.352053   -4.789927
+   10   -0.306315   -4.167631
+   11   -0.244275   -3.323536
+   12   -0.196761   -2.677071
+   13   -0.108265   -1.473023
+   14    0.090059    1.225315
+   15    0.132287    1.799850
+
+ Max. difference between input and output mean-field energies: 4.257E-13 Ry
+ at (ik, band, spin) = (30, 60, 1).
+
+ Writing wavefunctions to file WFN_pb.h5.
+ Done writing wavefunctions.
+ Time elapsed: .013 s.
+
+ Writing energies to file WFN_pb.h5.
+ Done writing energies and occupations.
+ Time elapsed: .001 s.
+
+================================================================================
+ 06:21:05   Dealing with k =  0.833333 -0.000000  0.000000               31 / 36
+================================================================================
+
+ Constructing and diagonalizing Hamiltonian H of size 7072
+
+
+ Started building local part of H with 442 distributed column(s) at 06:21:05.
+ [ 06:21:05 |   0% ] distributed column   1 / 442.
+ [ 06:21:05 |   0% ] distributed column   3 / 442, remaining: 0 s.
+ [ 06:21:05 |  10% ] distributed column  45 / 442, remaining: 0 s.
+ [ 06:21:05 |  20% ] distributed column  89 / 442, remaining: 0 s.
+ [ 06:21:05 |  30% ] distributed column 133 / 442, remaining: 0 s.
+ [ 06:21:05 |  40% ] distributed column 177 / 442, remaining: 0 s.
+ [ 06:21:05 |  50% ] distributed column 222 / 442, remaining: 0 s.
+ [ 06:21:05 |  60% ] distributed column 266 / 442, remaining: 0 s.
+ [ 06:21:05 |  70% ] distributed column 310 / 442, remaining: 0 s.
+ [ 06:21:06 |  80% ] distributed column 354 / 442, remaining: 0 s.
+ [ 06:21:06 |  90% ] distributed column 398 / 442, remaining: 0 s.
+ Finished building local part of H at 06:21:06.
+ Elapsed time: 0 s.
+
+
+ Started building non-local part of H with 1326 distributed column(s) at 06:21:06.
+ [ 06:21:06 |   0% ] distributed column    1 / 1326.
+ [ 06:21:06 |   0% ] distributed column    3 / 1326, remaining: 0 s.
+ [ 06:21:06 |  10% ] distributed column  133 / 1326, remaining: 0 s.
+ [ 06:21:06 |  20% ] distributed column  266 / 1326, remaining: 0 s.
+ [ 06:21:06 |  30% ] distributed column  398 / 1326, remaining: 0 s.
+ [ 06:21:06 |  40% ] distributed column  531 / 1326, remaining: 0 s.
+ [ 06:21:06 |  50% ] distributed column  663 / 1326, remaining: 0 s.
+ [ 06:21:06 |  60% ] distributed column  796 / 1326, remaining: 0 s.
+ [ 06:21:06 |  70% ] distributed column  929 / 1326, remaining: 0 s.
+ [ 06:21:06 |  80% ] distributed column 1061 / 1326, remaining: 0 s.
+ [ 06:21:06 |  90% ] distributed column 1194 / 1326, remaining: 0 s.
+ [ 06:21:06 | 100% ] distributed column 1326 / 1326, remaining: 0 s.
+ Finished building non-local part of H at 06:21:06.
+ Elapsed time: 0 s.
+
+ Diagonalizing H.
+ Using diagonalization routine: PZHEEVX
+
+ BLACS processor grid: 4 x 4; BLOCKSIZE = 64 x 64
+ Number of idle processors: 0
+
+ Beginning ScaLAPACK diagonalization. Size: 7072
+ Done ScaLAPACK diagonalization
+ Done diagonalizing H.
+ Time elapsed: 13.821 s.
+
+ First 15 eigenvalues:
+    #     en (Ry)     en (eV)
+    1   -4.547603  -61.873283
+    2   -2.643441  -35.965851
+    3   -2.636292  -35.868582
+    4   -2.630992  -35.796469
+    5   -1.077320  -14.657688
+    6   -0.998646  -13.587275
+    7   -0.452520   -6.156844
+    8   -0.318381   -4.331794
+    9   -0.285014   -3.877810
+   10   -0.233682   -3.179406
+   11   -0.222512   -3.027435
+   12   -0.150635   -2.049499
+   13   -0.092895   -1.263903
+   14    0.096989    1.319601
+   15    0.116840    1.589685
+
+ Max. difference between input and output mean-field energies: 1.297E-13 Ry
+ at (ik, band, spin) = (31, 4, 1).
+
+ Writing wavefunctions to file WFN_pb.h5.
+ Done writing wavefunctions.
+ Time elapsed: .012 s.
+
+ Writing energies to file WFN_pb.h5.
+ Done writing energies and occupations.
+ Time elapsed: .001 s.
+
+================================================================================
+ 06:21:20   Dealing with k =  0.833333  0.166667  0.000000               32 / 36
+================================================================================
+
+ Constructing and diagonalizing Hamiltonian H of size 7072
+
+
+ Started building local part of H with 442 distributed column(s) at 06:21:20.
+ [ 06:21:20 |   0% ] distributed column   1 / 442.
+ [ 06:21:20 |   0% ] distributed column   3 / 442, remaining: 0 s.
+ [ 06:21:20 |  10% ] distributed column  45 / 442, remaining: 0 s.
+ [ 06:21:20 |  20% ] distributed column  89 / 442, remaining: 0 s.
+ [ 06:21:20 |  30% ] distributed column 133 / 442, remaining: 0 s.
+ [ 06:21:20 |  40% ] distributed column 177 / 442, remaining: 0 s.
+ [ 06:21:20 |  50% ] distributed column 222 / 442, remaining: 0 s.
+ [ 06:21:20 |  60% ] distributed column 266 / 442, remaining: 0 s.
+ [ 06:21:20 |  70% ] distributed column 310 / 442, remaining: 0 s.
+ [ 06:21:20 |  80% ] distributed column 354 / 442, remaining: 0 s.
+ [ 06:21:20 |  90% ] distributed column 398 / 442, remaining: 0 s.
+ Finished building local part of H at 06:21:20.
+ Elapsed time: 0 s.
+
+
+ Started building non-local part of H with 1326 distributed column(s) at 06:21:20.
+ [ 06:21:20 |   0% ] distributed column    1 / 1326.
+ [ 06:21:20 |   0% ] distributed column    3 / 1326, remaining: 0 s.
+ [ 06:21:20 |  10% ] distributed column  133 / 1326, remaining: 0 s.
+ [ 06:21:20 |  20% ] distributed column  266 / 1326, remaining: 0 s.
+ [ 06:21:20 |  30% ] distributed column  398 / 1326, remaining: 0 s.
+ [ 06:21:20 |  40% ] distributed column  531 / 1326, remaining: 0 s.
+ [ 06:21:20 |  50% ] distributed column  663 / 1326, remaining: 0 s.
+ [ 06:21:20 |  60% ] distributed column  796 / 1326, remaining: 0 s.
+ [ 06:21:20 |  70% ] distributed column  929 / 1326, remaining: 0 s.
+ [ 06:21:20 |  80% ] distributed column 1061 / 1326, remaining: 0 s.
+ [ 06:21:20 |  90% ] distributed column 1194 / 1326, remaining: 0 s.
+ [ 06:21:20 | 100% ] distributed column 1326 / 1326, remaining: 0 s.
+ Finished building non-local part of H at 06:21:20.
+ Elapsed time: 0 s.
+
+ Diagonalizing H.
+ Using diagonalization routine: PZHEEVX
+
+ BLACS processor grid: 4 x 4; BLOCKSIZE = 64 x 64
+ Number of idle processors: 0
+
+ Beginning ScaLAPACK diagonalization. Size: 7072
+ Done ScaLAPACK diagonalization
+ Done diagonalizing H.
+ Time elapsed: 13.782 s.
+
+ First 15 eigenvalues:
+    #     en (Ry)     en (eV)
+    1   -4.547603  -61.873283
+    2   -2.643441  -35.965851
+    3   -2.636292  -35.868582
+    4   -2.630992  -35.796469
+    5   -1.077320  -14.657688
+    6   -0.998646  -13.587275
+    7   -0.452520   -6.156844
+    8   -0.318381   -4.331794
+    9   -0.285014   -3.877810
+   10   -0.233682   -3.179406
+   11   -0.222512   -3.027435
+   12   -0.150635   -2.049499
+   13   -0.092895   -1.263903
+   14    0.096989    1.319601
+   15    0.116840    1.589685
+
+ Max. difference between input and output mean-field energies: 1.972E-13 Ry
+ at (ik, band, spin) = (32, 4, 1).
+
+ Writing wavefunctions to file WFN_pb.h5.
+ Done writing wavefunctions.
+ Time elapsed: .012 s.
+
+ Writing energies to file WFN_pb.h5.
+ Done writing energies and occupations.
+ Time elapsed: .001 s.
+
+================================================================================
+ 06:21:34   Dealing with k =  0.833333  0.333333  0.000000               33 / 36
+================================================================================
+
+ Constructing and diagonalizing Hamiltonian H of size 7075
+
+
+ Started building local part of H with 443 distributed column(s) at 06:21:34.
+ [ 06:21:34 |   0% ] distributed column   1 / 443.
+ [ 06:21:34 |   0% ] distributed column   3 / 443, remaining: 0 s.
+ [ 06:21:34 |  10% ] distributed column  45 / 443, remaining: 0 s.
+ [ 06:21:34 |  20% ] distributed column  89 / 443, remaining: 0 s.
+ [ 06:21:34 |  30% ] distributed column 133 / 443, remaining: 0 s.
+ [ 06:21:34 |  40% ] distributed column 178 / 443, remaining: 0 s.
+ [ 06:21:34 |  50% ] distributed column 222 / 443, remaining: 0 s.
+ [ 06:21:34 |  60% ] distributed column 266 / 443, remaining: 0 s.
+ [ 06:21:34 |  70% ] distributed column 311 / 443, remaining: 0 s.
+ [ 06:21:34 |  80% ] distributed column 355 / 443, remaining: 0 s.
+ [ 06:21:34 |  90% ] distributed column 399 / 443, remaining: 0 s.
+ [ 06:21:34 | 100% ] distributed column 443 / 443, remaining: 0 s.
+ Finished building local part of H at 06:21:34.
+ Elapsed time: 0 s.
+
+
+ Started building non-local part of H with 1329 distributed column(s) at 06:21:34.
+ [ 06:21:34 |   0% ] distributed column    1 / 1329.
+ [ 06:21:34 |   0% ] distributed column    3 / 1329, remaining: 0 s.
+ [ 06:21:34 |  10% ] distributed column  133 / 1329, remaining: 0 s.
+ [ 06:21:34 |  20% ] distributed column  266 / 1329, remaining: 0 s.
+ [ 06:21:34 |  30% ] distributed column  399 / 1329, remaining: 0 s.
+ [ 06:21:34 |  40% ] distributed column  532 / 1329, remaining: 0 s.
+ [ 06:21:34 |  50% ] distributed column  665 / 1329, remaining: 0 s.
+ [ 06:21:34 |  60% ] distributed column  798 / 1329, remaining: 0 s.
+ [ 06:21:34 |  70% ] distributed column  931 / 1329, remaining: 0 s.
+ [ 06:21:34 |  80% ] distributed column 1064 / 1329, remaining: 0 s.
+ [ 06:21:34 |  90% ] distributed column 1197 / 1329, remaining: 0 s.
+ Finished building non-local part of H at 06:21:34.
+ Elapsed time: 0 s.
+
+ Diagonalizing H.
+ Using diagonalization routine: PZHEEVX
+
+ BLACS processor grid: 4 x 4; BLOCKSIZE = 64 x 64
+ Number of idle processors: 0
+
+ Beginning ScaLAPACK diagonalization. Size: 7075
+ Done ScaLAPACK diagonalization
+ Done diagonalizing H.
+ Time elapsed: 15.218 s.
+
+ First 15 eigenvalues:
+    #     en (Ry)     en (eV)
+    1   -4.546535  -61.858757
+    2   -2.645175  -35.989440
+    3   -2.641351  -35.937416
+    4   -2.634615  -35.845763
+    5   -1.028983  -14.000021
+    6   -0.978760  -13.316704
+    7   -0.432278   -5.881435
+    8   -0.351576   -4.783431
+    9   -0.340413   -4.631555
+   10   -0.304812   -4.147180
+   11   -0.215989   -2.938686
+   12   -0.148029   -2.014040
+   13   -0.129471   -1.761544
+   14    0.070439    0.958373
+   15    0.109433    1.488914
+
+ Max. difference between input and output mean-field energies: 1.912E-13 Ry
+ at (ik, band, spin) = (33, 60, 1).
+
+ Writing wavefunctions to file WFN_pb.h5.
+ Done writing wavefunctions.
+ Time elapsed: .012 s.
+
+ Writing energies to file WFN_pb.h5.
+ Done writing energies and occupations.
+ Time elapsed: .001 s.
+
+================================================================================
+ 06:21:49   Dealing with k =  0.833333  0.500000  0.000000               34 / 36
+================================================================================
+
+ Constructing and diagonalizing Hamiltonian H of size 7082
+
+
+ Started building local part of H with 443 distributed column(s) at 06:21:49.
+ [ 06:21:49 |   0% ] distributed column   1 / 443.
+ [ 06:21:49 |   0% ] distributed column   3 / 443, remaining: 0 s.
+ [ 06:21:49 |  10% ] distributed column  45 / 443, remaining: 0 s.
+ [ 06:21:49 |  20% ] distributed column  89 / 443, remaining: 0 s.
+ [ 06:21:49 |  30% ] distributed column 133 / 443, remaining: 0 s.
+ [ 06:21:49 |  40% ] distributed column 178 / 443, remaining: 0 s.
+ [ 06:21:49 |  50% ] distributed column 222 / 443, remaining: 0 s.
+ [ 06:21:49 |  60% ] distributed column 266 / 443, remaining: 0 s.
+ [ 06:21:49 |  70% ] distributed column 311 / 443, remaining: 0 s.
+ [ 06:21:49 |  80% ] distributed column 355 / 443, remaining: 0 s.
+ [ 06:21:49 |  90% ] distributed column 399 / 443, remaining: 0 s.
+ [ 06:21:49 | 100% ] distributed column 443 / 443, remaining: 0 s.
+ Finished building local part of H at 06:21:49.
+ Elapsed time: 0 s.
+
+
+ Started building non-local part of H with 1329 distributed column(s) at 06:21:49.
+ [ 06:21:49 |   0% ] distributed column    1 / 1329.
+ [ 06:21:49 |   0% ] distributed column    3 / 1329, remaining: 0 s.
+ [ 06:21:49 |  10% ] distributed column  133 / 1329, remaining: 0 s.
+ [ 06:21:49 |  20% ] distributed column  266 / 1329, remaining: 0 s.
+ [ 06:21:49 |  30% ] distributed column  399 / 1329, remaining: 0 s.
+ [ 06:21:49 |  40% ] distributed column  532 / 1329, remaining: 0 s.
+ [ 06:21:49 |  50% ] distributed column  665 / 1329, remaining: 0 s.
+ [ 06:21:49 |  60% ] distributed column  798 / 1329, remaining: 0 s.
+ [ 06:21:49 |  70% ] distributed column  931 / 1329, remaining: 0 s.
+ [ 06:21:49 |  80% ] distributed column 1064 / 1329, remaining: 0 s.
+ [ 06:21:49 |  90% ] distributed column 1197 / 1329, remaining: 0 s.
+ Finished building non-local part of H at 06:21:49.
+ Elapsed time: 0 s.
+
+ Diagonalizing H.
+ Using diagonalization routine: PZHEEVX
+
+ BLACS processor grid: 4 x 4; BLOCKSIZE = 64 x 64
+ Number of idle processors: 0
+
+ Beginning ScaLAPACK diagonalization. Size: 7082
+ Done ScaLAPACK diagonalization
+ Done diagonalizing H.
+ Time elapsed: 14.594 s.
+
+ First 15 eigenvalues:
+    #     en (Ry)     en (eV)
+    1   -4.545496  -61.844622
+    2   -2.653026  -36.096259
+    3   -2.639332  -35.909944
+    4   -2.639108  -35.906897
+    5   -0.971147  -13.213122
+    6   -0.954935  -12.992549
+    7   -0.460108   -6.260088
+    8   -0.429417   -5.842510
+    9   -0.352053   -4.789927
+   10   -0.306315   -4.167631
+   11   -0.244275   -3.323536
+   12   -0.196761   -2.677071
+   13   -0.108265   -1.473023
+   14    0.090059    1.225315
+   15    0.132287    1.799850
+
+ Max. difference between input and output mean-field energies: 1.487E-12 Ry
+ at (ik, band, spin) = (34, 60, 1).
+
+ Writing wavefunctions to file WFN_pb.h5.
+ Done writing wavefunctions.
+ Time elapsed: .012 s.
+
+ Writing energies to file WFN_pb.h5.
+ Done writing energies and occupations.
+ Time elapsed: .001 s.
+
+================================================================================
+ 06:22:04   Dealing with k =  0.833333  0.666667  0.000000               35 / 36
+================================================================================
+
+ Constructing and diagonalizing Hamiltonian H of size 7082
+
+
+ Started building local part of H with 443 distributed column(s) at 06:22:04.
+ [ 06:22:04 |   0% ] distributed column   1 / 443.
+ [ 06:22:04 |   0% ] distributed column   3 / 443, remaining: 0 s.
+ [ 06:22:04 |  10% ] distributed column  45 / 443, remaining: 0 s.
+ [ 06:22:04 |  20% ] distributed column  89 / 443, remaining: 0 s.
+ [ 06:22:04 |  30% ] distributed column 133 / 443, remaining: 0 s.
+ [ 06:22:04 |  40% ] distributed column 178 / 443, remaining: 0 s.
+ [ 06:22:04 |  50% ] distributed column 222 / 443, remaining: 0 s.
+ [ 06:22:04 |  60% ] distributed column 266 / 443, remaining: 0 s.
+ [ 06:22:04 |  70% ] distributed column 311 / 443, remaining: 0 s.
+ [ 06:22:04 |  80% ] distributed column 355 / 443, remaining: 0 s.
+ [ 06:22:04 |  90% ] distributed column 399 / 443, remaining: 0 s.
+ [ 06:22:04 | 100% ] distributed column 443 / 443, remaining: 0 s.
+ Finished building local part of H at 06:22:04.
+ Elapsed time: 0 s.
+
+
+ Started building non-local part of H with 1329 distributed column(s) at 06:22:04.
+ [ 06:22:04 |   0% ] distributed column    1 / 1329.
+ [ 06:22:04 |   0% ] distributed column    3 / 1329, remaining: 0 s.
+ [ 06:22:04 |  10% ] distributed column  133 / 1329, remaining: 0 s.
+ [ 06:22:04 |  20% ] distributed column  266 / 1329, remaining: 0 s.
+ [ 06:22:04 |  30% ] distributed column  399 / 1329, remaining: 0 s.
+ [ 06:22:04 |  40% ] distributed column  532 / 1329, remaining: 0 s.
+ [ 06:22:04 |  50% ] distributed column  665 / 1329, remaining: 0 s.
+ [ 06:22:04 |  60% ] distributed column  798 / 1329, remaining: 0 s.
+ [ 06:22:04 |  70% ] distributed column  931 / 1329, remaining: 0 s.
+ [ 06:22:04 |  80% ] distributed column 1064 / 1329, remaining: 0 s.
+ [ 06:22:04 |  90% ] distributed column 1197 / 1329, remaining: 0 s.
+ Finished building non-local part of H at 06:22:04.
+ Elapsed time: 0 s.
+
+ Diagonalizing H.
+ Using diagonalization routine: PZHEEVX
+
+ BLACS processor grid: 4 x 4; BLOCKSIZE = 64 x 64
+ Number of idle processors: 0
+
+ Beginning ScaLAPACK diagonalization. Size: 7082
+ Done ScaLAPACK diagonalization
+ Done diagonalizing H.
+ Time elapsed: 14.679 s.
+
+ First 15 eigenvalues:
+    #     en (Ry)     en (eV)
+    1   -4.545496  -61.844622
+    2   -2.653026  -36.096259
+    3   -2.639332  -35.909944
+    4   -2.639108  -35.906897
+    5   -0.971147  -13.213122
+    6   -0.954935  -12.992549
+    7   -0.460108   -6.260088
+    8   -0.429417   -5.842510
+    9   -0.352053   -4.789927
+   10   -0.306315   -4.167631
+   11   -0.244275   -3.323536
+   12   -0.196761   -2.677071
+   13   -0.108265   -1.473023
+   14    0.090059    1.225315
+   15    0.132287    1.799850
+
+ Max. difference between input and output mean-field energies: 3.681E-13 Ry
+ at (ik, band, spin) = (35, 60, 1).
+
+ Writing wavefunctions to file WFN_pb.h5.
+ Done writing wavefunctions.
+ Time elapsed: .012 s.
+
+ Writing energies to file WFN_pb.h5.
+ Done writing energies and occupations.
+ Time elapsed: .001 s.
+
+================================================================================
+ 06:22:19   Dealing with k =  0.833333  0.833333  0.000000               36 / 36
+================================================================================
+
+ Constructing and diagonalizing Hamiltonian H of size 7075
+
+
+ Started building local part of H with 443 distributed column(s) at 06:22:19.
+ [ 06:22:19 |   0% ] distributed column   1 / 443.
+ [ 06:22:19 |   0% ] distributed column   3 / 443, remaining: 0 s.
+ [ 06:22:19 |  10% ] distributed column  45 / 443, remaining: 0 s.
+ [ 06:22:19 |  20% ] distributed column  89 / 443, remaining: 0 s.
+ [ 06:22:19 |  30% ] distributed column 133 / 443, remaining: 0 s.
+ [ 06:22:19 |  40% ] distributed column 178 / 443, remaining: 0 s.
+ [ 06:22:19 |  50% ] distributed column 222 / 443, remaining: 0 s.
+ [ 06:22:19 |  60% ] distributed column 266 / 443, remaining: 0 s.
+ [ 06:22:19 |  70% ] distributed column 311 / 443, remaining: 0 s.
+ [ 06:22:19 |  80% ] distributed column 355 / 443, remaining: 0 s.
+ [ 06:22:19 |  90% ] distributed column 399 / 443, remaining: 0 s.
+ [ 06:22:19 | 100% ] distributed column 443 / 443, remaining: 0 s.
+ Finished building local part of H at 06:22:19.
+ Elapsed time: 0 s.
+
+
+ Started building non-local part of H with 1329 distributed column(s) at 06:22:19.
+ [ 06:22:19 |   0% ] distributed column    1 / 1329.
+ [ 06:22:19 |   0% ] distributed column    3 / 1329, remaining: 0 s.
+ [ 06:22:19 |  10% ] distributed column  133 / 1329, remaining: 0 s.
+ [ 06:22:19 |  20% ] distributed column  266 / 1329, remaining: 0 s.
+ [ 06:22:19 |  30% ] distributed column  399 / 1329, remaining: 0 s.
+ [ 06:22:19 |  40% ] distributed column  532 / 1329, remaining: 0 s.
+ [ 06:22:19 |  50% ] distributed column  665 / 1329, remaining: 0 s.
+ [ 06:22:19 |  60% ] distributed column  798 / 1329, remaining: 0 s.
+ [ 06:22:19 |  70% ] distributed column  931 / 1329, remaining: 0 s.
+ [ 06:22:19 |  80% ] distributed column 1064 / 1329, remaining: 0 s.
+ [ 06:22:19 |  90% ] distributed column 1197 / 1329, remaining: 0 s.
+ Finished building non-local part of H at 06:22:19.
+ Elapsed time: 0 s.
+
+ Diagonalizing H.
+ Using diagonalization routine: PZHEEVX
+
+ BLACS processor grid: 4 x 4; BLOCKSIZE = 64 x 64
+ Number of idle processors: 0
+
+ Beginning ScaLAPACK diagonalization. Size: 7075
+ Done ScaLAPACK diagonalization
+ Done diagonalizing H.
+ Time elapsed: 14.391 s.
+
+ First 15 eigenvalues:
+    #     en (Ry)     en (eV)
+    1   -4.546535  -61.858757
+    2   -2.645175  -35.989440
+    3   -2.641351  -35.937416
+    4   -2.634615  -35.845763
+    5   -1.028983  -14.000021
+    6   -0.978760  -13.316704
+    7   -0.432278   -5.881435
+    8   -0.351576   -4.783431
+    9   -0.340413   -4.631555
+   10   -0.304812   -4.147180
+   11   -0.215989   -2.938686
+   12   -0.148029   -2.014040
+   13   -0.129471   -1.761544
+   14    0.070439    0.958373
+   15    0.109433    1.488914
+
+ Max. difference between input and output mean-field energies: 1.985E-13 Ry
+ at (ik, band, spin) = (36, 2, 1).
+
+ Writing wavefunctions to file WFN_pb.h5.
+ Done writing wavefunctions.
+ Time elapsed: .012 s.
+
+ Writing energies to file WFN_pb.h5.
+ Done writing energies and occupations.
+ Time elapsed: .001 s.
+
+
+                        CPU (s)        WALL (s)           #
+
+INPUT:                    0.051           0.050           1
+OUTPUT:                   1.346           1.344          37
+HAMILTONIAN:            561.485         561.497          36
+
+INPUT WFN:                0.045           0.044           1
+INPUT VSC:                0.003           0.003           1
+INPUT VKB HEAD:           0.002           0.002           1
+INPUT VKB DATA:           0.370           0.373          36
+
+OUTPUT HEADER:            0.006           0.006           1
+OUTPUT WFN:               1.340           1.338          36
+
+HAM KIN:                  0.005           0.004          36
+HAM BUILD LOC:            2.053           2.055          36
+HAM BUILD NL:             6.464           6.461          36
+HAM BUILD NL COMM:        0.969           0.972         108
+HAM DIAG:               552.334         552.348          36
+
+TOTAL:                  563.267         563.286           1
+

@@ -1,0 +1,15 @@
+# effective masses at K from emass.out   (m*/m_e; hole masses given as positive numbers)
+# band direction   (i) parabola  (ii) branch  a3 (eV A^3)
+  VB1  K->Gamma          0.5190       0.5245       -6.477
+  VB1  K->M              0.5516       0.5221       10.053
+  VB2  K->Gamma          0.5909       0.5982       -6.136
+  VB2  K->M              0.6237       0.5966        8.604
+  CB1  K->Gamma          0.4157       0.3755      -25.684
+  CB1  K->M              0.4279       0.3766      -34.887
+  CB2  K->Gamma          0.4711       0.5381       30.029
+  CB2  K->M              0.4842       0.5357       18.876
+# fit (iii) VB1: m* = 0.5296 m_e  (a3 = +6.067 eV A^3)
+# fit (iii) VB2: m* = 0.6030 m_e  (a3 = +5.678 eV A^3)
+# fit (iii) CB1: m* = 0.4399 m_e  (a3 = -3.478 eV A^3)
+# fit (iii) CB2: m* = 0.4600 m_e  (a3 = -3.526 eV A^3)
+# reduced mass (A exciton CB1+VB1): mu_A = 0.2403 m_e; (B exciton CB2+VB2): mu_B = 0.2609 m_e

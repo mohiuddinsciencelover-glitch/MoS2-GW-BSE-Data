@@ -1,0 +1,21 @@
+ Reading header and gvectors from WFNq_fi
+ Writing header and gvectors to WFNq_fi_36.h5
+ Reading/writing wavefunctions from WFNq_fi to WFNq_fi_36.h5
+
+ Started conversion of wavefunctions with 666 k-points(s) at 05:13:59.
+ [ 05:13:59 |   0% ] k-points   1 / 666.
+ [ 05:13:59 |   0% ] k-points   3 / 666, remaining: 5 s.
+ [ 05:13:59 |  10% ] k-points  67 / 666, remaining: 3 s.
+ [ 05:14:00 |  20% ] k-points 134 / 666, remaining: 3 s.
+ [ 05:14:00 |  30% ] k-points 200 / 666, remaining: 2 s.
+ [ 05:14:00 |  40% ] k-points 267 / 666, remaining: 2 s.
+ [ 05:14:01 |  50% ] k-points 333 / 666, remaining: 2 s.
+ [ 05:14:01 |  60% ] k-points 400 / 666, remaining: 1 s.
+ [ 05:14:01 |  70% ] k-points 467 / 666, remaining: 1 s.
+ [ 05:14:02 |  80% ] k-points 533 / 666, remaining: 1 s.
+ [ 05:14:02 |  90% ] k-points 600 / 666, remaining: 0 s.
+ [ 05:14:02 | 100% ] k-points 666 / 666, remaining: 0 s.
+ Finished conversion of wavefunctions at 05:14:02.
+ Elapsed time: 3 s.
+
+ Conversion from binary to HDF5 file complete!

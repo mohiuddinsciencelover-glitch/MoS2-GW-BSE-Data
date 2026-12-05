@@ -1,0 +1,6 @@
+&INPUTPP
+  prefix = 'MoS2'
+  outdir = './tmp'
+  filplot = 'pot.dat'
+  plot_num = 11
+/

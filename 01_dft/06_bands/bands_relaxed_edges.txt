@@ -1,0 +1,20 @@
+# band-edge analysis of bands.out (energies relative to VBM unless stated)
+VBM location                                     G
+CBM location                                     K
+Eg (fundamental, eV)                             1.6571
+Eg direct at K (eV)                              1.6758
+Eg direct at Gamma (eV)                          2.7525
+Eg direct at M (eV)                              2.8593
+VB(Gamma) - VB(K) (eV)                           0.0187
+CB(Lambda) - CB(K) (eV)                          0.2761
+Lambda valley position (fraction K->Gamma)       0.4925
+indirect Gamma->K gap (eV)                       1.6571
+indirect K->Lambda gap (eV)                      1.9519
+VBM absolute (eV, QE reference)                  -0.9745
+valence bandwidth of top VB along path (eV)      0.9632
+
+# orbital character (projwfc weights) at band edges
+VB@K       Mo dz2=0.00  Mo dxy,dx2-y2=0.80  Mo dxz,dyz=0.00  S pz=0.00  S px,py=0.19
+CB@K       Mo dz2=0.80  Mo dxy,dx2-y2=0.00  Mo dxz,dyz=0.00  S pz=0.00  S px,py=0.13
+VB@Gamma   Mo dz2=0.60  Mo dxy,dx2-y2=0.00  Mo dxz,dyz=0.00  S pz=0.36  S px,py=0.00
+CB@Gamma   Mo dz2=0.00  Mo dxy,dx2-y2=0.00  Mo dxz,dyz=0.41  S pz=0.00  S px,py=0.56

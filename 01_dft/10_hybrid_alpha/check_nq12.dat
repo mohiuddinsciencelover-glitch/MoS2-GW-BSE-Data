@@ -1,0 +1,6 @@
+# band edges on the 12x12 SCF mesh, eV (Lambda = mesh point (1/6,1/6)); no SOC
+# file                   XC alpha  nq  ecutF    a(A)      Eg    VBM    CBM    K->K    G->K  K->Lam    G->G    M->M VB(G)-VB(K) CB(L)-CB(K)         wall status
+  hse_nq12_ef160.out    HSE  0.25  12    160  3.1851  2.1460      K      K  2.1460  2.1859  2.5657  3.5555  3.6748     -0.0399      0.4197    11m52.17s OK
+  hse_nq6_ef160.out     HSE  0.25   6    160  3.1851  2.1296      K      K  2.1296  2.1769  2.5536  3.5526  3.6554     -0.0473      0.4240      3m9.99s OK
+  chk_a50_nq12.out      HSE  0.50  12  160.0  3.1851  2.5701      K      K  2.5701  2.7388  3.1827  4.4470  4.5694     -0.1687      0.6126    18m17.27s OK
+  hyb_a50.out           HSE  0.50   6  160.0  3.1851  2.5474      K      K  2.5474  2.7240  3.1635  4.4396  4.5322     -0.1766      0.6161     4m56.86s OK

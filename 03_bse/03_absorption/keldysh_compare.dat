@@ -1,0 +1,7 @@
+# 2D hydrogen check (mu=1, rho0=0): 1s = -54.34291 eV (exact -54.4228), 2s = -6.04443 eV (exact -6.0470)
+# Rytova-Keldysh (mu=0.2510 m_e, rho0=40.76 A, eps_env=1.00)
+  E_b(1s) = 562.7 meV
+  E_b(2p) = 319.4 meV
+  E_b(2s) = 261.3 meV
+  E_b(3s) = 160.1 meV
+  2p-2s splitting = 58.1 meV (non-hydrogenic!)

@@ -1,0 +1,38 @@
+! MoS2 monolayer: bands at fixed a_exp with relaxed h
+&CONTROL
+  calculation   = 'bands'
+  prefix        = 'MoS2expZ'
+  outdir        = './tmp'
+  pseudo_dir    = '/data/mohiuddin/MoS2_GW_BSE/pseudo'
+  verbosity     = 'high'
+  tprnfor       = .true.
+  tstress       = .true.
+/
+&SYSTEM
+  ibrav         = 4
+  A             = 3.16000000
+  C             = 20.00000000
+  nat           = 3
+  ntyp          = 2
+  ecutwfc       = 80
+  ecutrho       = 320
+  occupations   = 'fixed'
+  nbnd          = 24
+/
+&ELECTRONS
+  conv_thr      = 1.0e-10
+  mixing_beta   = 0.5
+/
+ATOMIC_SPECIES
+  Mo  95.95  Mo.upf
+  S   32.06  S.upf
+ATOMIC_POSITIONS angstrom
+  Mo  0.000000000  0.000000000   0.000000000
+  S   0.000000000  1.824426851   1.571320384
+  S   0.000000000  1.824426851  -1.571320384
+K_POINTS crystal_b
+  4
+  0.0000000000 0.0000000000 0.0000000000  58  ! G
+  0.5000000000 0.0000000000 0.0000000000  33  ! M
+  0.3333333333 0.3333333333 0.0000000000  67  ! K
+  0.0000000000 0.0000000000 0.0000000000  1  ! G

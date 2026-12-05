@@ -1,0 +1,41 @@
+! MoS2 SOC GW fine path G-M-K-G for inteqp
+&CONTROL
+  calculation   = 'bands'
+  prefix        = 'MoS2_soc'
+  outdir        = './tmp'
+  pseudo_dir    = '/data/mohiuddin/MoS2_GW_BSE/pseudo'
+  verbosity     = 'high'
+  tprnfor       = .true.
+  tstress       = .true.
+/
+&SYSTEM
+  ibrav         = 4
+  A             = 3.18507000
+  C             = 20.00000000
+  nat           = 3
+  ntyp          = 2
+  ecutwfc       = 80
+  ecutrho       = 320
+  occupations   = 'fixed'
+  nbnd          = 44
+  noncolin = .true.
+  lspinorb = .true.
+  noinv = .true.
+/
+&ELECTRONS
+  conv_thr      = 1.0e-10
+  mixing_beta   = 0.5
+/
+ATOMIC_SPECIES
+  Mo  95.95  Mo_fr.upf
+  S   32.06  S_fr.upf
+ATOMIC_POSITIONS angstrom
+  Mo  0.000000000  0.000000000   0.000000000
+  S   0.000000000  1.838901022   1.562860000
+  S   0.000000000  1.838901022  -1.562860000
+K_POINTS crystal_b
+  4
+  0.0000000000 0.0000000000 0.0000000000  58  ! G
+  0.5000000000 0.0000000000 0.0000000000  33  ! M
+  0.3333333333 0.3333333333 0.0000000000  67  ! K
+  0.0000000000 0.0000000000 0.0000000000  1  ! G
